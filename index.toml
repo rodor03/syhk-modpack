@@ -1669,6 +1669,11 @@ file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
+file = "config/iris.properties"
+hash = "53554a34c8dd92141a032318f791a102a20bb6c17bb28b95ea135833952720ea"
+preserve = true
+
+[[files]]
 file = "config/itemphysiclite-client.json"
 hash = "e0ab9dbd2ac5ae54053431f22cfd56c0a49f438a3a313e2e40641351477d65ce"
 
@@ -2053,6 +2058,11 @@ file = "config/relics_sable_compat-common.toml"
 hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
+file = "config/resolutionscaler.json"
+hash = "b38d772894b31b3bcc66e5cbcd4c78aba82c14344059c116c3803cac564c7046"
+preserve = true
+
+[[files]]
 file = "config/resonant_synthesis-common.toml"
 hash = "ecda5b66701ba5124f4a33f186c0e03d69bb5b00b66db63854ded8400d7e50af"
 
@@ -2119,6 +2129,11 @@ hash = "a2ae12b7afaa50dc684bca952bc81afef46cc83fa43579627a092ed0173b2064"
 [[files]]
 file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
+preserve = true
 
 [[files]]
 file = "config/soundattract/awareness.toml"
@@ -2373,6 +2388,16 @@ file = "config/visuality.json"
 hash = "1f74f3290cdadbddc0aef4e961a1fa8b97bdd2167a8b8c00b3d2e1e938d091bb"
 
 [[files]]
+file = "config/voxy-client.toml"
+hash = "362f45d2b66c48021cfb5e7e2b5a6a5c59699574585147d1f9e7ef1cb2ad9320"
+preserve = true
+
+[[files]]
+file = "config/voxy-config.json"
+hash = "77bbb89be49ea01e0a02e2728d28cf91e3219b3f955e6c2838d80c4e65b927cc"
+preserve = true
+
+[[files]]
 file = "config/waterdripsound.json"
 hash = "6c19f3678260f19ee94795be0ccf28ec0f1a9c9aa5cb6dc07090d99f2505c71c"
 
@@ -2443,6 +2468,24 @@ hash = "50b78675e30f40241162051f5de9e183d3edb38f8a802bbdc351f955e1b398d8"
 [[files]]
 file = "config/zombies-break-build.toml"
 hash = "d7fef66f139448731b6c32e5a32c84b985ef15efd3b6d8ef1678a272e3bed3c3"
+
+[[files]]
+file = "data/fabricDefaultResourcePacks.dat"
+hash = "da1cc982bacec833862a241f19d38124129cd2f9f0eb49368ad90606c2a6c44e"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/biolith/general.json"
+hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
+
+[[files]]
+file = "emi.json"
+hash = "5a4539b86e9ebc5edba799ea8dc8c774de438c81b0c9b0a9bbf527a5638b02b8"
+preserve = true
+
+[[files]]
+file = "icon.png"
+hash = "f050cd1d28bd2072c5c9253278572a257f1f2a1d146f80777b4d65adc5ad6e99"
 
 [[files]]
 file = "mods/1.12.2/api/farmersdelightlegacy-1-1-7.pw.toml"
@@ -4300,6 +4343,16 @@ hash = "6ec201b89e97ebcb99d96f9c8ba8430c87a58b89a98b5e9bf6384e34940c5327"
 metafile = true
 
 [[files]]
+file = "options.txt"
+hash = "88de9bdc160b2e05fe5222cc9d4aed35e6a0a006eebffdbec69e7d12eb0f8e37"
+preserve = true
+
+[[files]]
+file = "patchouli_data.json"
+hash = "e423de60ca9da0558e32cd6c147ee62ddc34de1a5e100c4eb2ae010b71efe392"
+preserve = true
+
+[[files]]
 file = "resourcepacks/A Good Place Sample Pack.zip"
 hash = "caf22e97a3952c3368dc5df976ad77866bdaca3261fb36e2bd086105dc11ae48"
 
@@ -4342,6 +4395,11 @@ metafile = true
 file = "resourcepacks/translations-for-sodium.pw.toml"
 hash = "7b19a775547375706a2a73ba8736a38d3fb53ee18bc8edf54ac14175bedb3e5b"
 metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7.txt"
+hash = "534fd15c8172b8841bbaa1ea51d9f3fac3a7d4a06e3456ea09633681fb67d103"
+preserve = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"
