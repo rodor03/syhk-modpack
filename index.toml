@@ -4345,7 +4345,6 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "88de9bdc160b2e05fe5222cc9d4aed35e6a0a006eebffdbec69e7d12eb0f8e37"
-preserve = true
 
 [[files]]
 file = "patchouli_data.json"
