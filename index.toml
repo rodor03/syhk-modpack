@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".ruff_cache/0.16.8/12982434419172877908"
-hash = "bc826b3e465f0c2b9e828e2ee9addc5cb9f77c67a82130d397f72b777d86d935"
-
-[[files]]
-file = ".ruff_cache/CACHEDIR.TAG"
-hash = "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae"
-
-[[files]]
 file = "bivrik/common.json"
 hash = "efed7975cbdc9b29129340adc6de1c524b024fa488b92090e4ea5e42b2da6456"
 
@@ -943,10 +935,6 @@ hash = "7564bd719243a64b1d00424eb4602b85415e578905de5a9587f5f10ff2427d1f"
 [[files]]
 file = "config/bountiful/bountiful.json"
 hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
-
-[[files]]
-file = "config/bountiful/errors.log"
-hash = "50ae1042c321e03ae7acb0acb42c3f416f632f24ea69160d40c5c963db258ae8"
 
 [[files]]
 file = "config/bountifulbaubles-common.toml"
