@@ -926,11 +926,11 @@ hash = "bbf3216efd58f14f268d0b30ad1c50fdcac9a194c6ee6f82282b63f1d8515c7b"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
-hash = "1ff86fe2d701ae9ee1cd775c077b9f6edb6184144c3505ffc6312f3d71e9658c"
+hash = "62fec4a03a61e3aeca95a57c1cf95b75839a858eb0a7415ab224a3777d1923fc"
 
 [[files]]
 file = "config/block_factorys_bosses-server.toml"
-hash = "2e6624ed2974729727702aa11e9064c2b72a12e3e65488e09e2f44191354b403"
+hash = "f824a7030b4ee227a9a733452f35d8936ba274d2fd587715ea6eba894a4b628f"
 
 [[files]]
 file = "config/borninchaosoptimizer-common.toml"
@@ -1775,7 +1775,7 @@ hash = "6f3fdf92adf6da9c2f011ed3d814bfcbf3e8247dbd2bdcdb231283666ea0877c"
 
 [[files]]
 file = "config/l2configs/l2tabs-client.toml"
-hash = "a9c9034135d0ce7d10b2b14e6958f12f8578af0313dae6528cc53b446511d953"
+hash = "d9a7af1da5c5041fe899eb6564c267174f02047843c01d2073c558da575b960c"
 
 [[files]]
 file = "config/l2configs/pandora-server.toml"
