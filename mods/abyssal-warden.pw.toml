@@ -1,0 +1,8 @@
+name = "Better Warden"
+filename = "abyssalwarden-1.0.0-hybrid.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10354/865/abyssalwarden-1.0.0-hybrid.jar"
+hash-format = "sha1"
+hash = "e0983ac5e7980e2b31d1ccfbe6310595442a9086"

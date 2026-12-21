@@ -1,0 +1,8 @@
+name = "polymorph-neoforge-1.2.0+1.21.1"
+filename = "polymorph-neoforge-1.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/eacf4109d3e2-polymorph-neoforge-1.2.0_1.21.1.jar"
+hash-format = "sha256"
+hash = "eacf4109d3e22ed5aceaf196720b142d366b83545562c1be7bd078b513e88568"

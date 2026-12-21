@@ -1,0 +1,12 @@
+name = "Cataclysm Redurable"
+filename = "cataclysmredurable-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qadHK7DC/versions/nEsWDiFU/cataclysmredurable-1.1.0.jar"
+hash-format = "sha512"
+hash = "4f1a4ffe992bc257e4679057f30cf1dd69cb21e14ef535cba60e789307f92deaab272b2c04a9946dc66dd047fe1901c615815243603333467930311b299a15dd"
+
+[update.modrinth]
+mod-id = "qadHK7DC"
+version = "nEsWDiFU"

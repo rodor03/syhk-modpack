@@ -1,0 +1,8 @@
+name = "FarmersDelightLegacy-1.1.7"
+filename = "FarmersDelightLegacy-1.1.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/3f5da5a581ff-FarmersDelightLegacy-1.1.7.jar"
+hash-format = "sha256"
+hash = "3f5da5a581ff4b9508a7212a3de82d321bd0ce3edcd2440fb63acc90c7c1807e"

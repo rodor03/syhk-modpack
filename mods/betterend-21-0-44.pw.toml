@@ -1,0 +1,8 @@
+name = "BetterEnd-21.0.44"
+filename = "BetterEnd-21.0.44.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/9800e8aafd61-BetterEnd-21.0.44.jar"
+hash-format = "sha256"
+hash = "9800e8aafd61d3ad91f14cc849b1ef173968ec639b0a8ed80d8a410304271027"

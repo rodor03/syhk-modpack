@@ -1,0 +1,12 @@
+name = "Yet Another Gravestone Mod [YAGM]"
+filename = "yagm-1.21.1-0.3.3-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lkwjObIy/versions/it0kRgpq/yagm-1.21.1-0.3.3-NEOFORGE.jar"
+hash-format = "sha512"
+hash = "1643785435c048e62e5ade3ff618edcf724dada3a78b8663effd8482dda76d0282789e9ad5c77e774352a8f6df0938228d81c19eabdf6b95b4d67c8898b64733"
+
+[update.modrinth]
+mod-id = "lkwjObIy"
+version = "it0kRgpq"

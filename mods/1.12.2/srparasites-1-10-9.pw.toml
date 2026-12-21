@@ -1,0 +1,8 @@
+name = "SRParasites-1.10.9"
+filename = "SRParasites-1.10.9.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/91051446401d-SRParasites-1.10.9.jar"
+hash-format = "sha256"
+hash = "91051446401d0a7f346f53fc5f3f07658d4b8b36d22f19f4dfefae511a52f37b"

@@ -1,0 +1,8 @@
+name = "deeperdarker-neoforge-1.21.1-1.4.1"
+filename = "deeperdarker-neoforge-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/eee3f51222b0-deeperdarker-neoforge-1.21.1-1.4.1.jar"
+hash-format = "sha256"
+hash = "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af"

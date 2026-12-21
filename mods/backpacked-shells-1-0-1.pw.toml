@@ -1,0 +1,8 @@
+name = "backpacked-shells-1.0.1"
+filename = "backpacked-shells-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/a1a183646d55-backpacked-shells-1.0.1.jar"
+hash-format = "sha256"
+hash = "a1a183646d554c9e04e8207e56e8f80c8170591c4e605af8e057b3a8c71c0dc8"

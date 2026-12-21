@@ -1,0 +1,87 @@
+[encounters]
+	#Allow resident markers to populate structures. Existing goblins are not removed.
+	spawnResidents = true
+	#Allow captive and guard spawning and rescue completion. Disabling pauses pending encounters and blocks rescue completion; it does not remove existing mobs.
+	enableRescues = true
+
+[prisonCombat]
+	#Probability from 0 to 1 of an additional ranged guard in a new Overworld or Nether prison. 0.5 = 50%. Existing encounters are not rerolled.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	secondRangedGuardChance = 0.5
+	#Relative equipment weight (0 to 100), not an absolute percentage. All four weights are normalized; all zero selects standard gear. Applies to newly equipped guards.
+	# Default: 40.0
+	# Range: 0.0 ~ 100.0
+	standardWeight = 40.0
+	#Relative equipment weight (0 to 100), normalized with the other three weights. Applies to newly equipped guards.
+	# Default: 35.0
+	# Range: 0.0 ~ 100.0
+	improvedWeight = 35.0
+	#Relative equipment weight (0 to 100), normalized with the other three weights. Applies to newly equipped guards.
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	rareWeight = 20.0
+	#Relative equipment weight (0 to 100), normalized with the other three weights. Applies to newly equipped guards.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	enchantedWeight = 5.0
+	#Base drop probability per equipped item (0 to 1). 0.085 = 8.5%. Vanilla Looting and mob loot rules apply. Assigned when the guard is equipped.
+	# Default: 0.085
+	# Range: 0.0 ~ 1.0
+	standardDropChance = 0.085
+	#Base drop probability per equipped item (0 to 1). 0.10 = 10%. Vanilla Looting and mob loot rules apply. Assigned when the guard is equipped.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	improvedDropChance = 0.1
+	#Base drop probability per equipped item (0 to 1). 0.125 = 12.5%. Vanilla Looting and mob loot rules apply. Assigned when the guard is equipped.
+	# Default: 0.125
+	# Range: 0.0 ~ 1.0
+	rareDropChance = 0.125
+	#Base drop probability per equipped item (0 to 1). 0.15 = 15%. Vanilla Looting and mob loot rules apply. Assigned when the guard is equipped.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	enchantedDropChance = 0.15
+
+[maps]
+	#Master switch for generating new Expedition maps. Existing maps and trade offers are not removed.
+	enableMaps = true
+	#Allow new cartographer map offers when eligible trades are generated. Existing offers remain.
+	cartographerMaps = true
+	#Allow a one-time map-offer roll when interacting with an eligible goblin. Existing offers remain; previous rolls are not reset.
+	goblinMaps = true
+	#Allow map rolls when eligible loot tables generate loot. Existing chest contents remain.
+	chestMaps = true
+	#One-time probability per eligible goblin, from 0 to 1. 0.35 = 35%. A valid destination must also be found.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	goblinMapChance = 0.35
+	#Probability per eligible loot generation, from 0 to 1. 0.12 = 12%. A valid destination must also be found.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	chestMapChance = 0.12
+	#Search radius in chunks, from 16 to 128. Larger values may increase world-generation work. At most two distinct destinations are tried.
+	# Default: 64
+	# Range: 16 ~ 128
+	mapSearchRadius = 64
+	#Emerald cost for newly generated map offers (1 to 64), plus a compass for goblin and cartographer map offers. Existing offers keep their original price.
+	# Default: 12
+	# Range: 1 ~ 64
+	mapEmeraldCost = 12
+
+[treasures]
+	#Add optional bonus loot to selected vanilla chest tables; never replace the base loot. Disabling also prevents Expedition map and rare-item bonuses in those vanilla tables.
+	vanillaTreasure = true
+	#Allow rare equipment rolls from actual tuned merchant offers. No matching offer means no rare reward.
+	rareEquipment = true
+	#Probability from 0 to 1 of adding 1 to 3 emeralds to selected vanilla chest loot. 0.08 = 8%.
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	vanillaBonusChance = 0.08
+	#Maximum roll probability per eligible chest, 0 to 1. 0.0005 = 0.05% (1 in 2000). A genuine eligible non-mace tuned offer is required. Mythical rolls take precedence.
+	# Default: 5.0E-4
+	# Range: 0.0 ~ 1.0
+	legendaryRoll = 5.0E-4
+	#Maximum roll probability per eligible chest, 0 to 1. 0.00005 = 0.005% (1 in 20000). Requires an actual eligible tuned mace offer.
+	# Default: 5.0E-5
+	# Range: 0.0 ~ 1.0
+	mythicalRoll = 5.0E-5

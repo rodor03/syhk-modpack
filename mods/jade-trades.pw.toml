@@ -1,0 +1,12 @@
+name = "Jade Trades"
+filename = "jade-trades-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LUl8Wtd9/versions/AFtKJr6s/jade-trades-1.0.0.jar"
+hash-format = "sha512"
+hash = "2341dcffda64d14718c0ea9e321b83045279c122cc00346bbc156e4c0005d1f154feaba1573865406bce7da626a9c001bc190a05c47e53db23edc8f00d55a722"
+
+[update.modrinth]
+mod-id = "LUl8Wtd9"
+version = "AFtKJr6s"

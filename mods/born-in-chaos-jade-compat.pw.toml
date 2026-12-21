@@ -1,0 +1,8 @@
+name = "Born in Chaos Jade compat"
+filename = "infected_ore_info-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8700/301/infected_ore_info-1.1.0.jar"
+hash-format = "sha1"
+hash = "199f144aeded02cf2461cfb61eb3e8d85ab70e4d"

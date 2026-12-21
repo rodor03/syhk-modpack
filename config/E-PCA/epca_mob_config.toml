@@ -1,0 +1,4674 @@
+##########################################################################################################
+# mob_general
+#--------------------------------------------------------------------------------------------------------#
+# Mob General
+##########################################################################################################
+# 
+[mob_general]
+	# 
+	#Set to false to disable block griefing for all parasites.
+	#  Only mobs that can break blocks have a griefing value.
+	#  default follows this switch; true and false override it.
+	#  breakableBlocks lists every block parasites can break. [default: true]
+	griefingEnabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	healthMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	armorMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	damageMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	speedMultiplier = 1.0
+	breakableBlocks = ["minecraft:torch", "minecraft:wall_torch", "minecraft:soul_torch", "minecraft:soul_wall_torch", "minecraft:redstone_torch", "minecraft:redstone_wall_torch", "minecraft:lantern", "minecraft:soul_lantern", "minecraft:sea_lantern", "minecraft:glowstone", "minecraft:shroomlight", "minecraft:jack_o_lantern", "minecraft:fire", "minecraft:soul_fire", "minecraft:black_bed", "minecraft:blue_bed", "minecraft:brown_bed", "minecraft:cyan_bed", "minecraft:gray_bed", "minecraft:green_bed", "minecraft:light_blue_bed", "minecraft:light_gray_bed", "minecraft:lime_bed", "minecraft:magenta_bed", "minecraft:orange_bed", "minecraft:pink_bed", "minecraft:purple_bed", "minecraft:red_bed", "minecraft:white_bed", "minecraft:yellow_bed", "minecraft:glass_pane", "minecraft:white_stained_glass_pane", "minecraft:orange_stained_glass_pane", "minecraft:magenta_stained_glass_pane", "minecraft:light_blue_stained_glass_pane", "minecraft:yellow_stained_glass_pane", "minecraft:lime_stained_glass_pane", "minecraft:pink_stained_glass_pane", "minecraft:gray_stained_glass_pane", "minecraft:light_gray_stained_glass_pane", "minecraft:cyan_stained_glass_pane", "minecraft:purple_stained_glass_pane", "minecraft:blue_stained_glass_pane", "minecraft:brown_stained_glass_pane", "minecraft:green_stained_glass_pane", "minecraft:red_stained_glass_pane", "minecraft:black_stained_glass_pane", "minecraft:oak_leaves", "minecraft:spruce_leaves", "minecraft:birch_leaves", "minecraft:jungle_leaves", "minecraft:acacia_leaves", "minecraft:dark_oak_leaves", "minecraft:oak_door", "minecraft:dark_oak_door", "minecraft:acacia_door", "minecraft:crimson_door", "minecraft:warped_door", "minecraft:mangrove_door", "minecraft:cherry_door", "minecraft:bamboo_door"]
+
+##########################################################################################################
+# mobStats
+#--------------------------------------------------------------------------------------------------------#
+# Mob configuration
+#  Per-mob stats are generated for every registered EPCA living entity.
+#    Attribute values are applied at startup; other values are read after a config reload.
+##########################################################################################################
+# 
+[mobStats]
+
+	##########################################################################################################
+	# epca:biomass_medium
+	#--------------------------------------------------------------------------------------------------------#
+	# Biomass Medium
+	#  Base Health: 15.0
+	#  Base Damage: 0.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.biomass_medium]
+		# 
+		#Health for Biomass Medium. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.0
+		# 
+		#Armor for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Biomass Medium. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Biomass Medium. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Biomass Medium. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:biomass_small
+	#--------------------------------------------------------------------------------------------------------#
+	# Biomass Small
+	#  Base Health: 15.0
+	#  Base Damage: 0.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.biomass_small]
+		# 
+		#Health for Biomass Small. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.0
+		# 
+		#Armor for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Biomass Small. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Biomass Small. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Biomass Small. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:curbug
+	#--------------------------------------------------------------------------------------------------------#
+	# Curbug
+	#  Base Health: 7.0
+	#  Base Damage: 2.0
+	#  Base Armor: 1.5
+	##########################################################################################################
+	# 
+	[mobStats.curbug]
+		# 
+		#Health for Curbug. [default: 7.0]
+		# Default: 7.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 7.0
+		# 
+		#Damage for Curbug. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Curbug. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.2
+		# 
+		#Armor for Curbug. [default: 1.5]
+		# Default: 1.5
+		# Range: 0.0 ~ 1000000.0
+		armor = 1.5
+		# 
+		#Armor Toughness for Curbug. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Curbug. [default: 0.05]
+		# Default: 0.05
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.05
+		# 
+		#Follow Range for Curbug. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Curbug. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Curbug. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 2]
+		# Default: 2
+		# Range: 0 ~ 1000000
+		xpReward = 2
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:fins
+	#--------------------------------------------------------------------------------------------------------#
+	# Fins
+	#  Base Health: 10.0
+	#  Base Damage: 3.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.fins]
+		# 
+		#Health for Fins. [default: 10.0]
+		# Default: 10.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 10.0
+		# 
+		#Damage for Fins. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Fins. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.3
+		# 
+		#Armor for Fins. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Fins. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Fins. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Fins. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Fins. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Fins. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 1.0
+		# 
+		#XP value. [default: 5]
+		# Default: 5
+		# Range: 0 ~ 1000000
+		xpReward = 5
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:flying_carrier
+	#--------------------------------------------------------------------------------------------------------#
+	# Flying Carrier
+	#  Base Health: 16.0
+	#  Base Damage: 0.0
+	#  Base Armor: 2.5
+	##########################################################################################################
+	# 
+	[mobStats.flying_carrier]
+		# 
+		#Health for Flying Carrier. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Flying Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Flying Carrier. [default: 0.38]
+		# Default: 0.38
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.38
+		# 
+		#Armor for Flying Carrier. [default: 2.5]
+		# Default: 2.5
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.5
+		# 
+		#Armor Toughness for Flying Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Flying Carrier. [default: 0.15]
+		# Default: 0.15
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.15
+		# 
+		#Follow Range for Flying Carrier. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Flying Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Flying Carrier. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Flying Speed for Flying Carrier. [default: 0.35]
+		# Default: 0.35
+		# Range: 0.0 ~ 1000000.0
+		flying_speed = 0.35
+		# 
+		#XP value. [default: 15]
+		# Default: 15
+		# Range: 0 ~ 1000000
+		xpReward = 15
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_bat
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Bat
+	#  Base Health: 6.0
+	#  Base Damage: 0.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_bat]
+		# 
+		#Health for Infested Bat. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 6.0
+		# 
+		#Damage for Infested Bat. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Infested Bat. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.1
+		# 
+		#Armor for Infested Bat. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Infested Bat. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Bat. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Infested Bat. [default: 24.0]
+		# Default: 24.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 24.0
+		# 
+		#Attack Knockback for Infested Bat. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Bat. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Flying Speed for Infested Bat. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		flying_speed = 0.4
+		# 
+		#XP value. [default: 4]
+		# Default: 4
+		# Range: 0 ~ 1000000
+		xpReward = 4
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_chicken
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Chicken
+	#  Base Health: 5.0
+	#  Base Damage: 1.0
+	#  Base Armor: 1.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_chicken]
+		# 
+		#Health for Infested Chicken. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 5.0
+		# 
+		#Damage for Infested Chicken. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 1.0
+		# 
+		#Movement Speed for Infested Chicken. [default: 0.21]
+		# Default: 0.21
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.21
+		# 
+		#Armor for Infested Chicken. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 1.0
+		# 
+		#Armor Toughness for Infested Chicken. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Chicken. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Chicken. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Chicken. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Chicken. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_cow
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Cow
+	#  Base Health: 18.0
+	#  Base Damage: 4.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_cow]
+		# 
+		#Health for Infested Cow. [default: 18.0]
+		# Default: 18.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 18.0
+		# 
+		#Damage for Infested Cow. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Cow. [default: 0.27]
+		# Default: 0.27
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.27
+		# 
+		#Armor for Infested Cow. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Infested Cow. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Cow. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.4
+		# 
+		#Follow Range for Infested Cow. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Cow. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Cow. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_drowned
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Drowned
+	#  Base Health: 15.0
+	#  Base Damage: 5.0
+	#  Base Armor: 4.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_drowned]
+		# 
+		#Health for Infested Drowned. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Infested Drowned. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Infested Drowned. [default: 0.29]
+		# Default: 0.29
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.29
+		# 
+		#Armor for Infested Drowned. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 4.0
+		# 
+		#Armor Toughness for Infested Drowned. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Drowned. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Drowned. [default: 24.0]
+		# Default: 24.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 24.0
+		# 
+		#Attack Knockback for Infested Drowned. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Drowned. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_enderman
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Enderman
+	#  Base Health: 32.0
+	#  Base Damage: 12.0
+	#  Base Armor: 4.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_enderman]
+		# 
+		#Health for Infested Enderman. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 32.0
+		# 
+		#Damage for Infested Enderman. [default: 12.0]
+		# Default: 12.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 12.0
+		# 
+		#Movement Speed for Infested Enderman. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.3
+		# 
+		#Armor for Infested Enderman. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 4.0
+		# 
+		#Armor Toughness for Infested Enderman. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Enderman. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Enderman. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Infested Enderman. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Enderman. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 1.0
+		# 
+		#XP value. [default: 12]
+		# Default: 12
+		# Range: 0 ~ 1000000
+		xpReward = 12
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_endermite
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Endermite
+	#  Base Health: 6.0
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_endermite]
+		# 
+		#Health for Infested Endermite. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 6.0
+		# 
+		#Damage for Infested Endermite. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Infested Endermite. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Infested Endermite. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Infested Endermite. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Endermite. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Endermite. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Endermite. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Endermite. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_fox
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Fox
+	#  Base Health: 8.0
+	#  Base Damage: 4.0
+	#  Base Armor: 2.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_fox]
+		# 
+		#Health for Infested Fox. [default: 8.0]
+		# Default: 8.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 8.0
+		# 
+		#Damage for Infested Fox. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Fox. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Infested Fox. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.0
+		# 
+		#Armor Toughness for Infested Fox. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Fox. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Fox. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Fox. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Fox. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_husk
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Husk
+	#  Base Health: 15.0
+	#  Base Damage: 5.0
+	#  Base Armor: 6.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_husk]
+		# 
+		#Health for Infested Husk. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Infested Husk. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Infested Husk. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Husk. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 6.0
+		# 
+		#Armor Toughness for Infested Husk. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Husk. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Husk. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Husk. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Husk. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_pig
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Pig
+	#  Base Health: 9.0
+	#  Base Damage: 3.5
+	#  Base Armor: 1.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_pig]
+		# 
+		#Health for Infested Pig. [default: 9.0]
+		# Default: 9.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 9.0
+		# 
+		#Damage for Infested Pig. [default: 3.5]
+		# Default: 3.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.5
+		# 
+		#Movement Speed for Infested Pig. [default: 0.27]
+		# Default: 0.27
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.27
+		# 
+		#Armor for Infested Pig. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 1.0
+		# 
+		#Armor Toughness for Infested Pig. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Pig. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Pig. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Pig. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Pig. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_pillager
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Pillager
+	#  Base Health: 16.0
+	#  Base Damage: 4.5
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_pillager]
+		# 
+		#Health for Infested Pillager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Infested Pillager. [default: 4.5]
+		# Default: 4.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.5
+		# 
+		#Movement Speed for Infested Pillager. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Pillager. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Infested Pillager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Pillager. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.2
+		# 
+		#Follow Range for Infested Pillager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Pillager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Pillager. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_sheep
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Sheep
+	#  Base Health: 13.0
+	#  Base Damage: 3.5
+	#  Base Armor: 1.3
+	##########################################################################################################
+	# 
+	[mobStats.infested_sheep]
+		# 
+		#Health for Infested Sheep. [default: 13.0]
+		# Default: 13.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 13.0
+		# 
+		#Damage for Infested Sheep. [default: 3.5]
+		# Default: 3.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.5
+		# 
+		#Movement Speed for Infested Sheep. [default: 0.27]
+		# Default: 0.27
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.27
+		# 
+		#Armor for Infested Sheep. [default: 1.3]
+		# Default: 1.3
+		# Range: 0.0 ~ 1000000.0
+		armor = 1.3
+		# 
+		#Armor Toughness for Infested Sheep. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Sheep. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.3
+		# 
+		#Follow Range for Infested Sheep. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Sheep. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Sheep. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_silverfish
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Silverfish
+	#  Base Health: 6.0
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_silverfish]
+		# 
+		#Health for Infested Silverfish. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 6.0
+		# 
+		#Damage for Infested Silverfish. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Infested Silverfish. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Infested Silverfish. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Infested Silverfish. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Silverfish. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Silverfish. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Silverfish. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Silverfish. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_skeleton
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Skeleton
+	#  Base Health: 16.0
+	#  Base Damage: 0.0
+	#  Base Armor: 2.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_skeleton]
+		# 
+		#Health for Infested Skeleton. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Infested Skeleton. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Infested Skeleton. [default: 0.18]
+		# Default: 0.18
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.18
+		# 
+		#Armor for Infested Skeleton. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.0
+		# 
+		#Armor Toughness for Infested Skeleton. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Skeleton. [default: 0.05]
+		# Default: 0.05
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.05
+		# 
+		#Follow Range for Infested Skeleton. [default: 48.0]
+		# Default: 48.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 48.0
+		# 
+		#Attack Knockback for Infested Skeleton. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Skeleton. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_slime
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Slime
+	#  Base Health: 6.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_slime]
+		# 
+		#Health for Infested Slime. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 6.0
+		# 
+		#Damage for Infested Slime. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Infested Slime. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Infested Slime. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Infested Slime. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Slime. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Infested Slime. [default: 24.0]
+		# Default: 24.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 24.0
+		# 
+		#Attack Knockback for Infested Slime. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Slime. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_spider
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Spider
+	#  Base Health: 12.0
+	#  Base Damage: 4.0
+	#  Base Armor: 2.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_spider]
+		# 
+		#Health for Infested Spider. [default: 12.0]
+		# Default: 12.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 12.0
+		# 
+		#Damage for Infested Spider. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Spider. [default: 0.15]
+		# Default: 0.15
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.15
+		# 
+		#Armor for Infested Spider. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.0
+		# 
+		#Armor Toughness for Infested Spider. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Spider. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Infested Spider. [default: 24.0]
+		# Default: 24.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 24.0
+		# 
+		#Attack Knockback for Infested Spider. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Spider. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 5]
+		# Default: 5
+		# Range: 0 ~ 1000000
+		xpReward = 5
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_villager
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Villager
+	#  Base Health: 16.0
+	#  Base Damage: 4.5
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_villager]
+		# 
+		#Health for Infested Villager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Infested Villager. [default: 4.5]
+		# Default: 4.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.5
+		# 
+		#Movement Speed for Infested Villager. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Villager. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Infested Villager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Villager. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.2
+		# 
+		#Follow Range for Infested Villager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Villager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Villager. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_vindicator
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Vindicator
+	#  Base Health: 16.0
+	#  Base Damage: 5.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_vindicator]
+		# 
+		#Health for Infested Vindicator. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Infested Vindicator. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Infested Vindicator. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Vindicator. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Infested Vindicator. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Vindicator. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.2
+		# 
+		#Follow Range for Infested Vindicator. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Vindicator. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Vindicator. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_wolf
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Wolf
+	#  Base Health: 10.0
+	#  Base Damage: 4.0
+	#  Base Armor: 2.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_wolf]
+		# 
+		#Health for Infested Wolf. [default: 10.0]
+		# Default: 10.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 10.0
+		# 
+		#Damage for Infested Wolf. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Wolf. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Infested Wolf. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.0
+		# 
+		#Armor Toughness for Infested Wolf. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Wolf. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.3
+		# 
+		#Follow Range for Infested Wolf. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Wolf. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Wolf. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_zombie
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Zombie
+	#  Base Health: 15.0
+	#  Base Damage: 4.0
+	#  Base Armor: 6.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_zombie]
+		# 
+		#Health for Infested Zombie. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Infested Zombie. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Zombie. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Zombie. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 6.0
+		# 
+		#Armor Toughness for Infested Zombie. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Zombie. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Infested Zombie. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Zombie. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Zombie. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:infested_zombie_villager
+	#--------------------------------------------------------------------------------------------------------#
+	# Infested Zombie Villager
+	#  Base Health: 16.0
+	#  Base Damage: 4.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.infested_zombie_villager]
+		# 
+		#Health for Infested Zombie Villager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 16.0
+		# 
+		#Damage for Infested Zombie Villager. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 4.0
+		# 
+		#Movement Speed for Infested Zombie Villager. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Infested Zombie Villager. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Infested Zombie Villager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Infested Zombie Villager. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.2
+		# 
+		#Follow Range for Infested Zombie Villager. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Infested Zombie Villager. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Infested Zombie Villager. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:large_incomplete_form
+	#--------------------------------------------------------------------------------------------------------#
+	# Large Incomplete Form
+	#  Base Health: 68.0
+	#  Base Damage: 17.0
+	#  Base Armor: 8.0
+	##########################################################################################################
+	# 
+	[mobStats.large_incomplete_form]
+		# 
+		#Health for Large Incomplete Form. [default: 68.0]
+		# Default: 68.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 68.0
+		# 
+		#Damage for Large Incomplete Form. [default: 17.0]
+		# Default: 17.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 17.0
+		# 
+		#Movement Speed for Large Incomplete Form. [default: 0.33]
+		# Default: 0.33
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.33
+		# 
+		#Armor for Large Incomplete Form. [default: 8.0]
+		# Default: 8.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 8.0
+		# 
+		#Armor Toughness for Large Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Large Incomplete Form. [default: 0.8]
+		# Default: 0.8
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.8
+		# 
+		#Follow Range for Large Incomplete Form. [default: 24.0]
+		# Default: 24.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 24.0
+		# 
+		#Attack Knockback for Large Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Large Incomplete Form. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Jump Strength for Large Incomplete Form. [default: 1.5]
+		# Default: 1.5
+		# Range: 0.0 ~ 1000000.0
+		jump_strength = 1.5
+		# 
+		#XP value. [default: 10]
+		# Default: 10
+		# Range: 0 ~ 1000000
+		xpReward = 10
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:light_carrier
+	#--------------------------------------------------------------------------------------------------------#
+	# Light Carrier
+	#  Base Health: 12.0
+	#  Base Damage: 0.0
+	#  Base Armor: 3.0
+	##########################################################################################################
+	# 
+	[mobStats.light_carrier]
+		# 
+		#Health for Light Carrier. [default: 12.0]
+		# Default: 12.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 12.0
+		# 
+		#Damage for Light Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Light Carrier. [default: 0.25]
+		# Default: 0.25
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.25
+		# 
+		#Armor for Light Carrier. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 3.0
+		# 
+		#Armor Toughness for Light Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Light Carrier. [default: 0.15]
+		# Default: 0.15
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.15
+		# 
+		#Follow Range for Light Carrier. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Light Carrier. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Light Carrier. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 15]
+		# Default: 15
+		# Range: 0 ~ 1000000
+		xpReward = 15
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:living_flesh_size0
+	#--------------------------------------------------------------------------------------------------------#
+	# Living Flesh Size0
+	#  Base Health: 15.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.living_flesh_size0]
+		# 
+		#Health for Living Flesh Size0. [default: 15.0]
+		# Default: 15.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 15.0
+		# 
+		#Damage for Living Flesh Size0. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Living Flesh Size0. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Living Flesh Size0. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Living Flesh Size0. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Living Flesh Size0. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Living Flesh Size0. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Living Flesh Size0. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Living Flesh Size0. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:living_flesh_size1
+	#--------------------------------------------------------------------------------------------------------#
+	# Living Flesh Size1
+	#  Base Health: 20.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.living_flesh_size1]
+		# 
+		#Health for Living Flesh Size1. [default: 20.0]
+		# Default: 20.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 20.0
+		# 
+		#Damage for Living Flesh Size1. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Living Flesh Size1. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Living Flesh Size1. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Living Flesh Size1. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Living Flesh Size1. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Living Flesh Size1. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Living Flesh Size1. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Living Flesh Size1. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:living_flesh_size2
+	#--------------------------------------------------------------------------------------------------------#
+	# Living Flesh Size2
+	#  Base Health: 25.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.living_flesh_size2]
+		# 
+		#Health for Living Flesh Size2. [default: 25.0]
+		# Default: 25.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 25.0
+		# 
+		#Damage for Living Flesh Size2. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Living Flesh Size2. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Living Flesh Size2. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Living Flesh Size2. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Living Flesh Size2. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Living Flesh Size2. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Living Flesh Size2. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Living Flesh Size2. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:living_flesh_size3
+	#--------------------------------------------------------------------------------------------------------#
+	# Living Flesh Size3
+	#  Base Health: 30.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.living_flesh_size3]
+		# 
+		#Health for Living Flesh Size3. [default: 30.0]
+		# Default: 30.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 30.0
+		# 
+		#Damage for Living Flesh Size3. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Living Flesh Size3. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Living Flesh Size3. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Living Flesh Size3. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Living Flesh Size3. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Living Flesh Size3. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Living Flesh Size3. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Living Flesh Size3. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:living_flesh_size4
+	#--------------------------------------------------------------------------------------------------------#
+	# Living Flesh Size4
+	#  Base Health: 35.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.living_flesh_size4]
+		# 
+		#Health for Living Flesh Size4. [default: 35.0]
+		# Default: 35.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 35.0
+		# 
+		#Damage for Living Flesh Size4. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Living Flesh Size4. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Living Flesh Size4. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Living Flesh Size4. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Living Flesh Size4. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Living Flesh Size4. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Living Flesh Size4. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Living Flesh Size4. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:medium_incomplete_form
+	#--------------------------------------------------------------------------------------------------------#
+	# Medium Incomplete Form
+	#  Base Health: 14.0
+	#  Base Damage: 7.5
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.medium_incomplete_form]
+		# 
+		#Health for Medium Incomplete Form. [default: 14.0]
+		# Default: 14.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 14.0
+		# 
+		#Damage for Medium Incomplete Form. [default: 7.5]
+		# Default: 7.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 7.5
+		# 
+		#Movement Speed for Medium Incomplete Form. [default: 0.16]
+		# Default: 0.16
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.16
+		# 
+		#Armor for Medium Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Medium Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Medium Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Medium Incomplete Form. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Medium Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Medium Incomplete Form. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 5]
+		# Default: 5
+		# Range: 0 ~ 1000000
+		xpReward = 5
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:mozzie
+	#--------------------------------------------------------------------------------------------------------#
+	# Mozzie
+	#  Base Health: 5.0
+	#  Base Damage: 5.0
+	#  Base Armor: 2.0
+	##########################################################################################################
+	# 
+	[mobStats.mozzie]
+		# 
+		#Health for Mozzie. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 5.0
+		# 
+		#Damage for Mozzie. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Mozzie. [default: 0.38]
+		# Default: 0.38
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.38
+		# 
+		#Armor for Mozzie. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 2.0
+		# 
+		#Armor Toughness for Mozzie. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Mozzie. [default: 0.6]
+		# Default: 0.6
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.6
+		# 
+		#Follow Range for Mozzie. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Mozzie. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Mozzie. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Flying Speed for Mozzie. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		flying_speed = 0.28
+		# 
+		#XP value. [default: 0]
+		# Default: 0
+		# Range: 0 ~ 1000000
+		xpReward = 0
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:reshape_longarms
+	#--------------------------------------------------------------------------------------------------------#
+	# Reshape Longarms
+	#  Base Health: 100.0
+	#  Base Damage: 20.0
+	#  Base Armor: 10.0
+	##########################################################################################################
+	# 
+	[mobStats.reshape_longarms]
+		# 
+		#Health for Reshape Longarms. [default: 100.0]
+		# Default: 100.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 100.0
+		# 
+		#Damage for Reshape Longarms. [default: 20.0]
+		# Default: 20.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 20.0
+		# 
+		#Movement Speed for Reshape Longarms. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.3
+		# 
+		#Armor for Reshape Longarms. [default: 10.0]
+		# Default: 10.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 10.0
+		# 
+		#Armor Toughness for Reshape Longarms. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Reshape Longarms. [default: 0.8]
+		# Default: 0.8
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.8
+		# 
+		#Follow Range for Reshape Longarms. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Reshape Longarms. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Reshape Longarms. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Jump Strength for Reshape Longarms. [default: 1.5]
+		# Default: 1.5
+		# Range: 0.0 ~ 1000000.0
+		jump_strength = 1.5
+		# 
+		#XP value. [default: 45]
+		# Default: 45
+		# Range: 0 ~ 1000000
+		xpReward = 45
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:reshape_yelloweye
+	#--------------------------------------------------------------------------------------------------------#
+	# Reshape Yelloweye
+	#  Base Health: 40.0
+	#  Base Damage: 0.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.reshape_yelloweye]
+		# 
+		#Health for Reshape Yelloweye. [default: 40.0]
+		# Default: 40.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 40.0
+		# 
+		#Damage for Reshape Yelloweye. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Reshape Yelloweye. [default: 0.4]
+		# Default: 0.4
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.4
+		# 
+		#Armor for Reshape Yelloweye. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Reshape Yelloweye. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Reshape Yelloweye. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Reshape Yelloweye. [default: 48.0]
+		# Default: 48.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 48.0
+		# 
+		#Attack Knockback for Reshape Yelloweye. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Reshape Yelloweye. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#Flying Speed for Reshape Yelloweye. [default: 0.6]
+		# Default: 0.6
+		# Range: 0.0 ~ 1000000.0
+		flying_speed = 0.6
+		# 
+		#XP value. [default: 15]
+		# Default: 15
+		# Range: 0 ~ 1000000
+		xpReward = 15
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:ripper
+	#--------------------------------------------------------------------------------------------------------#
+	# Ripper
+	#  Base Health: 10.0
+	#  Base Damage: 5.0
+	#  Base Armor: 5.0
+	##########################################################################################################
+	# 
+	[mobStats.ripper]
+		# 
+		#Health for Ripper. [default: 10.0]
+		# Default: 10.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 10.0
+		# 
+		#Damage for Ripper. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Ripper. [default: 0.3]
+		# Default: 0.3
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.3
+		# 
+		#Armor for Ripper. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 5.0
+		# 
+		#Armor Toughness for Ripper. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Ripper. [default: 0.2]
+		# Default: 0.2
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.2
+		# 
+		#Follow Range for Ripper. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Ripper. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Ripper. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 5]
+		# Default: 5
+		# Range: 0 ~ 1000000
+		xpReward = 5
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:small_incomplete_form
+	#--------------------------------------------------------------------------------------------------------#
+	# Small Incomplete Form
+	#  Base Health: 9.0
+	#  Base Damage: 5.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.small_incomplete_form]
+		# 
+		#Health for Small Incomplete Form. [default: 9.0]
+		# Default: 9.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 9.0
+		# 
+		#Damage for Small Incomplete Form. [default: 5.0]
+		# Default: 5.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 5.0
+		# 
+		#Movement Speed for Small Incomplete Form. [default: 0.15]
+		# Default: 0.15
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.15
+		# 
+		#Armor for Small Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Small Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Small Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Small Incomplete Form. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Small Incomplete Form. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Small Incomplete Form. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 5]
+		# Default: 5
+		# Range: 0 ~ 1000000
+		xpReward = 5
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:stage_i_beckon
+	#--------------------------------------------------------------------------------------------------------#
+	# Stage I Beckon
+	#  Base Health: 80.0
+	#  Base Damage: 0.0
+	#  Base Armor: 7.0
+	##########################################################################################################
+	# 
+	[mobStats.stage_i_beckon]
+		# 
+		#Health for Stage I Beckon. [default: 80.0]
+		# Default: 80.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 80.0
+		# 
+		#Damage for Stage I Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Stage I Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.0
+		# 
+		#Armor for Stage I Beckon. [default: 7.0]
+		# Default: 7.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 7.0
+		# 
+		#Armor Toughness for Stage I Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Stage I Beckon. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 1.0
+		# 
+		#Follow Range for Stage I Beckon. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Stage I Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Stage I Beckon. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 25]
+		# Default: 25
+		# Range: 0 ~ 1000000
+		xpReward = 25
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:stage_ii_beckon
+	#--------------------------------------------------------------------------------------------------------#
+	# Stage II Beckon
+	#  Base Health: 140.0
+	#  Base Damage: 0.0
+	#  Base Armor: 14.0
+	##########################################################################################################
+	# 
+	[mobStats.stage_ii_beckon]
+		# 
+		#Health for Stage II Beckon. [default: 140.0]
+		# Default: 140.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 140.0
+		# 
+		#Damage for Stage II Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Stage II Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.0
+		# 
+		#Armor for Stage II Beckon. [default: 14.0]
+		# Default: 14.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 14.0
+		# 
+		#Armor Toughness for Stage II Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Stage II Beckon. [default: 1.0]
+		# Default: 1.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 1.0
+		# 
+		#Follow Range for Stage II Beckon. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Stage II Beckon. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Stage II Beckon. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 60]
+		# Default: 60
+		# Range: 0 ~ 1000000
+		xpReward = 60
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_chicken_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Chicken Head
+	#  Base Health: 2.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_chicken_head]
+		# 
+		#Health for Walking Chicken Head. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 2.0
+		# 
+		#Damage for Walking Chicken Head. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Walking Chicken Head. [default: 0.21]
+		# Default: 0.21
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.21
+		# 
+		#Armor for Walking Chicken Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Chicken Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Chicken Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Chicken Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Chicken Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Chicken Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_cow_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Cow Head
+	#  Base Health: 5.4
+	#  Base Damage: 2.1
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_cow_head]
+		# 
+		#Health for Walking Cow Head. [default: 5.4]
+		# Default: 5.4
+		# Range: 0.0 ~ 1000000.0
+		max_health = 5.4
+		# 
+		#Damage for Walking Cow Head. [default: 2.1]
+		# Default: 2.1
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.1
+		# 
+		#Movement Speed for Walking Cow Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Cow Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Cow Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Cow Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Cow Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Cow Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Cow Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_drowned_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Drowned Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.5
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_drowned_head]
+		# 
+		#Health for Walking Drowned Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Drowned Head. [default: 3.5]
+		# Default: 3.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.5
+		# 
+		#Movement Speed for Walking Drowned Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Drowned Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Drowned Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Drowned Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Walking Drowned Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Drowned Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Drowned Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_enderman_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Enderman Head
+	#  Base Health: 8.0
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_enderman_head]
+		# 
+		#Health for Walking Enderman Head. [default: 8.0]
+		# Default: 8.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 8.0
+		# 
+		#Damage for Walking Enderman Head. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Walking Enderman Head. [default: 0.35]
+		# Default: 0.35
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.35
+		# 
+		#Armor for Walking Enderman Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Enderman Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Enderman Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Enderman Head. [default: 32.0]
+		# Default: 32.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 32.0
+		# 
+		#Attack Knockback for Walking Enderman Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Enderman Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_fox_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Fox Head
+	#  Base Health: 1.3
+	#  Base Damage: 1.2
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_fox_head]
+		# 
+		#Health for Walking Fox Head. [default: 1.3]
+		# Default: 1.3
+		# Range: 0.0 ~ 1000000.0
+		max_health = 1.3
+		# 
+		#Damage for Walking Fox Head. [default: 1.2]
+		# Default: 1.2
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 1.2
+		# 
+		#Movement Speed for Walking Fox Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Fox Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Fox Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Fox Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Fox Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Fox Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Fox Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_husk_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Husk Head
+	#  Base Health: 5.2
+	#  Base Damage: 3.5
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_husk_head]
+		# 
+		#Health for Walking Husk Head. [default: 5.2]
+		# Default: 5.2
+		# Range: 0.0 ~ 1000000.0
+		max_health = 5.2
+		# 
+		#Damage for Walking Husk Head. [default: 3.5]
+		# Default: 3.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.5
+		# 
+		#Movement Speed for Walking Husk Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Husk Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Husk Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Husk Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Walking Husk Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Husk Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Husk Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_pig_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Pig Head
+	#  Base Health: 2.7
+	#  Base Damage: 1.05
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_pig_head]
+		# 
+		#Health for Walking Pig Head. [default: 2.7]
+		# Default: 2.7
+		# Range: 0.0 ~ 1000000.0
+		max_health = 2.7
+		# 
+		#Damage for Walking Pig Head. [default: 1.05]
+		# Default: 1.05
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 1.05
+		# 
+		#Movement Speed for Walking Pig Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Pig Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Pig Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Pig Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Pig Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Pig Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Pig Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_pillager_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Pillager Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_pillager_head]
+		# 
+		#Health for Walking Pillager Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Pillager Head. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Walking Pillager Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Pillager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Pillager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Pillager Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Pillager Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Pillager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Pillager Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_sheep_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Sheep Head
+	#  Base Health: 3.9
+	#  Base Damage: 1.8
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_sheep_head]
+		# 
+		#Health for Walking Sheep Head. [default: 3.9]
+		# Default: 3.9
+		# Range: 0.0 ~ 1000000.0
+		max_health = 3.9
+		# 
+		#Damage for Walking Sheep Head. [default: 1.8]
+		# Default: 1.8
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 1.8
+		# 
+		#Movement Speed for Walking Sheep Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Sheep Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Sheep Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Sheep Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Sheep Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Sheep Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Sheep Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_skeleton_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Skeleton Head
+	#  Base Health: 6.0
+	#  Base Damage: 2.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_skeleton_head]
+		# 
+		#Health for Walking Skeleton Head. [default: 6.0]
+		# Default: 6.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 6.0
+		# 
+		#Damage for Walking Skeleton Head. [default: 2.0]
+		# Default: 2.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 2.0
+		# 
+		#Movement Speed for Walking Skeleton Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Skeleton Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Skeleton Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Skeleton Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Walking Skeleton Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Skeleton Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Skeleton Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_spider_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Spider Head
+	#  Base Health: 4.0
+	#  Base Damage: 0.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_spider_head]
+		# 
+		#Health for Walking Spider Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.0
+		# 
+		#Damage for Walking Spider Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 0.0
+		# 
+		#Movement Speed for Walking Spider Head. [default: 0.15]
+		# Default: 0.15
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.15
+		# 
+		#Armor for Walking Spider Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Spider Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Spider Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Walking Spider Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Spider Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Spider Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 3]
+		# Default: 3
+		# Range: 0 ~ 1000000
+		xpReward = 3
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_villager_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Villager Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_villager_head]
+		# 
+		#Health for Walking Villager Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Villager Head. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Walking Villager Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Villager Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Villager Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Villager Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_vindicator_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Vindicator Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_vindicator_head]
+		# 
+		#Health for Walking Vindicator Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Vindicator Head. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Walking Vindicator Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Vindicator Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Vindicator Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Vindicator Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Vindicator Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Vindicator Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Vindicator Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_wolf_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Wolf Head
+	#  Base Health: 1.2
+	#  Base Damage: 1.1
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_wolf_head]
+		# 
+		#Health for Walking Wolf Head. [default: 1.2]
+		# Default: 1.2
+		# Range: 0.0 ~ 1000000.0
+		max_health = 1.2
+		# 
+		#Damage for Walking Wolf Head. [default: 1.1]
+		# Default: 1.1
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 1.1
+		# 
+		#Movement Speed for Walking Wolf Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Wolf Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Wolf Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Wolf Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Wolf Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Wolf Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Wolf Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_zombie_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Zombie Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.5
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_zombie_head]
+		# 
+		#Health for Walking Zombie Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Zombie Head. [default: 3.5]
+		# Default: 3.5
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.5
+		# 
+		#Movement Speed for Walking Zombie Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Zombie Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Zombie Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Zombie Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.0
+		# 
+		#Follow Range for Walking Zombie Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Zombie Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Zombie Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		griefing = "default"
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false
+
+	##########################################################################################################
+	# epca:walking_zombie_villager_head
+	#--------------------------------------------------------------------------------------------------------#
+	# Walking Zombie Villager Head
+	#  Base Health: 4.8
+	#  Base Damage: 3.0
+	#  Base Armor: 0.0
+	##########################################################################################################
+	# 
+	[mobStats.walking_zombie_villager_head]
+		# 
+		#Health for Walking Zombie Villager Head. [default: 4.8]
+		# Default: 4.8
+		# Range: 0.0 ~ 1000000.0
+		max_health = 4.8
+		# 
+		#Damage for Walking Zombie Villager Head. [default: 3.0]
+		# Default: 3.0
+		# Range: 0.0 ~ 1000000.0
+		attack_damage = 3.0
+		# 
+		#Movement Speed for Walking Zombie Villager Head. [default: 0.28]
+		# Default: 0.28
+		# Range: 0.0 ~ 1000000.0
+		movement_speed = 0.28
+		# 
+		#Armor for Walking Zombie Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor = 0.0
+		# 
+		#Armor Toughness for Walking Zombie Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		armor_toughness = 0.0
+		# 
+		#Knockback Resistance for Walking Zombie Villager Head. [default: 0.1]
+		# Default: 0.1
+		# Range: 0.0 ~ 1000000.0
+		knockback_resistance = 0.1
+		# 
+		#Follow Range for Walking Zombie Villager Head. [default: 16.0]
+		# Default: 16.0
+		# Range: 0.0 ~ 1000000.0
+		follow_range = 16.0
+		# 
+		#Attack Knockback for Walking Zombie Villager Head. [default: 0.0]
+		# Default: 0.0
+		# Range: 0.0 ~ 1000000.0
+		attack_knockback = 0.0
+		# 
+		#Attack Speed for Walking Zombie Villager Head. [default: 4.0]
+		# Default: 4.0
+		# Range: 0.0 ~ 1000000.0
+		attack_speed = 4.0
+		# 
+		#XP value. [default: 8]
+		# Default: 8
+		# Range: 0 ~ 1000000
+		xpReward = 8
+		# 
+		#Kill count required before this mob's biomass integration rule can trigger.
+		#  -1 uses the data pack value. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		biomassValue = -1
+		# 
+		#Fixed lifetime in ticks for biomass-spawned mobs.
+		#  -1 keeps the current lifetime behavior. [default: -1]
+		# Default: -1
+		# Range: -1 ~ 1000000
+		lifetimeTicks = -1
+		# 
+		#Set to true if this mob ignores fire damage. [default: false]
+		burnImmunity = false
+		# 
+		#Set to true if this mob ignores drowning damage. [default: false]
+		drownImmunity = false
+		# 
+		#Set to true if this mob ignores fall damage. [default: false]
+		fallDamageImmunity = false

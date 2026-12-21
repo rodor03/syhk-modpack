@@ -1,0 +1,41 @@
+{
+  "mod_menu.nameTranslation.optimizations": "         Оптимизации",
+  "modmenu.nameTranslation.optimizations": "         Оптимизации",
+  "mod_menu.descriptionTranslation.optimizations": "Моды на производительность и FPS.",
+  "modmenu.descriptionTranslation.optimizations": "Моды на производительность и FPS.",
+
+  "mod_menu.nameTranslation.fixes": "        Фиксы",
+  "modmenu.nameTranslation.fixes": "        Фиксы",
+  "mod_menu.descriptionTranslation.fixes": "Моды-фиксы багов.",
+  "modmenu.descriptionTranslation.fixes": "Моды-фиксы багов.",
+
+  "mod_menu.nameTranslation.embers": "   Ember's",
+  "modmenu.nameTranslation.embers": "   Ember's",
+  "mod_menu.descriptionTranslation.embers": "Структуры: замки и крепости, подземные комнаты, парящие острова.",
+  "modmenu.descriptionTranslation.embers": "Структуры: замки и крепости, подземные комнаты, парящие острова.",
+
+  "mod_menu.nameTranslation.luminous": "  Luminous",
+  "modmenu.nameTranslation.luminous": "  Luminous",
+  "mod_menu.descriptionTranslation.luminous": "Luminous World и его дополнения: Nether, Beasts, теги.",
+  "modmenu.descriptionTranslation.luminous": "Luminous World и его дополнения: Nether, Beasts, теги.",
+
+  "mod_menu.nameTranslation.yungs_structures": " Структуры YUNG's",
+  "modmenu.nameTranslation.yungs_structures": " Структуры YUNG's",
+  "mod_menu.descriptionTranslation.yungs_structures": "Переработки и дополнения структур от YUNG.",
+  "modmenu.descriptionTranslation.yungs_structures": "Переработки и дополнения структур от YUNG.",
+
+  "mod_menu.nameTranslation.backports": "       Бэкпорты",
+  "modmenu.nameTranslation.backports": "       Бэкпорты",
+  "mod_menu.descriptionTranslation.backports": "Моды, переносящие новые фичи Minecraft в старые версии.",
+  "modmenu.descriptionTranslation.backports": "Моды, переносящие новые фичи Minecraft в старые версии.",
+
+  "mod_menu.nameTranslation.spyglass": "      Подзорная труба",
+  "modmenu.nameTranslation.spyglass": "      Подзорная труба",
+  "mod_menu.descriptionTranslation.spyglass": "Моды, улучшающие подзорную трубу.",
+  "modmenu.descriptionTranslation.spyglass": "Моды, улучшающие подзорную трубу.",
+
+  "mod_menu.nameTranslation.respacks": "     Дополнения ресурспаков",
+  "modmenu.nameTranslation.respacks": "     Дополнения ресурспаков",
+  "mod_menu.descriptionTranslation.respacks": "Моды, расширяющие возможности ресурс-паков.",
+  "modmenu.descriptionTranslation.respacks": "Моды, расширяющие возможности ресурс-паков."
+}

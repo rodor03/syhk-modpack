@@ -1,0 +1,8 @@
+name = "project-1542062"
+filename = "emi_accelerator-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8443/308/emi_accelerator-1.1.4.jar"
+hash-format = "sha1"
+hash = "1bf4bb0f591cb93e7e5610a622151f956a21349a"

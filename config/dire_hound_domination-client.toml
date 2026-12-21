@@ -1,0 +1,10 @@
+#What the addon shows on screen.
+[display]
+	#Show one-time tips in the action bar.
+	showHints = true
+
+#Your Dire Flute.
+[flute]
+	#The tune your flute plays when it calls the Dire: RANDOM, HUNT, LAMENT or NIGHT.
+	#Allowed Values: RANDOM, HUNT, LAMENT, NIGHT
+	fluteTune = "RANDOM"

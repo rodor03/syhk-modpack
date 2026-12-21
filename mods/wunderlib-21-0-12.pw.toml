@@ -1,0 +1,8 @@
+name = "wunderlib-21.0.12"
+filename = "wunderlib-21.0.12.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/7a096a1a3f86-wunderlib-21.0.12.jar"
+hash-format = "sha256"
+hash = "7a096a1a3f863ed84068b29ca3ab3f547de590d13840251804cb29e7f334058d"

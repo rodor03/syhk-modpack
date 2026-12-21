@@ -1,0 +1,25 @@
+["Armor Settings"]
+	#Movement speed bonus from Otherside Leggings (ADD_VALUE operation)
+	#Vanilla base player speed is 0.1. A value of 0.015 gives +15% movement speed (2x stronger than Warden Leggings).
+	#Set to 0.0 to disable
+	# Default: 0.015
+	# Range: 0.0 ~ 0.2
+	othersideSpeedBonus = 0.015
+	#Fix Deeper and Darker Warden Leggings speed bonus.
+	#When true, changes Warden Leggings speed bonus from 0.05 (+50% bug) to 0.007 (+7%).
+	#When false, keeps the original Deeper and Darker value (0.05).
+	fixWardenLeggingsSpeed = true
+
+["Deeper Press Settings"]
+	#Speed multiplier for Deeper Press (how many times faster than regular press)
+	#Default: 2 (2x speed = 50% processing time)
+	#Set to 1 for normal speed, 3 for 3x speed, etc.
+	# Default: 2
+	# Range: 1 ~ 10
+	deeperPressSpeedMultiplier = 2
+	#Stress multiplier for Deeper Press (lower = more efficient)
+	#Default: 0.5 (uses 50% of normal SU)
+	#Set to 1.0 for normal stress, 0.25 for 4x efficiency, etc.
+	# Default: 0.5
+	# Range: 0.1 ~ 2.0
+	deeperPressStressMultiplier = 0.5

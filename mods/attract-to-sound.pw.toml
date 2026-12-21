@@ -1,0 +1,12 @@
+name = "Attract to Sound ([NEO]Forge/Fabric): Sound & Stealth."
+filename = "soundattract-7.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zZluixcp/versions/mSABJIHr/soundattract-7.1.2.jar"
+hash-format = "sha512"
+hash = "844e8a35c7a0ac4397b6fc6fabf543f6e908f663fdf2b61feaa8234ad9d57bc7357af16eef3fdeedd5c8f18fa02301d9b6c821cd48089c474e594cf975338fca"
+
+[update.modrinth]
+mod-id = "zZluixcp"
+version = "mSABJIHr"

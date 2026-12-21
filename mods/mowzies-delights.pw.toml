@@ -1,0 +1,8 @@
+name = "Mowzie's Delights"
+filename = "mowziesdelights-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9438/650/mowziesdelights-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "690ad5306952ac59bdb1c02f883b908aa9d93f8e"

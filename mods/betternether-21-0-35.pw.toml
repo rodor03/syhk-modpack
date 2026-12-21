@@ -1,0 +1,8 @@
+name = "BetterNether-21.0.35"
+filename = "BetterNether-21.0.35.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/abca2ab5eded-BetterNether-21.0.35.jar"
+hash-format = "sha256"
+hash = "abca2ab5eded4db6f6fbe4a1e5bf5eb0adf140adcf277d1b59b50a91dd063619"

@@ -1,0 +1,8 @@
+name = "VanillaBackport X Farmer's Delight Compat"
+filename = "Delightful-Backport-1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8392/795/Delightful-Backport-1.0-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "2ab7909dcde4adc69586ca4a6030fecaa86b2598"

@@ -1,0 +1,8 @@
+name = "Mob Dismemberment (Fabric & NeoForge)"
+filename = "mobdismembermentneoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8491/118/mobdismembermentneoforge-1.21.1-1.4.0.jar"
+hash-format = "sha1"
+hash = "b1b026d4ec2d8cd5c7fb2dc77b88207983abc042"

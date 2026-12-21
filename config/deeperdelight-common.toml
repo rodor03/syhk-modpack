@@ -1,0 +1,13 @@
+#The Hushed effect
+[hushed]
+	#Wardens cannot sniff out or target a player with Hushed II, until that player hurts them.
+	wardenIgnoresHushedII = true
+	#Hushed ends when you attack something.
+	breakOnAttack = true
+	#Hushed ends when you take damage.
+	breakOnDamage = true
+
+#The Echolocation effect (1.1)
+[echolocation]
+	#Each ping is a vibration from the player: sculk sensors, shriekers and wardens hear it unless the player has Hushed II.
+	pingMakesVibration = true

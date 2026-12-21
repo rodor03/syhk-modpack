@@ -1,0 +1,14 @@
+##########################################################################################################
+# experimental
+#--------------------------------------------------------------------------------------------------------#
+# Experimental
+#  Client-side rendering switches.
+##########################################################################################################
+# 
+[experimental]
+	# 
+	#Set to false to restore line-of-sight culling for parasites. [default: true]
+	disableParasiteOcclusion = true
+	# 
+	#Show bone arrows stuck in living mobs, not just players. [default: true]
+	showStuckArrowsOnMobs = true

@@ -1,0 +1,8 @@
+name = "SRPCalamity-1.12.2-0.4.5"
+filename = "SRPCalamity-1.12.2-0.4.5.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/6a562ccf3f01-SRPCalamity-1.12.2-0.4.5.jar"
+hash-format = "sha256"
+hash = "6a562ccf3f01c5ae546ba118f396e452b23556f12d4707061ce3eae042462528"

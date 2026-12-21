@@ -1,0 +1,8 @@
+name = "GoblinTraders-WeaponsPlus-1.21.1-1.1.0"
+filename = "GoblinTraders-WeaponsPlus-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/47361b8ac548-GoblinTraders-WeaponsPlus-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "47361b8ac5489094c92d5f925678698e65aa0bc84f371c8cafbb0b89d98cc546"

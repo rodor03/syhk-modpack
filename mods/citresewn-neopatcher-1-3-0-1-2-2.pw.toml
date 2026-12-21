@@ -1,0 +1,8 @@
+name = "citresewn_neopatcher-1.3.0-1.2.2"
+filename = "citresewn_neopatcher-1.3.0-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/b9c2f506c5ca-citresewn_neopatcher-1.3.0-1.2.2.jar"
+hash-format = "sha256"
+hash = "b9c2f506c5ca2cc2ebf5c8026daa77f0247befdfb397cbdd20d4b4209379a564"

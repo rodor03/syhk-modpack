@@ -1,0 +1,12 @@
+name = "VanillaWeatherPlus"
+filename = "vanillaweatherplus-5.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/w1K7u2Lu/versions/4BkA6BAv/vanillaweatherplus-5.0.0.jar"
+hash-format = "sha512"
+hash = "427f77ba09fa0b641072cb86d2b1b05c384070481ab0595edc2fbbe837563a9424ba6489cdcb0abbc60a57d1d6b83213ea19d4f4a87d06f1df85debf75e2d212"
+
+[update.modrinth]
+mod-id = "w1K7u2Lu"
+version = "4BkA6BAv"

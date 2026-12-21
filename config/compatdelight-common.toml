@@ -1,0 +1,6 @@
+[compat]
+	mowziesmobs = false
+	deeperdarker = false
+
+[features]
+	sweet_delight = false

@@ -1,0 +1,8 @@
+name = "Mobs Attempt Parkour Updated"
+filename = "mobs_attempt_parkour-1.0.1+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9206/159/mobs_attempt_parkour-1.0.1%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "28fad82721ba0232d8fff570670f162ff6e3ea24"

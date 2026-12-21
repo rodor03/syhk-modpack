@@ -1,0 +1,12 @@
+name = "MapMipMapMod"
+filename = "mapmipmapmod-1.2.0+mc1.21-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZMB5SUke/versions/vvLOYVgh/mapmipmapmod-1.2.0%2Bmc1.21-1.jar"
+hash-format = "sha512"
+hash = "55f8b13615ab9450162d5b939facfdc8152a947028d707f6727ef62d448e1966e52c693b70bb3950c6bdf6dc7a6bb9e633186d90e3393b980aee31608f0ffa13"
+
+[update.modrinth]
+mod-id = "ZMB5SUke"
+version = "vvLOYVgh"

@@ -1,0 +1,8 @@
+name = "Cruor"
+filename = "cruor-neoforge-1.21.1-0.2.0-hotfix-beta.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10463/583/cruor-neoforge-1.21.1-0.2.0-hotfix-beta.jar"
+hash-format = "sha1"
+hash = "b15f01d440d09c6de90252bbf22d4235ea29ba9b"

@@ -1,0 +1,8 @@
+name = "AutochefsDelight-1.21.1-NeoForge-2.1.1"
+filename = "AutochefsDelight-1.21.1-NeoForge-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/c8f280678fac-AutochefsDelight-1.21.1-NeoForge-2.1.1.jar"
+hash-format = "sha256"
+hash = "c8f280678fac8777480eef3219bbbc46068a19a0d32a8fc220943e53a49c30e1"

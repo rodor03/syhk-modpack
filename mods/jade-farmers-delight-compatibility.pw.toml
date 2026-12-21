@@ -1,0 +1,8 @@
+name = "Jade / Farmers Delight | Compatibility"
+filename = "jade-farmers-delight-compat-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8710/272/jade-farmers-delight-compat-1.21.1-neoforge-1.0.0.jar"
+hash-format = "sha1"
+hash = "23decefd58bc20dbb6cc7c50a8c0e0659fff74fe"

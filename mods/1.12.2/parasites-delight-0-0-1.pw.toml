@@ -1,0 +1,8 @@
+name = "Parasites' Delight-0.0.1"
+filename = "Parasites' Delight-0.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/49c4b0f02d5c-Parasites__Delight-0.0.1.jar"
+hash-format = "sha256"
+hash = "49c4b0f02d5cb5f4ac47c19daee610e8c23ea8ea07f89f27b8752ce6642a0a23"

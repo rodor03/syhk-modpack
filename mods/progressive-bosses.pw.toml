@@ -1,0 +1,12 @@
+name = "Progressive Bosses"
+filename = "progressivebosses-5.0.1.1-alpha.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zxspe0HA/versions/kkb2WMdc/progressivebosses-5.0.1.1-alpha.jar"
+hash-format = "sha512"
+hash = "1a77295a64e98ff55e4bc3d1f394041de7bf709db7ec450777ad6e046bf9a69f80383c7c6177e05ee6e4b258b6f56f254fd75e93cfa4375da2b63a3276d6fc80"
+
+[update.modrinth]
+mod-id = "Zxspe0HA"
+version = "kkb2WMdc"

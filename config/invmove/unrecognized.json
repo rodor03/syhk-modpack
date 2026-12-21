@@ -1,0 +1,25 @@
+{
+  "allowMovement": {
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "punchymoves.client.emote.EmoteWheelScreen": true,
+    "com.purescale.client.gui.PurescaleOptionsScreen": true,
+    "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
+    "vazkii.patchouli.client.book.gui.GuiBookEntry": true,
+    "dev.xkmc.l2hostility.content.menu.tab.DifficultyScreen": true,
+    "dev.xkmc.l2tabs.compat.common.CuriosListScreen": true,
+    "dev.xkmc.l2tabs.tabs.contents.AttributeScreen": true,
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "net.minecraft.client.gui.screens.ConfirmLinkScreen": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "com.maxim.resolutionscaler.client.GgtuSettingsScreen": true,
+    "gg.essential.gui.friends.SocialMenu": true,
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true
+  },
+  "hideBackground": {
+    "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
+    "dev.xkmc.l2hostility.content.menu.tab.DifficultyScreen": true,
+    "dev.xkmc.l2tabs.compat.common.CuriosListScreen": true,
+    "dev.xkmc.l2tabs.tabs.contents.AttributeScreen": true,
+    "net.minecraft.client.gui.screens.social.SocialInteractionsScreen": true
+  }
+}

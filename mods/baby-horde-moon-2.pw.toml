@@ -1,0 +1,12 @@
+name = "Baby Horde Moon 2"
+filename = "Baby-Moon2-1.21.1-NeoForge-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VEFhu3Ox/versions/RcDdrDI4/Baby-Moon2-1.21.1-NeoForge-1.0.1.jar"
+hash-format = "sha512"
+hash = "c988e97dfc180c95d3f42a806176e0c0e4a4f37a596ad0259c842aa4a8888d59ec64fa81c5b23b09226f7df5302d767e3db958360f6d1a44175eb6f4346685f0"
+
+[update.modrinth]
+mod-id = "VEFhu3Ox"
+version = "RcDdrDI4"

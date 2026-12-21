@@ -1,0 +1,8 @@
+name = "New Classic Battle Towers"
+filename = "new_classic_battle_towers-1.0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5792/371/new_classic_battle_towers-1.0.2-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "aae457f68a4fb79466fb209f5011839f01dff0c0"

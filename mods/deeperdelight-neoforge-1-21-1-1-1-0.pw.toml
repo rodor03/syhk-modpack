@@ -1,0 +1,8 @@
+name = "deeperdelight-neoforge-1.21.1-1.1.0"
+filename = "deeperdelight-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/f196fc7dc7a6-deeperdelight-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "f196fc7dc7a65f6989967f001811e08228d108dea13a38c8564e746240f8ab9b"

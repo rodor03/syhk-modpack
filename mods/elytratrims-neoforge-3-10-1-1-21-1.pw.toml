@@ -1,0 +1,8 @@
+name = "elytratrims-neoforge-3.10.1+1.21.1"
+filename = "elytratrims-neoforge-3.10.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/2fbcf1060f91-elytratrims-neoforge-3.10.1_1.21.1.jar"
+hash-format = "sha256"
+hash = "2fbcf1060f9184f60467655a37cabd5cadec6c59f0220c1220251b85490fc6e1"

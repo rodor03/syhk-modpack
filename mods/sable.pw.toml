@@ -1,0 +1,8 @@
+name = "sable-neoforge-1.21.1-2.0.7"
+filename = "sable-neoforge-1.21.1-2.0.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/23af03ee9c31-sable-neoforge-1.21.1-2.0.7.jar"
+hash-format = "sha256"
+hash = "23af03ee9c31cdbc9b950e32187e9530ba7249204b04ba1b2aa359c22644e256"

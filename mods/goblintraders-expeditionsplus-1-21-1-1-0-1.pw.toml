@@ -1,0 +1,8 @@
+name = "GoblinTraders-ExpeditionsPlus-1.21.1-1.0.1"
+filename = "GoblinTraders-ExpeditionsPlus-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/fa746b7477ad-GoblinTraders-ExpeditionsPlus-1.21.1-1.0.1.jar"
+hash-format = "sha256"
+hash = "fa746b7477ad5496642f1a5e5ab04b303c39581069aeb1d56d318c31000f0086"

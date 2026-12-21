@@ -1,0 +1,12 @@
+name = "Quark Backported"
+filename = "quark_backported-1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iRjR5p1d/versions/LZ7QJgKg/quark_backported-1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "8b1e857ce523e2c6b06a7105a8c3e1225bf77454b969452ec930a238d2160587c1198112298bef4ee83b0c9af0f3db3c4663c0ee8da53d7640dfee166ffd133b"
+
+[update.modrinth]
+mod-id = "iRjR5p1d"
+version = "LZ7QJgKg"

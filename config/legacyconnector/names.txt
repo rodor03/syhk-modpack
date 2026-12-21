@@ -1,0 +1,111 @@
+# Legacy Connector: the names legacy content resolved to on the last start (docs/wiki/Name-Mappings.md). Written on every
+# server start; edits here are overwritten. To rename, set dimensions.names / biomes.names / blocks.names / effects.names in
+# config/legacyconnector.properties (modid:legacy:name). source: config (your entry), list (shipped), name (the content's own name: English name or name key),
+# derived (none: the id the layer always gave it).
+
+[dimension] 0
+mod  legacy  id  source
+
+[biome] 6
+mod           legacy  id                                   source
+srparasites   44      srparasites:biomeparasite_shrouded   derived
+srparasites   45      srparasites:biomeparasite_harlequin  derived
+wyrmsofnyrus  40      wyrmsofnyrus:creeped_lands           derived
+wyrmsofnyrus  41      wyrmsofnyrus:hexed_garden            derived
+wyrmsofnyrus  42      wyrmsofnyrus:cooled_creeplands       derived
+wyrmsofnyrus  43      wyrmsofnyrus:the_meltdown            derived
+
+[block-item] 89 renamed
+mod          legacy                    id                                              source
+srparasites  evolutionlure_1           srparasites:evolutionlure_two                   cached
+srparasites  evolutionlure_2           srparasites:evolutionlure_three                 cached
+srparasites  evolutionlure_3           srparasites:evolutionlure_four                  cached
+srparasites  evolutionlure_4           srparasites:evolutionlure_five                  cached
+srparasites  evolutionlure_5           srparasites:evolutionlure_six                   cached
+srparasites  evolutionlure_6           srparasites:evolutionlure_seven                 cached
+srparasites  evolutionlure_7           srparasites:evolutionlure_eight                 cached
+srparasites  evolutionlure_8           srparasites:evolutionlure_nine                  cached
+srparasites  evolutionlure_9           srparasites:evolutionlure_ten                   cached
+srparasites  goreada_1                 srparasites:goreada_small                       cached
+srparasites  goreada_2                 srparasites:goreada_big                         cached
+srparasites  gorefer_1                 srparasites:gorefer_small                       cached
+srparasites  gorefer_2                 srparasites:gorefer_big                         cached
+srparasites  goremar_1                 srparasites:goremar_small                       cached
+srparasites  goremar_2                 srparasites:goremar_big                         cached
+srparasites  gorepri_1                 srparasites:gorepri_small                       cached
+srparasites  gorepri_2                 srparasites:gorepri_big                         cached
+srparasites  gorepur_1                 srparasites:gorepur_small                       cached
+srparasites  gorepur_2                 srparasites:gorepur_big                         cached
+srparasites  goresim_1                 srparasites:goresim_small                       cached
+srparasites  goresim_2                 srparasites:goresim_big                         cached
+srparasites  infestedbush_1            srparasites:infestedbush_grass1                 cached
+srparasites  infestedbush_2            srparasites:infestedbush_flower1                cached
+srparasites  infestedbush_3            srparasites:infestedbush_spine                  cached
+srparasites  infestedbush_4            srparasites:infestedbush_vine                   cached
+srparasites  infestedbush_5            srparasites:infestedbush_arc                    cached
+srparasites  infestedore_1             srparasites:infestedore_dia                     cached
+srparasites  infestedore_2             srparasites:infestedore_eme                     cached
+srparasites  infestedore_3             srparasites:infestedore_gol                     cached
+srparasites  infestedore_4             srparasites:infestedore_iro                     cached
+srparasites  infestedore_5             srparasites:infestedore_lap                     cached
+srparasites  infestedore_6             srparasites:infestedore_red                     cached
+srparasites  infestedore_7             srparasites:infestedore_un                      cached
+srparasites  parasitebush_1            srparasites:parasitebush_bine                   cached
+srparasites  parasitebush_2            srparasites:parasitebush_pop                    cached
+srparasites  parasitebush_3            srparasites:parasitebush_eye                    cached
+srparasites  parasitebush_4            srparasites:parasitebush_tooh                   cached
+srparasites  parasitecanister_1        srparasites:parasitecanister_cyst               cached
+srparasites  parasitecanister_2        srparasites:parasitecanister_lump               cached
+srparasites  parasitecanister_3        srparasites:parasitecanister_bag                cached
+srparasites  parasiteloot_1            srparasites:parasiteloot_uncommon               cached
+srparasites  parasiteloot_2            srparasites:parasiteloot_rare                   cached
+srparasites  parasiteplank_1           srparasites:parasiteplank_deadheads             cached
+srparasites  parasiterubble_1          srparasites:parasiterubble_bone                 cached
+srparasites  parasiterubble_10         srparasites:parasiterubble_weathbs              cached
+srparasites  parasiterubble_11         srparasites:parasiterubble_weathbc              cached
+srparasites  parasiterubble_12         srparasites:parasiterubble_weathbcs             cached
+srparasites  parasiterubble_13         srparasites:parasiterubble_weathfs              cached
+srparasites  parasiterubble_14         srparasites:parasiterubble_weathfss             cached
+srparasites  parasiterubble_2          srparasites:parasiterubble_stone                cached
+srparasites  parasiterubble_3          srparasites:parasiterubble_stonedebris          cached
+srparasites  parasiterubble_4          srparasites:parasiterubble_wood                 cached
+srparasites  parasiterubble_5          srparasites:parasiterubble_bricks               cached
+srparasites  parasiterubble_6          srparasites:parasiterubble_metal                cached
+srparasites  parasiterubble_7          srparasites:parasiterubble_obsidian             cached
+srparasites  parasiterubble_8          srparasites:parasiterubble_fungus               cached
+srparasites  parasiterubble_9          srparasites:parasiterubble_weathb               cached
+srparasites  parasiterubbledense_1     srparasites:parasiterubbledense_biome           cached
+srparasites  parasiterubbledense_2     srparasites:parasiterubbledense_colony          cached
+srparasites  parasiterubbleslabhalf_1  srparasites:parasiterubbleslabhalf_bone         cached
+srparasites  parasiterubbleslabhalf_2  srparasites:parasiterubbleslabhalf_stone        cached
+srparasites  parasiterubbleslabhalf_3  srparasites:parasiterubbleslabhalf_stonedebris  cached
+srparasites  parasiterubbleslabhalf_4  srparasites:parasiterubbleslabhalf_wood         cached
+srparasites  parasiterubbleslabhalf_5  srparasites:parasiterubbleslabhalf_bricks       cached
+srparasites  parasiterubbleslabhalf_6  srparasites:parasiterubbleslabhalf_metal        cached
+srparasites  parasiterubbleslabhalf_7  srparasites:parasiterubbleslabhalf_obsidian     cached
+srparasites  parasitesapling_1         srparasites:parasitesapling_treethin            cached
+srparasites  parasitesapling_2         srparasites:parasitesapling_flowertall          cached
+srparasites  parasitesapling_3         srparasites:parasitesapling_consumed            cached
+srparasites  parasitesapling_4         srparasites:parasitesapling_deadhead            cached
+srparasites  parasitesapling_5         srparasites:parasitesapling_infested            cached
+srparasites  parasitestain_1           srparasites:parasitestain_mud                   cached
+srparasites  parasitestain_2           srparasites:parasitestain_flesh                 cached
+srparasites  parasitestain_3           srparasites:parasitestain_feeler                cached
+srparasites  parasitestain_4           srparasites:parasitestain_spore                 cached
+srparasites  parasitestain_5           srparasites:parasitestain_red                   cached
+srparasites  parasitestain_6           srparasites:parasitestain_sackflesh             cached
+srparasites  parasitestainslabhalf_1   srparasites:parasitestainslabhalf_mud           cached
+srparasites  parasitestainslabhalf_2   srparasites:parasitestainslabhalf_sflesh        cached
+srparasites  parasitestainslabhalf_3   srparasites:parasitestainslabhalf_feeler        cached
+srparasites  parasitestainslabhalf_4   srparasites:parasitestainslabhalf_spore         cached
+srparasites  parasitestainslabhalf_5   srparasites:parasitestainslabhalf_red           cached
+srparasites  parasitestainslabhalf_6   srparasites:parasitestainslabhalf_sackflesh     cached
+srparasites  parasitetrunk_1           srparasites:parasitetrunk_tree                  cached
+srparasites  parasitetrunk_2           srparasites:parasitetrunk_plant                 cached
+srparasites  parasitetrunk_3           srparasites:parasitetrunk_circle                cached
+srparasites  parasitetrunk_4           srparasites:parasitetrunk_deadhead              cached
+srparasites  srpweb_1                  srparasites:srpweb_two                          cached
+srparasites  srpweb_2                  srparasites:srpweb_three                        cached
+
+[effect] 0
+mod  legacy  id  source

@@ -1,0 +1,8 @@
+name = "chefsdelight-1.0.6"
+filename = "chefsdelight-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/e89ccae88366-chefsdelight-1.0.6.jar"
+hash-format = "sha256"
+hash = "e89ccae883669019178c4c157489dff68382e6f9001b8067f1cee06b5b8b4ba2"

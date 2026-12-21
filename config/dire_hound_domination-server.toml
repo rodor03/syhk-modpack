@@ -1,0 +1,134 @@
+#The Dire itself: taming, strength and resurrection.
+[dire]
+	#A wild Dire Hound Leader can be dominated once its health falls to this percent.
+	# Default: 25
+	# Range: 5 ~ 75
+	ritualThresholdPercent = 25
+	#Blocks around the leader in which its pack must be defeated before the ritual.
+	# Default: 32
+	# Range: 8 ~ 96
+	packRadius = 32
+	#Maximum health of a tamed Dire. Applies the next time the Dire loads.
+	# Default: 220.0
+	# Range: 50.0 ~ 1000.0
+	health = 220.0
+	#Attack damage of a tamed Dire, before iron fangs.
+	# Default: 18.0
+	# Range: 1.0 ~ 100.0
+	damage = 18.0
+	#Armor points of a tamed Dire (30 is the game's cap).
+	# Default: 20.0
+	# Range: 0.0 ~ 30.0
+	armor = 20.0
+	#Armor toughness of a tamed Dire: how well its armor holds against heavy hits.
+	# Default: 8.0
+	# Range: 0.0 ~ 20.0
+	armorToughness = 8.0
+	#How much knockback a tamed Dire ignores, in percent.
+	# Default: 80
+	# Range: 0 ~ 100
+	knockbackResistancePercent = 80
+	#The item offered on the Dire collar to bring a fallen Dire back (namespace:item).
+	#An unknown id falls back to Born in Chaos' Totem of Death.
+	resurrectionOffering = "born_in_chaos_v1:death_totem"
+
+#Fighting: the pack howl, the ground slam and the rage that protects the owner.
+[combat]
+	#Let the Dire howl in battle to summon Dread Hounds.
+	howlEnabled = true
+	#Seconds between two pack howls.
+	# Default: 45
+	# Range: 5 ~ 600
+	howlCooldownSeconds = 45
+	#Seconds a summoned hound stays at most before it leaves.
+	# Default: 180
+	# Range: 10 ~ 1200
+	houndLifetimeSeconds = 180
+	#Maximum health of each summoned hound.
+	# Default: 17.0
+	# Range: 1.0 ~ 200.0
+	houndHealth = 17.0
+	#Attack damage of each summoned hound.
+	# Default: 5.0
+	# Range: 0.0 ~ 50.0
+	houndDamage = 5.0
+	#Let the Dire slam the ground when it is surrounded.
+	groundSlamEnabled = true
+	#Seconds between two ground slams.
+	# Default: 15
+	# Range: 1 ~ 120
+	slamCooldownSeconds = 15
+	#Reach of the ground slam, in blocks.
+	# Default: 4.0
+	# Range: 2.0 ~ 10.0
+	slamRadius = 4.0
+	#How many enemies must be close before the Dire slams.
+	# Default: 2
+	# Range: 1 ~ 10
+	slamMinHostiles = 2
+	#Slam damage, in percent of the Dire's attack damage.
+	# Default: 60
+	# Range: 0 ~ 300
+	slamDamagePercent = 60
+	#When its owner is badly hurt, the Dire gets strength, speed and resistance.
+	protectOwnerEnabled = true
+	#The owner's health, in percent, at or below which the rage starts.
+	# Default: 30
+	# Range: 5 ~ 90
+	protectOwnerHealthPercent = 30
+	#Seconds the rage lasts each time it is renewed.
+	# Default: 8
+	# Range: 1 ~ 60
+	protectOwnerDurationSeconds = 8
+
+#Daily life: following, guarding, sleeping and healing.
+[daily]
+	#Let a guarding Dire sleep at night.
+	sleepEnabled = true
+	#Food allowed to heal a tamed Dire. Entries are item ids (namespace:item) or item tags (#namespace:tag).
+	#Unknown items or tags are ignored.
+	healingFoods = ["minecraft:beef", "minecraft:cooked_beef", "minecraft:porkchop", "minecraft:cooked_porkchop", "minecraft:mutton", "minecraft:cooked_mutton", "minecraft:chicken", "minecraft:cooked_chicken", "minecraft:rabbit", "minecraft:cooked_rabbit", "born_in_chaos_v1:smoked_flesh", "born_in_chaos_v1:smoked_monster_flesh", "born_in_chaos_v1:smoked_fish"]
+	#Play a short growl when the Dire rises from its shadow.
+	emergeSoundEnabled = true
+	#Blocks the Dire lets its owner walk away before it follows.
+	# Default: 7
+	# Range: 2 ~ 20
+	followDistance = 7
+	#Blocks from its owner past which a following Dire teleports back.
+	# Default: 32
+	# Range: 12 ~ 128
+	teleportDistance = 32
+	#A monster hunting the owner this close (blocks) is attacked first.
+	# Default: 12
+	# Range: 2 ~ 48
+	defendOwnerRadius = 12
+	#Blocks within which the Dire spots monsters on its own.
+	# Default: 24
+	# Range: 4 ~ 64
+	hostileTargetRange = 24
+	#A guarding Dire attacks monsters this close (blocks) to its post.
+	# Default: 8
+	# Range: 2 ~ 32
+	guardRadius = 8
+	#A guarding Dire gives up a chase this far (blocks) from its post. Never below the guard radius.
+	# Default: 16
+	# Range: 4 ~ 64
+	guardLeash = 16
+	#How far (blocks) the flute reaches to point the Dire at prey.
+	# Default: 64
+	# Range: 8 ~ 128
+	fluteRange = 64
+	#How far (blocks) the Dire and its hounds hear their owner's orders.
+	# Default: 96
+	# Range: 16 ~ 256
+	commandRange = 96
+	#Health given back by each piece of food.
+	# Default: 16.0
+	# Range: 1.0 ~ 100.0
+	healPerFood = 16.0
+	#Health the Dire gets back when it kills a skeleton.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	skeletonKillHeal = 10.0
+	#A sleeping Dire slowly gets health back.
+	sleepRegenEnabled = true

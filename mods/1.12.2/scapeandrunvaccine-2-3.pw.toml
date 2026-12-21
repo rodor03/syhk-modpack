@@ -1,0 +1,8 @@
+name = "scapeandrunvaccine-2.3"
+filename = "scapeandrunvaccine-2.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/ae9d08a89fa9-scapeandrunvaccine-2.3.jar"
+hash-format = "sha256"
+hash = "ae9d08a89fa95b0688696b1fe6c5275500ed9342facaeefe1c33a74a430291a6"

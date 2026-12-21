@@ -1,0 +1,8 @@
+name = "Multi Mine"
+filename = "multimine-1.21.1.1NF.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5754/479/multimine-1.21.1.1NF.jar"
+hash-format = "sha1"
+hash = "02887753c14ca8e016532ad14b8fbe6290f3ec91"

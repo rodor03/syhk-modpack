@@ -1,0 +1,8 @@
+name = "cataclysm_betterfortresses-1.0.0"
+filename = "cataclysm_betterfortresses-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/c0f48a471ebc-cataclysm_betterfortresses-1.0.0.jar"
+hash-format = "sha256"
+hash = "c0f48a471ebc1df493eb4a1c6de4b7cc0298fe62d3261f1623fdc97dd3bd42bd"

@@ -1,0 +1,12 @@
+name = "Aggro Fix"
+filename = "aggrofix-3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sadaZczX/versions/Wv8mledM/aggrofix-3.0.1.jar"
+hash-format = "sha512"
+hash = "26dd12ba344e538d92a67362bb0e5d2f7cfba5b57494ad7f05689ef2a5a8c3a183cc3fb36481688163de011b66ccea290add1310bab56075246dd429ba06e03d"
+
+[update.modrinth]
+mod-id = "sadaZczX"
+version = "Wv8mledM"

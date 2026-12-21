@@ -1,0 +1,12 @@
+name = "Dense Flowers"
+filename = "dense-flowers-0.2.2+mc1.21.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ud3A1Fat/versions/X3hByxU6/dense-flowers-0.2.2%2Bmc1.21.0.jar"
+hash-format = "sha512"
+hash = "afd5b9e0f0c78c49cc1db29bfe83849f3ae48ee312b738e1e5b2bb95e9da815fdbfc9eeb7b9bd26a0362d4e61af4a54f4597cd658b48aef53fee6e712564e770"
+
+[update.modrinth]
+mod-id = "Ud3A1Fat"
+version = "X3hByxU6"

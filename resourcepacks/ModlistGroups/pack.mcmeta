@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Better ModList group names",
+    "pack_format": 34,
+    "min_format": 15,
+    "max_format": 88,
+    "supported_formats": [15, 34, 64]
+  }
+}

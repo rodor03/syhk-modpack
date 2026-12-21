@@ -1,0 +1,281 @@
+	[Goblins."Enchanter Goblin"]
+		#Whether the Enchanter Goblin can fight back.
+		"Can Attack Back" = true
+		#Ambient grunt sound interval in game ticks (20 ticks = 1 second at normal server speed).
+		# Default: 80
+		# Range: > 1
+		"Grunt Noise Interval" = 80
+		#Delay before trades can restock, in game ticks (20 ticks = 1 second). Set to -1 to disable restocking.
+		# Default: 48000
+		# Range: > -1
+		"Restock Delay" = 48000
+		#Interval between natural Enchanter Goblin spawn attempts in The End, in game ticks (20 ticks = 1 second).
+		# Default: 12000
+		# Range: > 1
+		"Spawn Interval" = 12000
+		#Minimum Y level for natural Enchanter Goblin spawning. If minimum exceeds maximum, the two bounds are swapped for spawning only.
+		# Default: -64
+		# Range: -64 ~ 320
+		"Trader Min Spawn Level" = -64
+		#Maximum Y level for natural Enchanter Goblin spawning. Reversed bounds are accepted without rewriting the saved configuration.
+		# Default: 320
+		# Range: -64 ~ 320
+		"Trader Max Spawn Level" = 320
+		#Percentage chance per natural Enchanter Goblin spawn attempt: 0 = never, 100 = always attempt (valid spawn position and population limits still required).
+		# Default: 25
+		# Range: 0 ~ 100
+		"Trader Spawn Chance" = 25
+		#Initial delay before natural Enchanter Goblin spawning begins, in game ticks (20 ticks = 1 second). Applies to each new server/world session.
+		# Default: 24000
+		# Range: > 0
+		"Trader Spawn Delay" = 24000
+		#Favourite food name, e.g. Apple, Carrot, Chorus Fruit or Golden Apple. For modded foods, use namespace:path. Existing item IDs still work.
+		#Invalid, missing or non-food items fall back to this goblin's default food. Chorus Fruit does not teleport goblins.
+		"Favourite Food" = "Chorus Fruit"
+
+			[Goblins."Enchanter Goblin".Trades.Common]
+				#Chance that this trade rarity is included. 0.0 = never, 1.0 = always.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0
+				"Include Chance" = 1.0
+				#Maximum number of trades from this rarity. If minimum exceeds maximum, the two bounds are swapped when generating new offers.
+				# Default: 3
+				# Range: 0 ~ 3
+				"Max Amount" = 3
+				#Minimum number of trades from this rarity. Changes apply to newly generated offers; saved offers are preserved.
+				# Default: 3
+				# Range: 0 ~ 3
+				"Min Amount" = 3
+
+			[Goblins."Enchanter Goblin".Trades.Uncommon]
+				#Chance that this trade rarity is included. 0.0 = never, 1.0 = always.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0
+				"Include Chance" = 1.0
+				#Maximum number of trades from this rarity. If minimum exceeds maximum, the two bounds are swapped when generating new offers.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Max Amount" = 2
+				#Minimum number of trades from this rarity. Changes apply to newly generated offers; saved offers are preserved.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Min Amount" = 2
+
+			[Goblins."Enchanter Goblin".Trades.Rare]
+				#Chance that this trade rarity is included. 0.0 = never, 1.0 = always.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0
+				"Include Chance" = 1.0
+				#Maximum number of trades from this rarity. If minimum exceeds maximum, the two bounds are swapped when generating new offers.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Max Amount" = 2
+				#Minimum number of trades from this rarity. Changes apply to newly generated offers; saved offers are preserved.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Min Amount" = 2
+
+			[Goblins."Enchanter Goblin".Trades.Epic]
+				#Chance that this trade rarity is included. 0.0 = never, 1.0 = always.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0
+				"Include Chance" = 1.0
+				#Maximum number of trades from this rarity. If minimum exceeds maximum, the two bounds are swapped when generating new offers.
+				# Default: 1
+				# Range: 0 ~ 1
+				"Max Amount" = 1
+				#Minimum number of trades from this rarity. Changes apply to newly generated offers; saved offers are preserved.
+				# Default: 1
+				# Range: 0 ~ 1
+				"Min Amount" = 1
+
+			[Goblins."Enchanter Goblin".Trades.Legendary]
+				#Chance that this trade rarity is included. 0.0 = never, 1.0 = always.
+				# Default: 1.0
+				# Range: 0.0 ~ 1.0
+				"Include Chance" = 1.0
+				#Maximum number of trades from this rarity. If minimum exceeds maximum, the two bounds are swapped when generating new offers.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Max Amount" = 2
+				#Minimum number of trades from this rarity. Changes apply to newly generated offers; saved offers are preserved.
+				# Default: 2
+				# Range: 0 ~ 2
+				"Min Amount" = 2
+
+		[Goblins."Enchanter Goblin"."Population and Spawning"]
+			#Maximum living goblins of this type near the player or spawn position. 0 disables the limit. Counts loaded goblins only, including named goblins. Existing goblins are never removed.
+			# Default: 3
+			# Range: 0 ~ 1024
+			"Maximum Nearby Goblins" = 3
+			#Population check radius in blocks (three-dimensional distance).
+			# Default: 64
+			# Range: 1 ~ 128
+			"Population Check Radius" = 64
+			#Minimum spawn search offset in blocks. Uses each trader's original search geometry. If greater than the maximum, it is clamped to the maximum.
+			# Default: 5
+			# Range: 0 ~ 128
+			"Minimum Spawning Distance" = 5
+			#Maximum spawn search offset per axis in blocks, not a spherical radius. The original vertical ground search is preserved.
+			# Default: 16
+			# Range: 1 ~ 128
+			"Maximum Spawning Distance" = 16
+
+		[Goblins."Enchanter Goblin"."Despawning and Persistence"]
+			#Lifetime in loaded server ticks for newly naturally spawned Enchanter Goblins. Existing countdowns are preserved.
+			# Default: 24000
+			# Range: > 0
+			"Despawn Delay" = 24000
+			#Allow natural despawning after the saved countdown expires. Does not affect death or explicit removal.
+			#Set the initial despawn delay above.
+			"Enable Natural Despawning" = true
+			#Minimum three-dimensional distance from the nearest non-spectator player after the countdown expires. Goblins with no nearby player are checked only while loaded.
+			# Default: 32
+			# Range: 0 ~ 1024
+			"Minimum Despawn Distance" = 32
+			#Protect named goblins. Explicitly persistent goblins remain protected.
+			"Prevent Despawning When Named" = true
+			#Protect goblins that have completed at least one trade. Uses the existing saved trade history.
+			"Prevent Despawning After Trading" = false
+
+	[Goblins."Goblin Trader"]
+		#Favourite food name, e.g. Apple, Carrot, Chorus Fruit or Golden Apple. For modded foods, use namespace:path. Existing item IDs still work.
+		#Invalid, missing or non-food items fall back to this goblin's default food. Chorus Fruit does not teleport goblins.
+		"Favourite Food" = "Apple"
+
+		[Goblins."Goblin Trader"."Population and Spawning"]
+			#Maximum living goblins of this type near the player or spawn position. 0 disables the limit. Counts loaded goblins only, including named goblins. Existing goblins are never removed.
+			# Default: 3
+			# Range: 0 ~ 1024
+			"Maximum Nearby Goblins" = 3
+			#Population check radius in blocks (three-dimensional distance).
+			# Default: 64
+			# Range: 1 ~ 128
+			"Population Check Radius" = 64
+			#Minimum spawn search offset in blocks. Uses each trader's original search geometry. If greater than the maximum, it is clamped to the maximum.
+			# Default: 5
+			# Range: 0 ~ 128
+			"Minimum Spawning Distance" = 5
+			#Maximum spawn search offset per axis in blocks, not a spherical radius. The original vertical ground search is preserved.
+			# Default: 16
+			# Range: 1 ~ 128
+			"Maximum Spawning Distance" = 16
+
+		[Goblins."Goblin Trader"."Despawning and Persistence"]
+			#Allow natural despawning after the saved countdown expires. Does not affect death or explicit removal.
+			#Set the initial despawn delay in the original Goblin Traders configuration.
+			"Enable Natural Despawning" = true
+			#Minimum three-dimensional distance from the nearest non-spectator player after the countdown expires. Goblins with no nearby player are checked only while loaded.
+			# Default: 32
+			# Range: 0 ~ 1024
+			"Minimum Despawn Distance" = 32
+			#Protect named goblins when the original Goblin Traders Prevent Despawn If Named setting is also enabled. Explicitly persistent goblins remain protected.
+			"Prevent Despawning When Named" = true
+			#Protect goblins that have completed at least one trade. Uses the existing saved trade history.
+			"Prevent Despawning After Trading" = false
+
+	[Goblins."Vein Goblin Trader"]
+		#Favourite food name, e.g. Apple, Carrot, Chorus Fruit or Golden Apple. For modded foods, use namespace:path. Existing item IDs still work.
+		#Invalid, missing or non-food items fall back to this goblin's default food. Chorus Fruit does not teleport goblins.
+		"Favourite Food" = "Carrot"
+
+		[Goblins."Vein Goblin Trader"."Population and Spawning"]
+			#Maximum living goblins of this type near the player or spawn position. 0 disables the limit. Counts loaded goblins only, including named goblins. Existing goblins are never removed.
+			# Default: 3
+			# Range: 0 ~ 1024
+			"Maximum Nearby Goblins" = 3
+			#Population check radius in blocks (three-dimensional distance).
+			# Default: 64
+			# Range: 1 ~ 128
+			"Population Check Radius" = 64
+			#Minimum spawn search offset in blocks. Uses each trader's original search geometry. If greater than the maximum, it is clamped to the maximum.
+			# Default: 5
+			# Range: 0 ~ 128
+			"Minimum Spawning Distance" = 5
+			#Maximum spawn search offset per axis in blocks, not a spherical radius. The original vertical ground search is preserved.
+			# Default: 16
+			# Range: 1 ~ 128
+			"Maximum Spawning Distance" = 16
+
+		[Goblins."Vein Goblin Trader"."Despawning and Persistence"]
+			#Allow natural despawning after the saved countdown expires. Does not affect death or explicit removal.
+			#Set the initial despawn delay in the original Goblin Traders configuration.
+			"Enable Natural Despawning" = true
+			#Minimum three-dimensional distance from the nearest non-spectator player after the countdown expires. Goblins with no nearby player are checked only while loaded.
+			# Default: 32
+			# Range: 0 ~ 1024
+			"Minimum Despawn Distance" = 32
+			#Protect named goblins when the original Goblin Traders Prevent Despawn If Named setting is also enabled. Explicitly persistent goblins remain protected.
+			"Prevent Despawning When Named" = true
+			#Protect goblins that have completed at least one trade. Uses the existing saved trade history.
+			"Prevent Despawning After Trading" = false
+
+	[Interface."Trading Interface"]
+		#Display the server-side restocking countdown in the trading screen for all three goblins. Client-side display preference.
+		"Show Restocking Countdown" = true
+		#Show trade rarity colors and the selected trade's rarity in goblin trading screens.
+		"Show Trade Rarity" = true
+		#Show remaining/max uses beside goblin trade rows and for the selected trade.
+		#A compact selected-trade counter is always available when the screen has insufficient room for the side column.
+		"Show Remaining Trade Uses" = true
+
+	[Interface."Equipment Tooltips"]
+		#Hide only the original Goblin Traders gold bonus-description lines and the optional separate bonus summary. Keeps the Goblin Tuned lore and normal Minecraft attribute statistics unchanged. This is visual only.
+		"Compact Goblin Tuned Tooltip" = true
+		#Show a separate summary of Goblin Tuned bonuses when Compact Goblin Tuned Tooltip is disabled. Does not change item stats.
+		"Show Goblin Tuned Bonuses" = true
+
+	["Equipment & Enchantments"."Attribute Limits"]
+		#Raise the global vanilla attribute limits for all equipment and entities. Requires a full game/server restart. Match settings on multiplayer clients and servers. Does not increase existing item stats or remove the vanilla damage reduction cap.
+		"Expanded Attribute Limits" = true
+		#Maximum armor attribute. Does not grant armor or change the vanilla damage reduction cap. Never lowers an existing limit set by another mod.
+		# Default: 1024
+		# Range: 30 ~ 1000000
+		"Maximum Armor" = 1024
+		#Maximum armor toughness attribute. Does not grant armor toughness. Never lowers an existing limit set by another mod.
+		# Default: 1024
+		# Range: 20 ~ 1000000
+		"Maximum Armor Toughness" = 1024
+		#Maximum attack damage attribute. Does not grant attack damage. Never lowers an existing limit set by another mod.
+		# Default: 10000
+		# Range: 2048 ~ 1000000
+		"Maximum Attack Damage" = 10000
+
+	["Equipment & Enchantments"."Expanded Enchantment Mechanics"]
+		#Allow above-vanilla Protection to reach 85% enchantment damage reduction at 24 combined levels (full Protection VI armor).
+		#Vanilla levels and the regular armor reduction ceiling remain unchanged.
+		#Above-native modded additive protection effects can reach 82.5% (+1) and 85% (+2) when using vanilla damage protection.
+		"Expanded Protection" = true
+		#Raise the combined fall-damage enchantment ceiling to 85% at Feather Falling V and 90% at VI or higher.
+		#Does not grant those percentages by itself; the equipped enchantments must supply enough protection.
+		"Expanded Feather Falling" = true
+		#Depth Strider IV and V provide 125% and 150% of the usual level III water movement acceleration.
+		#Only water movement is affected; normal drag and land movement are unchanged. Match this setting on multiplayer clients and servers.
+		"Expanded Depth Strider" = true
+		#Quick Charge V uses two game ticks (0.10 seconds) instead of a zero-duration charge.
+		#Also makes higher levels safe when the computed duration is zero. Match this setting on multiplayer clients and servers.
+		"Safe Quick Charge" = true
+		#Optional Apothic Enchanting compatibility: Miner's Fervor VI can instantly mine blocks up to 1.5 hardness; VII up to 3.0.
+		#Requires the original Apothic speed cap, an effective tool and the correct mining tier. Levels I-V, hard blocks, and Efficiency incompatibility are unchanged.
+		#Match this setting on multiplayer clients and servers.
+		"Expanded Miner's Fervor" = true
+
+	["Equipment & Enchantments"."Universal Enchantment Trading"]
+		#Discover enchantments from installed mods and datapacks for newly generated Enchanter Goblin book trades.
+		#Single-level or non-scaling enchantments are Epic only by default. Existing available offers are not rerolled.
+		"Discover Modded Enchantments" = true
+		#Comma-separated enchantment identifiers or namespace:* patterns excluded from new trade generation. Example: example:unsafe,example2:*
+		#Curses are always excluded. Existing available offers are preserved.
+		"Enchantment Blacklist" = ""
+		#Comma-separated namespace:enchantment=0,1 or 2 entries; e.g. example:custom=2,example:fixed=0.
+		#The number is the maximum EXTRA levels above the enchantment's own max; 0 disables Legendary for that enchantment.
+		#Only set an override after confirming higher levels function. Blacklist and discovery restrictions take priority. Match client and server for representative previews.
+		"Legendary Level Overrides" = ""
+
+	["Equipment & Enchantments".Anvil]
+		#Combine two matching, equal-level Goblin Tuned Legendary books into the next allowed Legendary level.
+		#Uses the current trade eligibility, configured level caps and normal anvil XP costs. Ordinary books cannot unlock above-vanilla levels.
+		"Legendary Book Combining" = true
+		#Remove the 40-level Too Expensive restriction only for genuine Goblin Tuned equipment or Legendary book operations.
+		#Full XP costs, prior-work penalties, input use, anvil wear and enchantment compatibility remain unchanged. Ordinary items keep the vanilla limit.
+		"Extended Tuned Anvil" = true

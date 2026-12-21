@@ -1,0 +1,8 @@
+name = "SRMonstress-1.12.2v1.0.2"
+filename = "SRMonstress-1.12.2v1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/964452ff0b1c-SRMonstress-1.12.2v1.0.2.jar"
+hash-format = "sha256"
+hash = "964452ff0b1c8cbe8f1c6965235a007528f94a6ebbadb62c2b90444cb774f0ae"

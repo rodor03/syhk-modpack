@@ -1,0 +1,12 @@
+name = "Undead Nights - Zombie Horde Nights / Hordes"
+filename = "UndeadNights-3.0.0-NeoForge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g0mmcQV2/versions/hcaz0eAk/UndeadNights-3.0.0-NeoForge-mc1.21.jar"
+hash-format = "sha512"
+hash = "905743b94e3677c2116ea48a13810673ccbf4152e180cdc7cd99b6dc267f963fd29e6487b6155c713fb95b48645f6d84afd03d89f8e159ab298e2b10befe3b9e"
+
+[update.modrinth]
+mod-id = "g0mmcQV2"
+version = "hcaz0eAk"

@@ -1,0 +1,8 @@
+name = "true-ending-v1.1.2d"
+filename = "true-ending-v1.1.2d.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/f3569ab77d80-true-ending-v1.1.2d.jar"
+hash-format = "sha256"
+hash = "f3569ab77d8006c612cadf028c3479104d3ffe141dcb6b7ee90aad8bf70d8621"

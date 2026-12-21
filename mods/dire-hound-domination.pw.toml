@@ -1,0 +1,8 @@
+name = "Dire Hound Domination"
+filename = "dire_hound_domination-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10121/380/dire_hound_domination-1.1.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "a842dc92dd1d273d68e5e862c2040945ad0ffe3c"

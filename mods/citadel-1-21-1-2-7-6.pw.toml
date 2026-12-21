@@ -1,0 +1,8 @@
+name = "citadel-1.21.1-2.7.6"
+filename = "citadel-1.21.1-2.7.6.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/9e12468c49e5-citadel-1.21.1-2.7.6.jar"
+hash-format = "sha256"
+hash = "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2"

@@ -1,0 +1,8 @@
+name = "worldweaver-21.0.37"
+filename = "worldweaver-21.0.37.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/8c2489f6fc08-worldweaver-21.0.37.jar"
+hash-format = "sha256"
+hash = "8c2489f6fc085321fe268e041c1ef9f0c451ffcf51cc2943b827e9e9ba41e3d7"

@@ -1,0 +1,12 @@
+name = "Snow Real Magic - Dense Flowers Compat"
+filename = "snow-real-magic-dense-flowers-compat-1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LdMxIvpN/versions/lKv3H1L3/snow-real-magic-dense-flowers-compat-1.0.jar"
+hash-format = "sha512"
+hash = "4d7378bad8734c21bbf3d376015469537cca2bec833c10f97d31ff225176ab5f4da394cc3eed5156a3860fdf8a87a529694822f748de0ee993bc84676ef6a7b8"
+
+[update.modrinth]
+mod-id = "LdMxIvpN"
+version = "lKv3H1L3"

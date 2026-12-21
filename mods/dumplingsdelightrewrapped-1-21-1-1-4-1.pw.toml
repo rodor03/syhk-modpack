@@ -1,0 +1,8 @@
+name = "DumplingsDelightRewrapped-1.21.1-1.4.1"
+filename = "DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/e9f512ebc644-DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+hash-format = "sha256"
+hash = "e9f512ebc644d4071d2817d38772a21617279a33b85560f9c84e948df69cea39"

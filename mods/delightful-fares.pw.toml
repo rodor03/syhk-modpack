@@ -1,0 +1,12 @@
+name = "Delightful Fares"
+filename = "delightful_fares-1.1.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Eqa1BuMT/versions/zoo9bTGS/delightful_fares-1.1.4-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "bdc052ba9c7fee4e6feb3b5bc305e7d74d72f57a50794c7cbdff63a31476d3b836f6c3f673a9e2d84cc6e5827bb6381a009b64e2b2036d80cbc366639df3d9c0"
+
+[update.modrinth]
+mod-id = "Eqa1BuMT"
+version = "zoo9bTGS"

@@ -1,0 +1,8 @@
+name = "Weather Glass"
+filename = "weatherglass-0.6.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9613/334/weatherglass-0.6.2-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "3d62931b46a993bfdb58f99e3de1f11530dc5bc4"

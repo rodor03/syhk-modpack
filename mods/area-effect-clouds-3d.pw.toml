@@ -1,0 +1,12 @@
+name = "Area Effect Clouds 3D"
+filename = "areaeffectcloud3d-2.0.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6uNpi7nI/versions/SGQigNAv/areaeffectcloud3d-2.0.0.0.jar"
+hash-format = "sha512"
+hash = "194c8fc9d1b6bdc2263125accb75a39a4904d2da4ff37340238aef908de9df126486b7300161e155e6ad1d20421388d41c18886e3dafc02f0f521d41773d4f70"
+
+[update.modrinth]
+mod-id = "6uNpi7nI"
+version = "SGQigNAv"

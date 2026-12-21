@@ -1,0 +1,41 @@
+{
+  "mod_menu.nameTranslation.optimizations": "         Optimizations",
+  "modmenu.nameTranslation.optimizations": "         Optimizations",
+  "mod_menu.descriptionTranslation.optimizations": "Performance and FPS mods.",
+  "modmenu.descriptionTranslation.optimizations": "Performance and FPS mods.",
+
+  "mod_menu.nameTranslation.fixes": "        Fixes",
+  "modmenu.nameTranslation.fixes": "        Fixes",
+  "mod_menu.descriptionTranslation.fixes": "Bug fix mods.",
+  "modmenu.descriptionTranslation.fixes": "Bug fix mods.",
+
+  "mod_menu.nameTranslation.embers": "   Ember's",
+  "modmenu.nameTranslation.embers": "   Ember's",
+  "mod_menu.descriptionTranslation.embers": "Structures: castles and keeps, underground rooms, floating islands.",
+  "modmenu.descriptionTranslation.embers": "Structures: castles and keeps, underground rooms, floating islands.",
+
+  "mod_menu.nameTranslation.luminous": "  Luminous",
+  "modmenu.nameTranslation.luminous": "  Luminous",
+  "mod_menu.descriptionTranslation.luminous": "Luminous World and its expansions: Nether, Beasts, tags.",
+  "modmenu.descriptionTranslation.luminous": "Luminous World and its expansions: Nether, Beasts, tags.",
+
+  "mod_menu.nameTranslation.yungs_structures": " YUNG's Structures",
+  "modmenu.nameTranslation.yungs_structures": " YUNG's Structures",
+  "mod_menu.descriptionTranslation.yungs_structures": "YUNG's structure overhauls and additions.",
+  "modmenu.descriptionTranslation.yungs_structures": "YUNG's structure overhauls and additions.",
+
+  "mod_menu.nameTranslation.backports": "       Backports",
+  "modmenu.nameTranslation.backports": "       Backports",
+  "mod_menu.descriptionTranslation.backports": "Mods backporting newer Minecraft features.",
+  "modmenu.descriptionTranslation.backports": "Mods backporting newer Minecraft features.",
+
+  "mod_menu.nameTranslation.spyglass": "      Spyglass",
+  "modmenu.nameTranslation.spyglass": "      Spyglass",
+  "mod_menu.descriptionTranslation.spyglass": "Mods that improve the spyglass.",
+  "modmenu.descriptionTranslation.spyglass": "Mods that improve the spyglass.",
+
+  "mod_menu.nameTranslation.respacks": "     Resource Pack Add-ons",
+  "modmenu.nameTranslation.respacks": "     Resource Pack Add-ons",
+  "mod_menu.descriptionTranslation.respacks": "Mods that extend resource pack capabilities.",
+  "modmenu.descriptionTranslation.respacks": "Mods that extend resource pack capabilities."
+}

@@ -1,0 +1,26 @@
+{
+  "mod_menu.nameTranslation.optimizations": "     Оптимизации",
+  "modmenu.nameTranslation.optimizations": "     Оптимизации",
+  "mod_menu.descriptionTranslation.optimizations": "Моды на производительность и FPS.",
+  "modmenu.descriptionTranslation.optimizations": "Моды на производительность и FPS.",
+
+  "mod_menu.nameTranslation.fixes": "    Фиксы",
+  "modmenu.nameTranslation.fixes": "    Фиксы",
+  "mod_menu.descriptionTranslation.fixes": "Моды-фиксы багов.",
+  "modmenu.descriptionTranslation.fixes": "Моды-фиксы багов.",
+
+  "mod_menu.nameTranslation.embers": "   Ember's",
+  "modmenu.nameTranslation.embers": "   Ember's",
+  "mod_menu.descriptionTranslation.embers": "Структуры: замки и крепости, подземные комнаты, парящие острова.",
+  "modmenu.descriptionTranslation.embers": "Структуры: замки и крепости, подземные комнаты, парящие острова.",
+
+  "mod_menu.nameTranslation.luminous": "  Luminous",
+  "modmenu.nameTranslation.luminous": "  Luminous",
+  "mod_menu.descriptionTranslation.luminous": "Luminous World и его дополнения: Nether, Beasts, теги.",
+  "modmenu.descriptionTranslation.luminous": "Luminous World и его дополнения: Nether, Beasts, теги.",
+
+  "mod_menu.nameTranslation.yungsapi": " Структуры YUNG's",
+  "modmenu.nameTranslation.yungsapi": " Структуры YUNG's",
+  "mod_menu.descriptionTranslation.yungsapi": "Переработки и дополнения структур от YUNG.",
+  "modmenu.descriptionTranslation.yungsapi": "Переработки и дополнения структур от YUNG."
+}

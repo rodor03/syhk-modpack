@@ -1,0 +1,12 @@
+name = "Additional Lanterns"
+filename = "additionallanterns-1.2.0-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jXNvTKds/versions/VWmPUMQl/additionallanterns-1.2.0-neoforge-mc1.21.jar"
+hash-format = "sha512"
+hash = "04a4e2a761ec2eb951fd05282f9173b4265f12a01d2b3c500a26353dc10d75fadd9c3535dfaecfb77bee5eb83826e678ee9f0a2eff6d41770d828c8cb2c586a0"
+
+[update.modrinth]
+mod-id = "jXNvTKds"
+version = "VWmPUMQl"

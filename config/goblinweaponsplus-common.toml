@@ -1,0 +1,25 @@
+#Applies to newly generated goblin offers. Existing equipment and saved offers are never deleted.
+[items]
+	#Enable this Weapons+ item in newly generated goblin trades.
+	mace = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	trident = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	bow = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	crossbow = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	shears = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	fishing_rod = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	shield = true
+	#Enable this Weapons+ item in newly generated goblin trades.
+	brush = true
+
+#Independent Mythical Mace offer chance for all compatible goblin traders.
+[mythical]
+	#Chance in percent per newly generated goblin stock. 0 = never, 100 = always, 0.05 = 1 in 2000. The Mace trade must also be enabled.
+	# Default: 0.05
+	# Range: 0.0 ~ 100.0
+	maceChancePercent = 0.05

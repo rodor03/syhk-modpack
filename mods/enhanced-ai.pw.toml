@@ -1,0 +1,12 @@
+name = "Enhanced AI"
+filename = "enhancedai-4.3.9.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TDdoftI1/versions/weAqEPWr/enhancedai-4.3.9.1.jar"
+hash-format = "sha512"
+hash = "1a36316ccb28c6ccfd4c7fe48b2804acc02645a824c128044bcd3646158531dd7b4045483ec3bc2fd7880bb198311a85f45c07a6d862d32de9aff6e6ed674c51"
+
+[update.modrinth]
+mod-id = "TDdoftI1"
+version = "weAqEPWr"

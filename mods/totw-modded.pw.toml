@@ -1,0 +1,12 @@
+name = "Towers of The Wild: Modded"
+filename = "totw_modded-neoforge-1.21-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/54eqfZSC/versions/gmNDu7iI/totw_modded-neoforge-1.21-1.1.5.jar"
+hash-format = "sha512"
+hash = "12be208dbf5598f545399b1da3fd65204de3febbf2ad7f567039f7fcee48f80766cf865f431f40fb383a707a74742712779b5b321225d6abc0a05f32565ec712"
+
+[update.modrinth]
+mod-id = "54eqfZSC"
+version = "gmNDu7iI"

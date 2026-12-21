@@ -1,0 +1,8 @@
+name = "SRPDeepSeaDanger-1.10.2.4.1"
+filename = "SRPDeepSeaDanger-1.10.2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/eb5aedf14df9-SRPDeepSeaDanger-1.10.2.4.1.jar"
+hash-format = "sha256"
+hash = "eb5aedf14df9a94d50519215deb383f4e82c5de813bdbf8e5636485338c0e32f"

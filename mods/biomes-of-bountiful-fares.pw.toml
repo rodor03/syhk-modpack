@@ -1,0 +1,12 @@
+name = "Biomes of Bountiful Fares"
+filename = "biomesbf-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i9DQjWXe/versions/Ouqmw5m8/biomesbf-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "a019763c6184ff5320b79afdcc6f44df5f694cff18548ba9e6604d04e51199982d608e488fb3d81836dab10008b013d377873d3ce961a062c8cecd1826b2ee1e"
+
+[update.modrinth]
+mod-id = "i9DQjWXe"
+version = "Ouqmw5m8"

@@ -1,0 +1,8 @@
+name = "SRR_v2.0.0"
+filename = "SRR_v2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/570f75a13082-SRR_v2.0.0.jar"
+hash-format = "sha256"
+hash = "570f75a13082e76794c10a43aa6889f1cf879877e84caa9fa761bdee0e62e161"

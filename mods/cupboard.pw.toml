@@ -1,0 +1,8 @@
+name = "Cupboard"
+filename = "cupboard-1.21.1-4.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10414/983/cupboard-1.21.1-4.4.jar"
+hash-format = "sha1"
+hash = "2a2edafd91e922b76ef976a7edefa66f3aaa6f5f"

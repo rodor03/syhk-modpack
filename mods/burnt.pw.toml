@@ -1,0 +1,12 @@
+name = "Burnt + Additions"
+filename = "burnt-1.10.5.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tsc9D2wh/versions/U7V8JxTt/burnt-1.10.5.4-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "23702da4ae2eb411313889b3b4d1fe4fd6d9c004d47c45a28f8c913fb2f35e0f7f35769f87e77b24c6da1274eaafa0af8766d1b2bfcc1449d7d7206f6af755cb"
+
+[update.modrinth]
+mod-id = "tsc9D2wh"
+version = "U7V8JxTt"

@@ -1,0 +1,8 @@
+name = "battlemusic-1.2.3"
+filename = "battlemusic-1.2.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/e2dab94a6d57-battlemusic-1.2.3.jar"
+hash-format = "sha256"
+hash = "e2dab94a6d57867abba5d5db17773edb1d41b0a967a6c8c1f55d4e574178d335"

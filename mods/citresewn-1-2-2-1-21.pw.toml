@@ -1,0 +1,8 @@
+name = "citresewn-1.2.2+1.21"
+filename = "citresewn-1.2.2+1.21.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/27f960a57597-citresewn-1.2.2_1.21.jar"
+hash-format = "sha256"
+hash = "27f960a57597539cb8dfdd7a926268a123177322b14bea113415a56825c01776"

@@ -1,0 +1,8 @@
+name = "Whitecap"
+filename = "whitecap-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10180/622/whitecap-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "05d60e9be3bdd30e5a889ec2f352139b011974cd"

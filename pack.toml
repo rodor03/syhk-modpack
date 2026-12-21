@@ -1,0 +1,13 @@
+name = "SYHK"
+author = "rodor03"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7846002c3be5a61754b679524f6a73fc49209ab36604fee191c90e29fef93811"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

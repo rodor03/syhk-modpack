@@ -1,0 +1,12 @@
+name = "FancyToasts"
+filename = "fancytoasts-1.6.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eUziWqPC/versions/pcB0lYUK/fancytoasts-1.6.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "d3a4cb2b02e88c43d029293c0e5bb3715fc9baadd951083b59d0b4fe624391f7c79f3dd9c7e9376c04b71b57e3f0839c40bf371aa33ae41e7439f80666bbc0cb"
+
+[update.modrinth]
+mod-id = "eUziWqPC"
+version = "pcB0lYUK"

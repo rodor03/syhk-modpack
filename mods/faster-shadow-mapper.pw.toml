@@ -1,0 +1,12 @@
+name = "Faster Shadow Mapper [FSM]"
+filename = "fastershadowmapper+1.21.1-neoforge-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OsnvQwPM/versions/ZjpITNMg/fastershadowmapper%2B1.21.1-neoforge-1.0.2.jar"
+hash-format = "sha512"
+hash = "63bd32faa04747a9dc0dccd27afd7c91075c74b4fa58db164f5f884499d9df69f55e87c3502eaa9d98d2efafd26e0fe2d67503e0aa98956f72452ca4f7b3f25e"
+
+[update.modrinth]
+mod-id = "OsnvQwPM"
+version = "ZjpITNMg"

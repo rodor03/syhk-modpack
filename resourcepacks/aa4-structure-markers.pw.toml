@@ -1,0 +1,12 @@
+name = "AA4 Structure Markers"
+filename = "AA4 Structure Markers 1.8.3.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hn1ivTT7/versions/l51M7Vno/AA4 Structure Markers 1.8.3.zip"
+hash-format = "sha512"
+hash = "b3cd2d10b83b59152398ef33716af7bde3979918846dc246d117cedcb43e9470ee36554cf9c70faa933f2b6c91cd276eddeb4b2f5d450e9fffd3db01dd70851e"
+
+[update.modrinth]
+mod-id = "hn1ivTT7"
+version = "l51M7Vno"

@@ -1,0 +1,8 @@
+name = "kotlinforforge-5.12.0-all"
+filename = "kotlinforforge-5.12.0-all.jar"
+side = "both"
+
+[download]
+url = "https://github.com/rodor03/syhk-modpack/releases/download/files/2785a4dd6de5-kotlinforforge-5.12.0-all.jar"
+hash-format = "sha256"
+hash = "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139"

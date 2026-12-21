@@ -1,0 +1,28 @@
+#Recipe changes. Switched off, the original L_Ender's Cataclysm or Born in Chaos recipe is used again.
+#Needs a restart.
+[recipes]
+	#The eight Eyes are made with Born in Chaos materials
+	eyes = true
+	#Dark Metal armour upgrades to Cursium, then Ignitium; the upgrade templates use Born in Chaos's Dark Upgrade;
+	#the Dark Metal Helmet comes from the Monstrous Helm; the templates' tooltips say so
+	armour_upgrades = true
+	#The Netherite Effigy and The Incinerator use Born in Chaos items
+	effigy_and_incinerator = true
+	#The Bone Reptile Helmet and Chestplate use Born in Chaos's Spiny Shell armour
+	bone_reptile_armour = true
+
+#Cross-loot: each mod's items in the other mod's structures. Takes effect immediately.
+[loot]
+	#Born in Chaos's Dark Upgrade and Seed of Chaos in Cataclysm structures
+	born_in_chaos_loot_in_cataclysm = true
+	#Cataclysm metals, bones and treasures in Born in Chaos structures
+	cataclysm_loot_in_born_in_chaos = true
+
+[world]
+	#ubee's Grave generates in Cherry Groves (new chunks only). Needs a restart.
+	ubees_grave = true
+
+[effects]
+	#One Stun, one Bone Fracture: the Unbreakable Skull also blocks Born in Chaos's Stun, Stone Persistence also clears
+	#Cataclysm's Stun, and Regeneration also cures Cataclysm's Bone Fracture. Takes effect immediately.
+	shared_stun_and_bone_fracture = true

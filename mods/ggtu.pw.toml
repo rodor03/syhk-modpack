@@ -1,0 +1,12 @@
+name = "NeoForgeGGTU"
+filename = "NeoForgeGGTU-1.2.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yUGpMO4t/versions/4NjTyfVl/NeoForgeGGTU-1.2.5%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "a7355c7d3da8b81dda36868be8b9bb7d6b5cc747d860dd0aff1711914bed5d5efa1742176b4009dc4a5fc5652dda13ced64ff0d12f5b9064583a15caa0b3b979"
+
+[update.modrinth]
+mod-id = "yUGpMO4t"
+version = "4NjTyfVl"

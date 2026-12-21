@@ -1,0 +1,12 @@
+name = "Simply Traps"
+filename = "simply_traps-1.9-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5ukyHy1P/versions/gPmsYVjQ/simply_traps-1.9-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "d47ace875a7d1d4d32928d777034525d09329c09a6a789a3cd03ff4027c99d23aeb6768d9349c0cd9370fbb00bafcf538ccc5e31bf4ffe6fc8bd28218fe78b94"
+
+[update.modrinth]
+mod-id = "5ukyHy1P"
+version = "gPmsYVjQ"

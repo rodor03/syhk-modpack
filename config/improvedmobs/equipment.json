@@ -1,0 +1,672 @@
+{
+  "version": 2,
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "Value is the item. It also accepts item components. The default config has an example with a harming potion",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": [
+    {
+      "value": "minecraft:copper_axe",
+      "weight": 531.0,
+      "quality": 2.659510374069214
+    },
+    {
+      "value": "minecraft:copper_sword",
+      "weight": 1052.0,
+      "quality": 2.1181511878967285
+    },
+    {
+      "value": "minecraft:crossbow",
+      "weight": 331.0,
+      "quality": 3.113992929458618
+    },
+    {
+      "value": "minecraft:diamond_axe",
+      "weight": 407.0,
+      "quality": 2.9067842960357666
+    },
+    {
+      "value": "minecraft:diamond_sword",
+      "weight": 522.0,
+      "quality": 2.674529790878296
+    },
+    {
+      "value": "minecraft:enchanted_book",
+      "weight": 200.0,
+      "quality": 3.6840314865112305
+    },
+    {
+      "value": "minecraft:fishing_rod",
+      "weight": 641.0,
+      "quality": 2.4982857704162598
+    },
+    {
+      "value": "minecraft:golden_axe",
+      "weight": 746.0,
+      "quality": 2.374906063079834
+    },
+    {
+      "value": "minecraft:golden_sword",
+      "weight": 1225.0,
+      "quality": 2.0131990909576416
+    },
+    {
+      "value": "minecraft:iron_axe",
+      "weight": 511.0,
+      "quality": 2.6936676502227783
+    },
+    {
+      "value": "minecraft:iron_sword",
+      "weight": 834.0,
+      "quality": 2.288315534591675
+    },
+    {
+      "value": "minecraft:lava_bucket",
+      "weight": 247.0,
+      "quality": 3.432752847671509
+    },
+    {
+      "value": "minecraft:netherite_axe",
+      "weight": 329.0,
+      "quality": 3.1203887462615967
+    },
+    {
+      "value": "minecraft:netherite_sword",
+      "weight": 413.0,
+      "quality": 2.8916006088256836
+    },
+    {
+      "value": "minecraft:stone_axe",
+      "weight": 609.0,
+      "quality": 2.54107403755188
+    },
+    {
+      "value": "minecraft:stone_sword",
+      "weight": 1408.0,
+      "quality": 1.9220316410064697
+    },
+    {
+      "value": "minecraft:trident",
+      "weight": 389.0,
+      "quality": 2.950345993041992
+    },
+    {
+      "value": "minecraft:wooden_axe",
+      "weight": 812.0,
+      "quality": 2.308980703353882
+    },
+    {
+      "value": "minecraft:wooden_sword",
+      "weight": 1413.0,
+      "quality": 1.9197049140930176
+    },
+    {
+      "value": "l2complements:eternium_axe",
+      "weight": 244.0,
+      "quality": 3.4463560581207275
+    },
+    {
+      "value": "l2complements:eternium_sword",
+      "weight": 310.0,
+      "quality": 3.181662082672119
+    },
+    {
+      "value": "l2complements:poseidite_axe",
+      "weight": 350.0,
+      "quality": 3.057096481323242
+    },
+    {
+      "value": "l2complements:poseidite_sword",
+      "weight": 503.0,
+      "quality": 2.7074038982391357
+    },
+    {
+      "value": "l2complements:sculkium_axe",
+      "weight": 235.0,
+      "quality": 3.4901061058044434
+    },
+    {
+      "value": "l2complements:sculkium_sword",
+      "weight": 370.0,
+      "quality": 2.9999985694885254
+    },
+    {
+      "value": "l2complements:shulkerate_axe",
+      "weight": 288.0,
+      "quality": 3.261705160140991
+    },
+    {
+      "value": "l2complements:shulkerate_sword",
+      "weight": 384.0,
+      "quality": 2.961531400680542
+    },
+    {
+      "value": "l2complements:totemic_gold_axe",
+      "weight": 349.0,
+      "quality": 3.05856990814209
+    },
+    {
+      "value": "l2complements:totemic_gold_sword",
+      "weight": 502.0,
+      "quality": 2.709282159805298
+    },
+    {
+      "value": "netherman:azazel_scythe",
+      "weight": 109.0,
+      "quality": 4.501277923583984
+    },
+    {
+      "value": "netherman:azazel_spear",
+      "weight": 223.0,
+      "quality": 3.5480520725250244
+    },
+    {
+      "value": "netherman:manipulator_stick",
+      "weight": 719.0,
+      "quality": 2.404144763946533
+    },
+    {
+      "value": "royalvariations:royal_staff",
+      "weight": 1455.0,
+      "quality": 1.9011001586914062
+    },
+    {
+      "value": "subterrous:wolfram_axe",
+      "weight": 355.0,
+      "quality": 3.0405585765838623
+    },
+    {
+      "value": "subterrous:wolfram_sword",
+      "weight": 456.0,
+      "quality": 2.7979989051818848
+    }
+  ],
+  "OFFHAND": [
+    {
+      "value": "minecraft:bow",
+      "weight": 309.0,
+      "quality": 3.1841909885406494
+    },
+    {
+      "value": "minecraft:ender_pearl",
+      "weight": 231.0,
+      "quality": 3.508850336074829
+    },
+    {
+      "value": "minecraft:flint_and_steel",
+      "weight": 297.0,
+      "quality": 3.226925849914551
+    },
+    {
+      "value": {
+        "id": "minecraft:lingering_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 236.0,
+      "quality": 3.483757257461548
+    },
+    {
+      "value": "minecraft:shield",
+      "weight": 312.0,
+      "quality": 3.176093578338623
+    },
+    {
+      "value": "minecraft:snowball",
+      "weight": 399.0,
+      "quality": 2.925445795059204
+    },
+    {
+      "value": {
+        "id": "minecraft:splash_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 236.0,
+      "quality": 3.483757257461548
+    },
+    {
+      "value": "minecraft:tnt",
+      "weight": 83.0,
+      "quality": 4.932424068450928
+    },
+    {
+      "value": "minecraft:wind_charge",
+      "weight": 206.0,
+      "quality": 3.6435389518737793
+    },
+    {
+      "value": "burnt_additions:flint_bow",
+      "weight": 381.0,
+      "quality": 2.969740867614746
+    },
+    {
+      "value": "netherman:azazel_shield",
+      "weight": 217.0,
+      "quality": 3.5837745666503906
+    },
+    {
+      "value": "royalvariations:royal_bow",
+      "weight": 286.0,
+      "quality": 3.266624689102173
+    },
+    {
+      "value": {
+        "id": "subterrous:billowing_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 236.0,
+      "quality": 3.483757257461548
+    },
+    {
+      "value": "subterrous:bulwark",
+      "weight": 365.0,
+      "quality": 3.0132994651794434
+    }
+  ],
+  "FEET": [
+    {
+      "value": "minecraft:chainmail_boots",
+      "weight": 3098.0,
+      "quality": 1.477800726890564
+    },
+    {
+      "value": "minecraft:copper_boots",
+      "weight": 3974.0,
+      "quality": 1.3601492643356323
+    },
+    {
+      "value": "minecraft:diamond_boots",
+      "weight": 424.0,
+      "quality": 2.8672940731048584
+    },
+    {
+      "value": "minecraft:golden_boots",
+      "weight": 1784.0,
+      "quality": 1.7763211727142334
+    },
+    {
+      "value": "minecraft:iron_boots",
+      "weight": 1440.0,
+      "quality": 1.9074373245239258
+    },
+    {
+      "value": "minecraft:leather_boots",
+      "weight": 2906.0,
+      "quality": 1.509708046913147
+    },
+    {
+      "value": "minecraft:netherite_boots",
+      "weight": 361.0,
+      "quality": 3.024177074432373
+    },
+    {
+      "value": "burnt_additions:nether_weave_armor_boots",
+      "weight": 4084.0,
+      "quality": 1.3477847576141357
+    },
+    {
+      "value": "l2complements:eternium_boots",
+      "weight": 125.0,
+      "quality": 4.304376125335693
+    },
+    {
+      "value": "l2complements:poseidite_boots",
+      "weight": 385.0,
+      "quality": 2.9610965251922607
+    },
+    {
+      "value": "l2complements:sculkium_boots",
+      "weight": 94.0,
+      "quality": 4.733493328094482
+    },
+    {
+      "value": "l2complements:shulkerate_boots",
+      "weight": 334.0,
+      "quality": 3.1032087802886963
+    },
+    {
+      "value": "l2complements:totemic_gold_boots",
+      "weight": 878.0,
+      "quality": 2.249143600463867
+    },
+    {
+      "value": "netherman:azazel_boots",
+      "weight": 293.0,
+      "quality": 3.2406017780303955
+    },
+    {
+      "value": "royalvariations:royal_knight_boots",
+      "weight": 334.0,
+      "quality": 3.103987455368042
+    },
+    {
+      "value": "subterrous:wolfram_boots",
+      "weight": 301.0,
+      "quality": 3.214200496673584
+    }
+  ],
+  "LEGS": [
+    {
+      "value": "minecraft:chainmail_leggings",
+      "weight": 1125.0,
+      "quality": 2.0711476802825928
+    },
+    {
+      "value": "minecraft:copper_leggings",
+      "weight": 2446.0,
+      "quality": 1.598920226097107
+    },
+    {
+      "value": "minecraft:diamond_leggings",
+      "weight": 346.0,
+      "quality": 3.067955493927002
+    },
+    {
+      "value": "minecraft:golden_leggings",
+      "weight": 1424.0,
+      "quality": 1.9146733283996582
+    },
+    {
+      "value": "minecraft:iron_leggings",
+      "weight": 652.0,
+      "quality": 2.4845545291900635
+    },
+    {
+      "value": "minecraft:leather_leggings",
+      "weight": 2906.0,
+      "quality": 1.509708046913147
+    },
+    {
+      "value": "minecraft:netherite_leggings",
+      "weight": 303.0,
+      "quality": 3.2062907218933105
+    },
+    {
+      "value": "burnt_additions:nether_weave_armor_leggings",
+      "weight": 4084.0,
+      "quality": 1.3477847576141357
+    },
+    {
+      "value": "l2complements:eternium_leggings",
+      "weight": 116.0,
+      "quality": 4.407886505126953
+    },
+    {
+      "value": "l2complements:poseidite_leggings",
+      "weight": 313.0,
+      "quality": 3.1700334548950195
+    },
+    {
+      "value": "l2complements:sculkium_leggings",
+      "weight": 94.0,
+      "quality": 4.733493328094482
+    },
+    {
+      "value": "l2complements:shulkerate_leggings",
+      "weight": 279.0,
+      "quality": 3.295078754425049
+    },
+    {
+      "value": "l2complements:totemic_gold_leggings",
+      "weight": 482.0,
+      "quality": 2.7460761070251465
+    },
+    {
+      "value": "netherman:azazel_leggings",
+      "weight": 250.0,
+      "quality": 3.417785406112671
+    },
+    {
+      "value": "royalvariations:royal_knight_leggings",
+      "weight": 279.0,
+      "quality": 3.295769453048706
+    },
+    {
+      "value": "subterrous:wolfram_leggings",
+      "weight": 255.0,
+      "quality": 3.3940794467926025
+    }
+  ],
+  "CHEST": [
+    {
+      "value": "minecraft:chainmail_chestplate",
+      "weight": 484.0,
+      "quality": 2.743936538696289
+    },
+    {
+      "value": "minecraft:copper_chestplate",
+      "weight": 667.0,
+      "quality": 2.465780019760132
+    },
+    {
+      "value": "minecraft:diamond_chestplate",
+      "weight": 197.0,
+      "quality": 3.7017242908477783
+    },
+    {
+      "value": "minecraft:elytra",
+      "weight": 7697.0,
+      "quality": 1.0911418199539185
+    },
+    {
+      "value": "minecraft:golden_chestplate",
+      "weight": 436.0,
+      "quality": 2.840973138809204
+    },
+    {
+      "value": "minecraft:iron_chestplate",
+      "weight": 361.0,
+      "quality": 3.0252902507781982
+    },
+    {
+      "value": "minecraft:leather_chestplate",
+      "weight": 1024.0,
+      "quality": 2.1370925903320312
+    },
+    {
+      "value": "minecraft:netherite_chestplate",
+      "weight": 182.0,
+      "quality": 3.7975876331329346
+    },
+    {
+      "value": "burnt_additions:nether_weave_armor_chestplate",
+      "weight": 1049.0,
+      "quality": 2.1197643280029297
+    },
+    {
+      "value": "l2complements:eternium_chestplate",
+      "weight": 90.0,
+      "quality": 4.791419982910156
+    },
+    {
+      "value": "l2complements:poseidite_chestplate",
+      "weight": 178.0,
+      "quality": 3.8290441036224365
+    },
+    {
+      "value": "l2complements:sculkium_chestplate",
+      "weight": 94.0,
+      "quality": 4.734857082366943
+    },
+    {
+      "value": "l2complements:shulkerate_chestplate",
+      "weight": 166.0,
+      "quality": 3.9161782264709473
+    },
+    {
+      "value": "l2complements:totemic_gold_chestplate",
+      "weight": 291.0,
+      "quality": 3.2486424446105957
+    },
+    {
+      "value": "netherman:azazel_chestplate",
+      "weight": 155.0,
+      "quality": 4.0031819343566895
+    },
+    {
+      "value": "quark:backpack",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "royalvariations:royal_knight_cuirass",
+      "weight": 136.0,
+      "quality": 4.180012226104736
+    },
+    {
+      "value": "subterrous:wolfram_chestplate",
+      "weight": 157.0,
+      "quality": 3.985947370529175
+    }
+  ],
+  "HEAD": [
+    {
+      "value": "minecraft:chainmail_helmet",
+      "weight": 906.0,
+      "quality": 2.2263102531433105
+    },
+    {
+      "value": "minecraft:copper_helmet",
+      "weight": 890.0,
+      "quality": 2.2392191886901855
+    },
+    {
+      "value": "minecraft:diamond_helmet",
+      "weight": 421.0,
+      "quality": 2.872302770614624
+    },
+    {
+      "value": "minecraft:golden_helmet",
+      "weight": 751.0,
+      "quality": 2.369572877883911
+    },
+    {
+      "value": "minecraft:iron_helmet",
+      "weight": 957.0,
+      "quality": 2.1856231689453125
+    },
+    {
+      "value": "minecraft:leather_helmet",
+      "weight": 1835.0,
+      "quality": 1.759642481803894
+    },
+    {
+      "value": "minecraft:netherite_helmet",
+      "weight": 360.0,
+      "quality": 3.0271811485290527
+    },
+    {
+      "value": "minecraft:turtle_helmet",
+      "weight": 932.0,
+      "quality": 2.2049174308776855
+    },
+    {
+      "value": "bountifulfares:sun_hat",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "burnt_additions:gas_mask",
+      "weight": 3283.0,
+      "quality": 1.4494446516036987
+    },
+    {
+      "value": "burnt_additions:nether_weave_armor_helmet",
+      "weight": 2112.0,
+      "quality": 1.6790790557861328
+    },
+    {
+      "value": "l2complements:eternium_helmet",
+      "weight": 125.0,
+      "quality": 4.308330535888672
+    },
+    {
+      "value": "l2complements:poseidite_helmet",
+      "weight": 382.0,
+      "quality": 2.9666616916656494
+    },
+    {
+      "value": "l2complements:sculkium_helmet",
+      "weight": 94.0,
+      "quality": 4.734857082366943
+    },
+    {
+      "value": "l2complements:shulkerate_helmet",
+      "weight": 332.0,
+      "quality": 3.1082773208618164
+    },
+    {
+      "value": "l2complements:totemic_gold_helmet",
+      "weight": 661.0,
+      "quality": 2.4728081226348877
+    },
+    {
+      "value": "netherman:azazel_helmet",
+      "weight": 293.0,
+      "quality": 3.243508815765381
+    },
+    {
+      "value": "netherman:azazel_trophy",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "netherman:azazel_trophy_stage2",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "netherman:azazel_trophy_stage3",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "quark:forgotten_hat",
+      "weight": 3226.0,
+      "quality": 1.4579836130142212
+    },
+    {
+      "value": "royalvariations:royal_knight_helmet",
+      "weight": 222.0,
+      "quality": 3.553926467895508
+    },
+    {
+      "value": "subterrous:citrine_spectacles",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "subterrous:pink_azalea_crown",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "subterrous:white_azalea_crown",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "subterrous:wolfram_helmet",
+      "weight": 300.0,
+      "quality": 3.2171554565429688
+    },
+    {
+      "value": "subterrous:yellow_azalea_crown",
+      "weight": 0.0,
+      "quality": 0.0
+    }
+  ]
+}

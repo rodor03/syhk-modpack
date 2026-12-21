@@ -1,0 +1,32 @@
+{
+  "displayTraitsInJadeOrWaila": {
+    // Whether display the traits on a mob in jade/waila(has to be installed to show): 
+    // Default:true
+    "displayTraitsInJadeOrWaila": true
+  },
+
+  "noTraitWeight": {
+    // Set the weight of getting no trait, the higher this is the lower the probability of received a trait for the entity.
+    // Gets multiplied by the total amount of possible traits for that entity which is about x10. 
+    // Default:20.0
+    "noTraitWeight": 20.0
+  },
+
+  "maxTraits": {
+    // Set maximum amount of traits that can be rolled. 
+    // Default:3
+    "maxTraits": 3
+  },
+
+  "entityBlackList": {
+    // List of mobs which are not allowed to receive traits, example:  ["minecraft:zombie",
+    // "minecraft:creeper"]
+    "entityBlackList": []
+  },
+
+  "traitBlackList": {
+    // List of traits which are not allowed to appear, example:  ["evolution:armored", "evolution:mutant",
+    // "evolution:eternalyouth"] https://github.com/someaddons/Evolution/tree/1.21.1/src/main/resources/data/evolution/trait has the full list of traits
+    "traitBlackList": ["evolution:armored", "evolution:damageboost", "evolution:enduring", "evolution:envadapt", "evolution:healthy", "evolution:juggernaut", "evolution:magical", "evolution:meleeprot", "evolution:mutant", "evolution:projectileprot", "evolution:speedy"]
+  }
+}
