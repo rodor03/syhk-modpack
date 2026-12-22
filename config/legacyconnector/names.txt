@@ -3,10 +3,8 @@
 # config/legacyconnector.properties (modid:legacy:name). source: config (your entry), list (shipped), name (the content's own name: English name or name key),
 # derived (none: the id the layer always gave it).
 
-[dimension] 2
-mod  legacy  id                      source
-?    -1      legacyconnector:dim/-1  derived
-?    1       legacyconnector:dim/1   derived
+[dimension] 0
+mod  legacy  id  source
 
 [biome] 6
 mod           legacy  id                                   source

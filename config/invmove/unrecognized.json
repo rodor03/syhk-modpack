@@ -19,7 +19,8 @@
     "tn.nightbeam.ras.client.gui.PlayerStatsGUIScreen": true,
     "dev.xkmc.pandora.content.menu.edit.PandoraEditScreen": true,
     "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
-    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true
+    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true,
+    "codes.atomys.advr.screens.AdvancementReloadedScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,

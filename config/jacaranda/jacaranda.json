@@ -1933,7 +1933,7 @@
     "dropped": true,
     "itemFrames": true,
     "otherEntities": true,
-    "armor": true,
+    "armor": false,
     "gui": true,
     "guiOutline": true,
     "guiGlow": false,
