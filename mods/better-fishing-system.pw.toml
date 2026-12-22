@@ -1,0 +1,12 @@
+name = "Better Fishing"
+filename = "better_fishing-1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xn1YuVMr/versions/J4aEJLkt/better_fishing-1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "04fd817e9a8885ca1f80e41d6c3fb588d807c739aec5a01cb77fe4ec7c6a2c857cedf9ae014f84c632d9f4642a48a3e5e1840844464e9a924dd9f23d56b9a54a"
+
+[update.modrinth]
+mod-id = "Xn1YuVMr"
+version = "J4aEJLkt"

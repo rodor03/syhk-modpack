@@ -1,0 +1,12 @@
+name = "Enchanted Fishing Line"
+filename = "enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FtXZNeim/versions/HNRIgUFH/enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "7da03ad5f821caa38e75cbd3020befa3791ce9c8504b56b5757d3a08744ea175c632dc329c4767e22791167d7ba5ea4f435c77951d8082ba10f1291abe2995ca"
+
+[update.modrinth]
+mod-id = "FtXZNeim"
+version = "HNRIgUFH"

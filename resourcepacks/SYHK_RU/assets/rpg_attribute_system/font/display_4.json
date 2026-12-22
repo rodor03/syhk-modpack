@@ -1,0 +1,15 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "rpg_attribute_system:ru_display.ttf",
+      "shift": [
+        0.0,
+        0.5
+      ],
+      "size": 10.07,
+      "oversample": 4.0,
+      "skip": ""
+    }
+  ]
+}

@@ -1,8 +1,0 @@
-name = "legacyconnector-0.6.0"
-filename = "legacyconnector-0.6.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/6514277f23a9-legacyconnector-0.6.0.jar"
-hash-format = "sha256"
-hash = "6514277f23a98b1ea6a6fbc66732385e9c9af51974e706d8c66142d36b50676a"

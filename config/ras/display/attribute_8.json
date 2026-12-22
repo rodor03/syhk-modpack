@@ -1,6 +1,6 @@
 {
   "enable": true,
-  "display_name": "§fLuck §f| §d",
+  "display_name": "§fУдача §f| §d",
   "attribute_namespace": "minecraft",
   "attribute_name": "luck",
   "display_modifer": 1.0

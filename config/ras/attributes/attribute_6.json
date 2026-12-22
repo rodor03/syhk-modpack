@@ -1,11 +1,11 @@
 {
-  "display_name": "Fortitude : ",
+  "display_name": "Стойкость : ",
   "description": "Base Knockback Resistance: 0.0. Each point adds 0.01 Knockback Resistance (1% resistance). Default max level: 500.",
   "cmd_to_exc": [
     "/attribute @s minecraft:knockback_resistance base set [param(0.01)]"
   ],
   "on_level_event": "",
-  "tip_to_display": "§7Reduces the distance you are pushed back when hit by an enemy or explosion",
+  "tip_to_display": "§7Снижает отбрасывание от ударов и взрывов",
   "init_val_attribute": 0.0,
   "max_level": 500.0,
   "base_value_per_point": 0.01,

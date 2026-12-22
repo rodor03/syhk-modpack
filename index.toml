@@ -374,7 +374,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "614aeaf6bd25946314e8bbf4250d878e31720f39fba36023e3ca0dc053c36852"
+hash = "b6d1d97f1524646846f80c709f9d836bd72953e2ec472e532d16abb1e2356dc4"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -814,15 +814,15 @@ hash = "f4141221feb1e43056da711fcda29f9091344a48876c62e6f1d1a61fac8af44a"
 
 [[files]]
 file = "config/awesomedungeon_1.properties"
-hash = "712f286fbe96deb708cf12c42c14cf348ef9671afa472ba4c8ae87efb5f8cf2e"
+hash = "d6a3d88b6ee9cb3dbbf753a87e3f80bc62e5be9af62b7e29a1a5679aa3e882fa"
 
 [[files]]
 file = "config/awesomedungeonend_1.properties"
-hash = "5e8e1d367d67382236e0505350408d5d053b724f0f24058b10bbd294f9e42874"
+hash = "caf17b3c473eae7bc0dbe928e52058ec12bc13abbcffe67d1bc079099358c595"
 
 [[files]]
 file = "config/awesomedungeonocean_1.properties"
-hash = "a3263da954f1ba9ee983a8794e3cd026d62c9883ba3d4d8dd63c52152a287340"
+hash = "b3592fd392c9997b01a6e8a0f190baaf5535011c7a46db614f86afd154aabb5a"
 
 [[files]]
 file = "config/backpacked.augments.toml"
@@ -867,6 +867,10 @@ hash = "0ca6d7ae7a4dcbe8ff3250850d3d21bbd5c109b8021a97c68b9bfa795e59a5be"
 [[files]]
 file = "config/beltborne_lanterns_lamps.json"
 hash = "4f9c649fd7dcd4f258d8c1dbcc3c866c54e9f3254df52c778cef8ae682db25b6"
+
+[[files]]
+file = "config/better_fishing.properties"
+hash = "645068dc6e4164237b5bfcf510256e6776e7ef83bda695bfd346025a0f675dda"
 
 [[files]]
 file = "config/betterdeserttemples-neoforge-1_21.toml"
@@ -1658,7 +1662,7 @@ hash = "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8e0cf21c226b5d249b58d3e79dfe57933b6adbabdf8b916be75df17337c0529f"
+hash = "b1569a7597a2b72824dfbdcc3c6415c471db37d1f3b236649388dac135ff4fc8"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1866,7 +1870,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "839b6be619898aa61140596c923e7261fc7f4424a1b0f0242f290abac3a94933"
+hash = "426991376b53d8319b5c4d269a99ab50497829d55d86d218e582ab746d6cb11a"
 preserve = true
 
 [[files]]
@@ -2083,7 +2087,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "edc25c9d3d3015964c0a6356c4fc8fa97c8a3325bd5b094aaa5c84cbdcb6f19a"
+hash = "18c3706757df34244b9568afcb73111d6226b4a1afe63fb68d2b2e74c0037fd5"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2171,7 +2175,7 @@ hash = "4e55f5a24b682bd64c468c9e37d30b3370404f75b89231c5c5effbda2ada0cf2"
 
 [[files]]
 file = "config/mod_menu-client.toml"
-hash = "f0391bc75070f387a6ab1a6eb56205257aef34b38614bf2459c03bf9ee8c9127"
+hash = "e31d7b07a2bbc707b5fd776898bd4b75f0fe9bc632952ce06ddca097cb3e087b"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2215,7 +2219,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "b4a3efe46809e0b422b8c1fc98e21fc910d4064801aad70b37f4d4ac3a5d14eb"
+hash = "d0836e063140c3b867ed36024b9fcc8ebce710098ac72e4387c6dc83890dcbf2"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -2739,7 +2743,7 @@ hash = "9e6815ec5759083002e63f6d40021904e067a74e55178fc8d4c2b34a19f8cbf9"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "80173313c4e85db08606f42187e8588336694fa87c21cba30ffe68ad91be5bc2"
+hash = "f9183ea078a028cb46358ae48a77d5f60b279091be9acca648b68a53453fc661"
 
 [[files]]
 file = "config/papi-common.toml"
@@ -2826,6 +2830,10 @@ file = "config/punchy_moves/tutorial_seen_v1"
 hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 
 [[files]]
+file = "config/puzzle.json"
+hash = "45ce0f0b227d11ae4e130214c14e7ce0cd78437066e95cb67f5227edda8da561"
+
+[[files]]
 file = "config/quark-common.toml"
 hash = "d65e761977491f3f720906ca1d74f6b8526810b8f11ffa2704919a0546652c9c"
 
@@ -2839,35 +2847,35 @@ hash = "e61d6fd7cbb2d5350fb9e4014562d238f49d54130d63a80f0a0190728f8a2468"
 
 [[files]]
 file = "config/ras/attributes/attribute_1.json"
-hash = "6cdbf5d6a1af35af3f6ef658e7ed3b0bb16de52bd79c720da044ea74377bbbb3"
+hash = "ab644fc98d781d783eab92df7685db9e1de08d44c097e8c69ec0c3cd77f8c48a"
 
 [[files]]
 file = "config/ras/attributes/attribute_2.json"
-hash = "302a613e3ab61bf5715438c2bdc224c36091d9a39b61d748a7a852d60807af69"
+hash = "7ed8f79d5056e1681658f6c86738941f44ee204b4474c7be0c4d770b1417ffdf"
 
 [[files]]
 file = "config/ras/attributes/attribute_3.json"
-hash = "faebbb09b45c7cc0b1c9ede831f0e299a75d4e7f7c0f2a4e988122be7706be1a"
+hash = "4d7de29f99227cdf65821a9c8e55a1d3373e25e97c35d0b796d821e7722b8852"
 
 [[files]]
 file = "config/ras/attributes/attribute_4.json"
-hash = "916e4475b4861579de41ec26633e64c1a291c366301548fac6cf80e2c71467ff"
+hash = "94ae396c71a4e48e870ee6a16fcd629c434920f599a5deaae2a08e4dd4e18f0f"
 
 [[files]]
 file = "config/ras/attributes/attribute_5.json"
-hash = "9e86bebfd305c7ad2adfb343d2f93838df5fbed3bf2836cf75d1c09c1952ae02"
+hash = "219218f4974e9417228f2eef8d7227266be8db4fa76f0097dcb00e867f85a848"
 
 [[files]]
 file = "config/ras/attributes/attribute_6.json"
-hash = "897e7bec9150ca13d5604468308afbe7396958ef06e170b4f8051abbda7c52ad"
+hash = "9be7d087698c94707d50b7783c6490ea47966c79dbec042f5bdd02309bc3a406"
 
 [[files]]
 file = "config/ras/attributes/attribute_7.json"
-hash = "5fcbfa5e0ab063f77613d0529320eb49c2f00157b33e388bdd5f974a44bd7721"
+hash = "93370fc6d58bd854d917ba5ebafd1e5a01fcdbf8a9e569f4d90f8f06737fafbc"
 
 [[files]]
 file = "config/ras/attributes/attribute_8.json"
-hash = "be395e883f47917f15aceee63a43b22b4827c271a917544bb0a75c3c7c92af0e"
+hash = "801c59b34820657956cf691adc96637328c2937494ca07becf3aee262f92f0b6"
 
 [[files]]
 file = "config/ras/attributes/settings.json"
@@ -2879,39 +2887,39 @@ hash = "fe0a1708fc694d1bc724046f0025bef76d4e82221d7caa6f744c97de0af90c00"
 
 [[files]]
 file = "config/ras/display/attribute_1.json"
-hash = "8ced3a5594ae339b467bf41d255553b66964bf8ffc847122b24ea221698ccc16"
+hash = "237d2c0288c3c0b3b96edca31f99eaa96e990f27fddbff119f20ff7dce1bda54"
 
 [[files]]
 file = "config/ras/display/attribute_2.json"
-hash = "3e6e8e658b59d45c7aaefa7472b85b914bb9393b01108d81ff3e45bc1a44c069"
+hash = "f2e9ee4a1c42b8c4b58593e1fb86cdc0aa9dd78c7be8bc453871ffda3672df1b"
 
 [[files]]
 file = "config/ras/display/attribute_3.json"
-hash = "72d117285711bf1626a9a9976c0dbe9c6f94e2d4596d5b93fc1707300836c7eb"
+hash = "dcee7929a12fba693b9c598261db00aa1acda2a3ce2ee000d126e69fcbba68c2"
 
 [[files]]
 file = "config/ras/display/attribute_4.json"
-hash = "38eb7dd57dab84934a2b9a75e9c20e3e1f07d47866ff89888fe4e881d39f04d6"
+hash = "66010d9751529f7cc9e2ea5f95e989a672b7c59aa775932c1ebfb3f19544516a"
 
 [[files]]
 file = "config/ras/display/attribute_5.json"
-hash = "6baaf35610682385608508ce94d6a964174c689c95a4e2b0d100c83f87ddad28"
+hash = "a052e9fa3b301f4ddadda5ea68da4ba06389ecf674f4aeb499d887a910ceb4ef"
 
 [[files]]
 file = "config/ras/display/attribute_6.json"
-hash = "f4bc804bf3cf3a4f7d65253ea68b43e009a694010cafa169ea7a3e5b524efaf6"
+hash = "28e93070c9248d295b23c450ef7d535228c354e7a9b2bd2252a3d30837b99a74"
 
 [[files]]
 file = "config/ras/display/attribute_7.json"
-hash = "8f32cc7b006d3da6c9d59d91b0f430a321c9033a798a63d2ce4ce47dd75fd542"
+hash = "b31356d9e97fddde187949df75c8993005f09122a296cd7e15dd58c09b879bf4"
 
 [[files]]
 file = "config/ras/display/attribute_8.json"
-hash = "f4b0f6e1658550d4435893890be8d0e9424bd73eb786906679757e30a6abb695"
+hash = "ed1e5cdbc0788831227f3b96a452d31c26ed244b0b37d14f03d84642e7a86771"
 
 [[files]]
 file = "config/ras/display/overlay.json"
-hash = "087ad63dc4055f583294ce6109a99cf81cb584634e1b357acc68ea274ad6cee1"
+hash = "99351ee94a8307a6cdf994b9ec88b58a8208d09d54a66bebefbccdf9929a4ea8"
 
 [[files]]
 file = "config/ras/display/settings.json"
@@ -2919,7 +2927,7 @@ hash = "f6cb94ff67d3908d84272eae3b90088f80fe905f3d728dd68eb0f76d2f403f57"
 
 [[files]]
 file = "config/ras/display/texts.json"
-hash = "930358d8f0f8c4e8db65ee5788070ab075576cd946915968e29c4cb44a4ce07c"
+hash = "5998f95ff2105b27f4222c88964b7e6718f8e786169c81258267c709fb06a0ce"
 
 [[files]]
 file = "config/ras/display/ui.json"
@@ -2951,7 +2959,7 @@ hash = "ef846c80887413a047fbe33f3238ebf0ecf806acd5e433e7155458cf2d556711"
 
 [[files]]
 file = "config/ras/stats_display.json"
-hash = "484ed3436d59f9f75f698d4aab14e25e333fcbb3fb2fe33903e87748ea478c86"
+hash = "1aa3d37e59975f57c935695ab8a8eb483db2125d08ddd949399f48648d3b66b2"
 
 [[files]]
 file = "config/ras/templates.json"
@@ -3000,7 +3008,7 @@ hash = "ade1b4a28332a849a0b3dfe006db3d1ef22810301999316fd58a34b130968fb5"
 
 [[files]]
 file = "config/respackopts/_respackopts.conf"
-hash = "8e42c76481421e2b3f3c83481e3920319b78b69c6c987e02e4c52bc7ea4e1be4"
+hash = "20ec40bd848de64dbb03f20e5868608f23b33d0232170c64246b9d688b493747"
 
 [[files]]
 file = "config/reviveme/reviveme-common.toml"
@@ -3028,7 +3036,7 @@ hash = "d6f1217fd98303b886f1a502cba0ac46f96e94794ad7998bdda223e994906db2"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "232d891e6668e5a5a2e55d29b8d976d1917cb5bf2cf98b06f4ff14c5436b176f"
+hash = "8ab0cb3fe10762e3c9e59d9786c58a84c8d502a647ed5976f32c44bbf9f206b2"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -3571,7 +3579,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "3aaaa96689403134397bcc6326f3d81719a83f69ed552ba72a5f836c72331e1a"
+hash = "3be697725c074f1ca153ec2b6b2717016473b4d011f3b7950b227e5c7b084070"
 
 [[files]]
 file = "config/zombies-break-build.toml"
@@ -3888,6 +3896,11 @@ metafile = true
 [[files]]
 file = "mods/beltborne-lanterns.pw.toml"
 hash = "58c8c614eb183e47fea26bcdd338b6d9256fef0e159dc89b09067b36fb365bde"
+metafile = true
+
+[[files]]
+file = "mods/better-fishing-system.pw.toml"
+hash = "f291623afc307bc83c95ec0bdad639e6c4d49913c31b812b08fff0394c3f8d8e"
 metafile = true
 
 [[files]]
@@ -4383,6 +4396,11 @@ metafile = true
 [[files]]
 file = "mods/emixx.pw.toml"
 hash = "918c7b3051a0e4cbbf8d543032bcbb0663749d26da781fb6642564f2b1898dd4"
+metafile = true
+
+[[files]]
+file = "mods/enchanted-fishing-line.pw.toml"
+hash = "55573f13f230ee685fa98ec69e5cb2a44840afd8b6fb81fae8d32ecfd459cfaa"
 metafile = true
 
 [[files]]
@@ -4966,8 +4984,8 @@ hash = "ea8441257a09b68f744d236781eb6af5c75051472337b3c2a9af4d578cd0dced"
 metafile = true
 
 [[files]]
-file = "mods/legacyconnector-0-6-0.pw.toml"
-hash = "de5d02a73a34d4bc6c10bf0881a9d4195793f8f4aef0f9bf36577632e9a886a9"
+file = "mods/legacyconnector-0-6-2.pw.toml"
+hash = "2eef0f54c0ffce085fa3f48c25dc19d366792b7ae09384fd5b87298d51fbc0bc"
 metafile = true
 
 [[files]]
@@ -5171,8 +5189,8 @@ hash = "408e19f433e202505d62791c715b9d760e665baa2d96a72c97084216ad1e094a"
 metafile = true
 
 [[files]]
-file = "mods/neo-voxy-0-5-0-beta-3-mc1-21-1-neoforge.pw.toml"
-hash = "7424b844c771d094ce31320bcd7646cc09a81bde1085322025b848c7a83746a9"
+file = "mods/neo-voxy-0-5-1-beta-1-mc1-21-1-neoforge.pw.toml"
+hash = "35454ea9913216ea689aa92eb08acb9c64c679e7ce93aeddf514aa559744aa57"
 metafile = true
 
 [[files]]
@@ -5371,6 +5389,11 @@ hash = "8ca59462b1ce364f6676ffb2d890364e16dde247ad368b6bf647f6b1600ad423"
 metafile = true
 
 [[files]]
+file = "mods/puzzle.pw.toml"
+hash = "1af0ae1e3548fcf7a1362c461e024115488972836dcc31ad2aae7419f2a1c616"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "342d99ff66bf69ee936ecf06fcf95f2f1e930b5225169774e3d9ca6b2e6c1b1d"
 metafile = true
@@ -5426,8 +5449,8 @@ hash = "cf54297e655f40870b4a1e7ac0fdbebbc73a50b66e4f1129f34e5e460d19e862"
 metafile = true
 
 [[files]]
-file = "mods/remnants-skills-and-powers.pw.toml"
-hash = "7db69ef2169ee3d0c042efb64d39739cdfba436ab31577f1dfed50bd21a9d8f1"
+file = "mods/remnants-skills-and-powers-neoforge-1-21-1-2-1-0-build-26e84d4.pw.toml"
+hash = "1e5db15917a89bfd833405261d83a82df6526bdfb6b212bf0aae083af7cc285d"
 metafile = true
 
 [[files]]
@@ -5721,6 +5744,11 @@ hash = "64e5d7d14df4be44940f980c942582001798a354abbd3869e61cb20a5ab33f39"
 metafile = true
 
 [[files]]
+file = "mods/tiny-takeover-x-punchy.pw.toml"
+hash = "ad76404574b1e9be199fdac9ba1712e8fb4370d5df6d44d532844ccaf2194b42"
+metafile = true
+
+[[files]]
 file = "mods/tmrv.pw.toml"
 hash = "7428f724fd9c33658baaca6e79040c7bfa5c72f3c5ce98a77a3bb634473a77c3"
 metafile = true
@@ -5977,7 +6005,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b33f43c1f969acd5ac782e8e0f666830915927f6f5e6c719ca493c524207b700"
+hash = "1c80e38ee04cb1ab51281a993e2d76a90592734984a65c612365e02144b2777d"
 
 [[files]]
 file = "patchouli_data.json"
@@ -6009,6 +6037,86 @@ file = "resourcepacks/ModlistGroups/pack.mcmeta"
 hash = "071ea4080b22457d9a91de0b48c801c4db3e79f5f3f27ee090086e7c2bdd578d"
 
 [[files]]
+file = "resourcepacks/Refined Torches 2.2.1.zip.rpo"
+hash = "253c1e4fc5376b746be1cbf19788a3690eefaf9697e7b2188aa6990a7fca9031"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/OFL-forum.txt"
+hash = "1bfe7d2aca99042eabf37079152fef8abdda2c36dad454ae89b858a3cb1078c5"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/OFL-garamond.txt"
+hash = "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/elementals/lang/ru_ru.json"
+hash = "e1613ff94f86da0358a79d3e735a11e8dfd06fd0d5a397b3f389f0605ac4ad2e"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/banner_2.json"
+hash = "4f4f406e432eb454d619677826e2fdb1431cc70871ef2f617188202d995cefc8"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/banner_3.json"
+hash = "f9e1b059176f3a10d38727de7bc94c52cb54b8a827a03e6a3ae83aad9892fcba"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/banner_4.json"
+hash = "98aee3ecefc9facdfda0b1a016d3b6e411ebe6461c72cb11a9e1f744311d2b7b"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/display_2.json"
+hash = "9c462296a96d997d0c431c8b15f2b394c4920e1a09a44dcafe7c1ce16fa91950"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/display_3.json"
+hash = "0a418c32d55d67c770f67d16d175e20153feb558375e9a8d48164b3aa926672a"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/display_4.json"
+hash = "eb57554b36b1ee3e09c8a03e214501fc4c47224d2ba14cf7c91d6b25e1dec045"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/ru_display.ttf"
+hash = "81e89d60a1eec6677cc1f58edaacd71ae0760866283d547a1b4ed1602268be60"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/ru_serif.ttf"
+hash = "b81ea3469184dfce0560fa7dc0f32ec3945bbec339501e9997a5652c2ffe7951"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/serif_2.json"
+hash = "82c02c0fea1967f882a9fd9afc714ba5d497c6a701ecebf56b50c98a864328d2"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/serif_3.json"
+hash = "c72af5a19cb557ac263fbd3c79ca92e1f5eee06247dc944db89b3f1c406a3149"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/serif_4.json"
+hash = "375a5d66f430294bfb57d4904a7f2809a23dd9217fe4b6da7186b0abd120c3ce"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/title_2.json"
+hash = "a573344b9eb86a9d8a038edcdd254c489c4897911f9246042091358ccdb0f449"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/title_3.json"
+hash = "676773975ed4d3fb7d305e72d539057302ea02836fa001ee169fa6ee51605f09"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/font/title_4.json"
+hash = "78864f0275ca1146c1b01c8b4a85b0f17da828951b1b274d36d5fa92797d6f85"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/assets/rpg_attribute_system/lang/ru_ru.json"
+hash = "87b67aa802dfe9e454f88016f3fdfe239d4d197f2d63be64448faf722a99b6f0"
+
+[[files]]
+file = "resourcepacks/SYHK_RU/pack.mcmeta"
+hash = "3217c95feb4e02abb14274795f98d81c6c65e28dcb1bb6d254405d5ab55496d4"
+
+[[files]]
 file = "resourcepacks/aa4-structure-markers.pw.toml"
 hash = "b723f730b6c322fb10c503198e09b65cd70483252b8acabf1ee63ba9032662d1"
 metafile = true
@@ -6016,6 +6124,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/antique-atlas-4-compat.pw.toml"
 hash = "44ec1029b1860aba32bf815aac9786dc2a61b4f8d323aa7183a86f8dd7be9583"
+metafile = true
+
+[[files]]
+file = "resourcepacks/artifacts-3d.pw.toml"
+hash = "27eec0d7a023cafed31260534dcb978d0418bb67785eafe235df9ee950600611"
 metafile = true
 
 [[files]]
@@ -6049,13 +6162,38 @@ hash = "036b8ad3327b120886dade35297cdb4b2388c103a7c1c42a63719f34357187ad"
 metafile = true
 
 [[files]]
+file = "resourcepacks/hyper-punchy.pw.toml"
+hash = "61a5dc0bccb05679e7025851d98ae423fbcd72ce1e29e69969941e94bac6c8d0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/just-3d-potions-punchy-1-21-backport.pw.toml"
+hash = "dc630aba683e240591544517cfc823155ace188b80c78583a52f0e51ecee05c8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/refined-buckets.pw.toml"
+hash = "bbe7783099ca456b0d4144ebeefda127ea6a046aec37e370f5ab3bd23f92f539"
+metafile = true
+
+[[files]]
+file = "resourcepacks/refined-torches.pw.toml"
+hash = "09dbbf281a51b9694a18d6628028817de14f3c5c9c4f80b5ef09bf59946c1bd7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/seos-3d-smooth-bow.pw.toml"
+hash = "6a309487ed3969a038d1d2a5b25f13aa82e98539c680436364db56d1b979dd5d"
+metafile = true
+
+[[files]]
 file = "resourcepacks/translations-for-sodium.pw.toml"
 hash = "7b19a775547375706a2a73ba8736a38d3fb53ee18bc8edf54ac14175bedb3e5b"
 metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
-hash = "9c6f94f78ae346c0cb018d4b3b6733aa0a99ca361b03d2c0f1d6edc4a6246050"
+hash = "fec16a130c369d113bb241e6bebb3efaed071ab0267e1a2f7bdcfdae32222345"
 preserve = true
 
 [[files]]

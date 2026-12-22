@@ -1,6 +1,6 @@
 {
   "enable": true,
-  "display_name": "§fToughness §f| §9",
+  "display_name": "§fТвёрдость §f| §9",
   "attribute_namespace": "minecraft",
   "attribute_name": "armor_toughness",
   "display_modifer": 1.0

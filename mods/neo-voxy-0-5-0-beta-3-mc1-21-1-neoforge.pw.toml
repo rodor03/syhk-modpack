@@ -1,8 +1,0 @@
-name = "neo-voxy-0.5.0-beta.3-mc1.21.1-neoforge"
-filename = "neo-voxy-0.5.0-beta.3-mc1.21.1-neoforge.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/3801ed43f7c4-neo-voxy-0.5.0-beta.3-mc1.21.1-neoforge.jar"
-hash-format = "sha256"
-hash = "3801ed43f7c417816f9860efac1e3ec04bad9f7df1ab0fa72501ca83a7ae7b6b"

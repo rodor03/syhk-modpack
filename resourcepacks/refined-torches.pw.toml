@@ -1,0 +1,12 @@
+name = "Refined Torches"
+filename = "Refined Torches 2.2.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M6aa729D/versions/c42bW0LS/Refined%20Torches%202.2.1.zip"
+hash-format = "sha512"
+hash = "3389497c34423a7e0fc70ebcf7299e3233667971f23ed5964eae5f76b973111389307a4e1ea6b22b9c792114ff201e53a8ec16daaf032128a44afc5915e37a5e"
+
+[update.modrinth]
+mod-id = "M6aa729D"
+version = "c42bW0LS"

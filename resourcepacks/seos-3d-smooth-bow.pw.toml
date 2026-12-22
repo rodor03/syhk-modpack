@@ -1,0 +1,12 @@
+name = "Seo's 3D Bow & Arrow"
+filename = "3D Bow & Arrow.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KI5X8m4L/versions/nIhwE2ud/3D%20Bow%20%26%20Arrow.zip"
+hash-format = "sha512"
+hash = "57bd846588e9810f29c5edd7f9f91fa61172018b63093466538230435b6ad1aa77ed1d1b4e70fa12eb04425fa7b05fe2154071aa24483c321ecf00ef3c93a526"
+
+[update.modrinth]
+mod-id = "KI5X8m4L"
+version = "nIhwE2ud"

@@ -1,6 +1,6 @@
 {
   "enable": true,
-  "display_name": "§fAS §f| §e",
+  "display_name": "§fСкор. атаки §f| §e",
   "attribute_namespace": "minecraft",
   "attribute_name": "attack_speed",
   "display_modifer": 1.0

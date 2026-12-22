@@ -48,7 +48,7 @@ mouseSensitivity:0.22535211267605634
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid & Foolish 1.0.1.zip","vanillabackport:freshly_animated","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/FreshCompats_v1.6.zip","file/FreshAnimations_VB_Compat.zip","file/FreshAnimations-Details_VB_Compat.zip"]
+resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid & Foolish 1.0.1.zip","vanillabackport:freshly_animated","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/HyperPunchy-v2.8.zip","file/Refined Buckets 3.0.zip","file/Refined Torches 2.2.1.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow & Arrow.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/FreshCompats_v1.6.zip","file/FreshAnimations_VB_Compat.zip","file/FreshAnimations-Details_VB_Compat.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
@@ -155,6 +155,7 @@ key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.fieldguide.open:key.keyboard.unknown
 key_key.fieldguide.scan:key.keyboard.unknown
+key_key.better_fishing.open_options:key.keyboard.f6
 key_key.punchy.open_main_menu:key.keyboard.f8
 key_key.punchy.inspect:key.keyboard.unknown
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
