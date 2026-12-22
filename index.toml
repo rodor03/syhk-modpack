@@ -1594,7 +1594,7 @@ hash = "356bd1d0cbb4fb3afb555075a1de0d667f2e216310efc786bd6a79429e8d96d2"
 
 [[files]]
 file = "config/enhancedai/server.toml"
-hash = "94a9bcd6ee34639663915f26c9adcd4485ce5129e3e4c686fa85c24aada02d9b"
+hash = "31c4678e67e5048b13110d102461a997ccfae0e313e1765511612cac0c00225d"
 
 [[files]]
 file = "config/enhancedcelestials2core/mixins.properties"
@@ -2223,7 +2223,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "8998e58fd25d9e39ad4bca2bfc53b147412d984e8b050df7c8a0024cba4f85e8"
+hash = "eb3765d7d15f1ad097b8aeabf9c450276c22e4ecf41ee7b7b1836e24bed14c30"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -5990,11 +5990,6 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "f636ef6c24ab29e3a96f281ecb3d9e40556ed08caed09c83faf18739351348dc"
-metafile = true
-
-[[files]]
-file = "mods/zombies-break-and-build.pw.toml"
-hash = "6ec201b89e97ebcb99d96f9c8ba8430c87a58b89a98b5e9bf6384e34940c5327"
 metafile = true
 
 [[files]]
