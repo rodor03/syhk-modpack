@@ -16,13 +16,19 @@
     "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true,
     "punchymoves.client.ui.ConflictingAnimationsScreen": true,
     "com.naizo.elementals.client.SkillTreeScreen": true,
-    "tn.nightbeam.ras.client.gui.PlayerStatsGUIScreen": true
+    "tn.nightbeam.ras.client.gui.PlayerStatsGUIScreen": true,
+    "dev.xkmc.pandora.content.menu.edit.PandoraEditScreen": true,
+    "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
+    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
     "dev.xkmc.l2hostility.content.menu.tab.DifficultyScreen": true,
     "dev.xkmc.l2tabs.compat.common.CuriosListScreen": true,
     "dev.xkmc.l2tabs.tabs.contents.AttributeScreen": true,
-    "net.minecraft.client.gui.screens.social.SocialInteractionsScreen": true
+    "net.minecraft.client.gui.screens.social.SocialInteractionsScreen": true,
+    "dev.xkmc.pandora.content.menu.edit.PandoraEditScreen": true,
+    "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
+    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true
   }
 }

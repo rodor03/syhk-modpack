@@ -173,7 +173,7 @@
 
 [wounds]
 	#Blood on creatures where they were hit.
-	wounds = true
+	wounds = false
 	#Hits that land on armour mark the armour instead.
 	armour = true
 	#Scales the size of wounds.
@@ -183,7 +183,7 @@
 	#Blood runs down the body from wounds.
 	drips = true
 	#Blood thrown off a hit sticks to whoever it lands on, skin and armour, the attacker included.
-	spatter = true
+	spatter = false
 	#Seconds blood that's landed on someone stays before wearing off, once they're unhurt.
 	#Water rinses it at once.
 	# Default: 120

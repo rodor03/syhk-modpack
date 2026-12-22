@@ -12,45 +12,10 @@
       "id": "dropthemeat:raw_squid",
       "amount": 20
     },
-    {
-      "type": "item",
-      "id": "culturaldelights:glow_squid",
-      "amount": 11
-    },
     "item:ironchest:diamond_to_obsidian_chest_upgrade",
     "item:minecraft:ender_pearl",
     "item:waystones:warp_stone",
     "item:waystones:waystone",
-    "item:spore:wing_membrane",
-    "item:spore:incubator",
-    "item:spore:circuit_board",
-    "item:spore:corrosive_sack",
-    {
-      "type": "item",
-      "id": "spore:organoid_membrane",
-      "amount": 5
-    },
-    {
-      "type": "item",
-      "id": "spore:skull_soup",
-      "amount": 41
-    },
-    "item:spore:roasted_tumor",
-    {
-      "type": "item",
-      "id": "spore:tumor",
-      "amount": 4
-    },
-    {
-      "type": "item",
-      "id": "spore:biomass",
-      "amount": 12
-    },
-    {
-      "type": "item",
-      "id": "spore:decayed_limbs",
-      "amount": 104
-    },
     "item:minecraft:spyglass",
     "item:fieldguide:field_guide",
     "item:born_in_chaos_v1:dark_rod",
@@ -73,6 +38,9 @@
     "item:minecraft:fishing_rod"
   ],
   "craft_history": [
+    "minecraft:oak_button_code",
+    "minecraft:crafting_table",
+    "minecraft:spruce_planks",
     "ironchest:upgrades/gold_to_diamond_chest_upgrade",
     "ironchest:upgrades/iron_to_gold_chest_upgrade",
     "minecraft:furnace",
@@ -81,7 +49,6 @@
     "minecraft:oak_planks",
     "minecraft:acacia_stairs",
     "minecraft:acacia_planks",
-    "minecraft:crafting_table",
     "minecraft:bone_meal",
     "minecraft:diamond_boots",
     "minecraft:diamond_leggings",
