@@ -1,8 +1,0 @@
-name = "DaV DeeperAndDarker 1.21.1"
-filename = "DaV DeeperAndDarker 1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/49ab178eb44f-DaV_DeeperAndDarker_1.21.1.jar"
-hash-format = "sha256"
-hash = "49ab178eb44fe4b359981e4c7a82fd5028874e92e63138bff13cffd061215d6e"

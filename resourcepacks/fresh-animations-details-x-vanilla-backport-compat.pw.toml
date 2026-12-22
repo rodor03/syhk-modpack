@@ -1,0 +1,12 @@
+name = "Fresh Animations: Details x Vanilla Backport Compat"
+filename = "FreshAnimations-Details_VB_Compat.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M6iwY230/versions/wQ0IwuBT/FreshAnimations-Details_VB_Compat.zip"
+hash-format = "sha512"
+hash = "e2fd2a7083438f28febf6766e691b18d9144af3f758ffc5d6f508aa291e42f35254ec1a4ddcf0609f7d2eb1abc95446b1dab02fec345d1a4e4525c4f86246111"
+
+[update.modrinth]
+mod-id = "M6iwY230"
+version = "wQ0IwuBT"

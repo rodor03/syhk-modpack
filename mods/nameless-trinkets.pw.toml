@@ -1,0 +1,12 @@
+name = "Nameless Trinkets"
+filename = "Nameless Trinkets-neoforge-1.21.1-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yGp7IenE/versions/ePqdra4W/Nameless Trinkets-neoforge-1.21.1-1.2.5.jar"
+hash-format = "sha512"
+hash = "3ff6b56aa9d267913dcc824f0a9fcf6b202208d63fb85ab3fbe66eb8ad2dc67eaa10653b8bc23e5fe0a59c6428698d2cd7d27a4bce017cd0be59eb45c84b0e43"
+
+[update.modrinth]
+mod-id = "yGp7IenE"
+version = "ePqdra4W"

@@ -1,8 +1,0 @@
-name = "AugmentedBackpacks-1.2.0"
-filename = "AugmentedBackpacks-1.2.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/7b8d0c24d91e-AugmentedBackpacks-1.2.0.jar"
-hash-format = "sha256"
-hash = "7b8d0c24d91e8903055130cfaf73bb0d16594913ef6834c179c6b0681e34199f"

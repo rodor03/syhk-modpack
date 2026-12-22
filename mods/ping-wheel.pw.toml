@@ -1,12 +1,12 @@
 name = "Ping Wheel"
-filename = "Ping-Wheel-1.13.0-neoforge-1.21.1.jar"
+filename = "Ping-Wheel-1.13.1-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/h15IZ5js/Ping-Wheel-1.13.0-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/8rKASRVH/Ping-Wheel-1.13.1-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "176f94c8e1d5d384f337f69f9af8a8b50d954293663cff5a1409c081b7c4d8697185bf4c7be7b82759568d0b2bdb8d27efa9383f62bf7733a781d61c107be179"
+hash = "79a819fdb532ce9a8a256431a6deec8d61737fd08dfea16847b78dd17d5775165848e3d08dbd26fa45e07ec0f92e42a858ca85ecca2bebc2c2314a20db0f461d"
 
 [update.modrinth]
 mod-id = "QQXAdCzh"
-version = "h15IZ5js"
+version = "8rKASRVH"

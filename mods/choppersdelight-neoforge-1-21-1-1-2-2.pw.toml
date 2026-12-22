@@ -1,8 +1,0 @@
-name = "choppersdelight-neoforge-1.21.1-1.2.2"
-filename = "choppersdelight-neoforge-1.21.1-1.2.2.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/735822aa3a88-choppersdelight-neoforge-1.21.1-1.2.2.jar"
-hash-format = "sha256"
-hash = "735822aa3a88e2fb31f28fda4c590210461ac5202f714805b5f27e76059ed3ec"

@@ -1,0 +1,12 @@
+name = "Day Count - a day counter HUD (Forge/NeoForge/Fabric)"
+filename = "DayCount-1.6.2-NeoForge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kexckXV1/versions/QyI4NXba/DayCount-1.6.2-NeoForge-mc1.21.jar"
+hash-format = "sha512"
+hash = "51c2cf92df839c3e7e6c0672a3809066f5cada1579b7b8df7f2a2e92b9cfba640af00fd97abfc35140ca79dfb24188101ba703965641ce00f1d4bde117356830"
+
+[update.modrinth]
+mod-id = "kexckXV1"
+version = "QyI4NXba"

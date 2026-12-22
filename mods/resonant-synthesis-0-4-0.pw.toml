@@ -1,8 +1,0 @@
-name = "resonant_synthesis-0.4.0"
-filename = "resonant_synthesis-0.4.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/a390bde099a6-resonant_synthesis-0.4.0.jar"
-hash-format = "sha256"
-hash = "a390bde099a6cc22cb94b2f8bd0244cc9544ac7eadbeef1762bf84a75e51566d"

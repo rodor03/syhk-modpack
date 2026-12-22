@@ -1,8 +1,0 @@
-name = "deeperenderelytra-1.3-1.21.1"
-filename = "deeperenderelytra-1.3-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/80d355ba43a8-deeperenderelytra-1.3-1.21.1.jar"
-hash-format = "sha256"
-hash = "80d355ba43a870f747282bee9263b82a777f55d4c97d6513e2f7fb6a33b9ac5e"

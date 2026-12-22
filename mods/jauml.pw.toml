@@ -1,0 +1,8 @@
+name = "Jauml"
+filename = "jauml-neoforge-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9298/19/jauml-neoforge-1.21.1-3.0.0.jar"
+hash-format = "sha1"
+hash = "7ed575555d2f0c057012be2a4ab589db7a07f67f"

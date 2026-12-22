@@ -1,0 +1,8 @@
+name = "Remnants | RPG Stats, Skills & Progression"
+filename = "rpg_attribute_system-neoforge-1.21.1-5.2.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10350/814/rpg_attribute_system-neoforge-1.21.1-5.2.0.jar"
+hash-format = "sha1"
+hash = "feeaa2007ae2fac6a8a50dbf0618dc2702d4d293"

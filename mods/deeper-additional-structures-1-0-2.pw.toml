@@ -1,8 +1,0 @@
-name = "deeper_additional_structures_1.0.2"
-filename = "deeper_additional_structures_1.0.2.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/9d22fb789ea7-deeper_additional_structures_1.0.2.jar"
-hash-format = "sha256"
-hash = "9d22fb789ea74ffbbde3ff170037e6dad14de3fd5acf100f9cef0db102fbeeae"

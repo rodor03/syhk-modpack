@@ -1,0 +1,80 @@
+["Entity Damage Overlay"]
+	#Enable the vanilla red hurt overlay on damaged entities.
+	"Enable Red Overlay" = false
+	#Enable the white hurt overlay flash on damaged entities.
+	"Enable White Overlay" = true
+	#How the white overlay should display.
+	#Allowed Values: WHITE_FLASH, WHITE_FADE_OUT
+	"White Overlay Mode" = "WHITE_FLASH"
+	#Alpha intensity of the white hurt overlay flash (0.0 = disabled, 1.0 = full white overlay).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	"White Overlay Transparency" = 0.5
+	#Total duration of the white hurt overlay flash in ticks.
+	# Default: 7
+	# Range: 1 ~ 200
+	"White Overlay Duration" = 7
+	#Number of times the white hurt overlay flickers during the whole flash duration (Only applicable to the WHITE FLASH overlay mode).
+	# Default: 3
+	# Range: 1 ~ 20
+	"White Overlay Flash Count" = 3
+
+["Damage Popup Particle"]
+	#Enable floating damage and healing popup indicators.
+	"Enable Damage Popup" = true
+	#Overall scale multiplier for the damage popup particle.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	"Popup Scale" = 1.0
+	#Should the damage popup use the default Minecraft font?
+	"Use Default Font" = false
+	#Enable outlines around damage popup text.
+	"Enable Text Outline" = true
+	#Darkness of the popup text outline (0.0 = same as source color, 1.0 = pure black).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	"Outline Darkness" = 1.0
+
+	["Damage Popup Particle"."Damage Counter"]
+		#Enable the damage/healing number counter.
+		"Enable Counter" = true
+		#Scale multiplier for the damage counter.
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		"Counter Scale" = 1.0
+		#Animation duration of the damage counter in ticks.
+		# Default: 15
+		# Range: 1 ~ 200
+		"Counter Duration" = 15
+		#Vertical offset for the damage counter (positive moves up, negative moves down).
+		# Default: 0.0
+		# Range: -100.0 ~ 100.0
+		"Counter Vertical Offset" = 0.0
+		#RGB colors assigned per damage type ID, formatted as "namespace:damage_type=r,g,b".
+		#Unregistered damage types will use the shatterpoint:default configuration. Use "shatterpoint:critical" for critical hits.
+		"Damage Source Colors" = ["shatterpoint:default=255,255,255", "shatterpoint:critical=255,207,33", "shatterpoint:heal=33,255,25", "minecraft:mob_attack=255,92,92", "minecraft:player_attack=255,92,92", "minecraft:arrow=222,183,124", "minecraft:magic=255,33,244"]
+
+	["Damage Popup Particle"."Damage Expression"]
+		#Enable the onomatopoeia expression text.
+		"Enable Expression" = true
+		#Scale multiplier for the expression text.
+		# Default: 0.65
+		# Range: 0.1 ~ 10.0
+		"Expression Scale" = 0.65
+		#Animation duration of the expression text in ticks.
+		# Default: 10
+		# Range: 1 ~ 200
+		"Expression Duration" = 10
+		#Vertical offset for the expression text (positive moves up, negative moves down).
+		# Default: 10.0
+		# Range: -100.0 ~ 100.0
+		"Expression Vertical Offset" = 10.0
+		#List of expression words assigned per damage type ID, formatted as "namespace:damage_type=word1,word2,word3".
+		#Unregistered damage types will use the shatterpoint:default configuration. Use "shatterpoint:critical" for critical hits.
+		"Damage Source Expressions" = ["shatterpoint:default=", "shatterpoint:critical=CRIT!,CRUNCH!,KRRR!", "minecraft:mob_attack=POW,BAM,OUCH", "minecraft:player_attack=POW,BAM,OUCH", "minecraft:arrow=POW,SHOT,OUCH"]
+
+["Entity Hit Sound"]
+	#Play the punch impact sound when an entity takes damage.
+	"Enable Punch Sound" = true
+	#Enables the vanilla generic hurt sound when the punch sound plays.
+	"Enable Generic Hurt Sound" = false

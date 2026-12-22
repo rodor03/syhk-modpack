@@ -1,8 +1,0 @@
-name = "crawlondemand-1.21-1.21.5-1.2.1+neoforge"
-filename = "crawlondemand-1.21-1.21.5-1.2.1+neoforge.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/602933a87151-crawlondemand-1.21-1.21.5-1.2.1_neoforge.jar"
-hash-format = "sha256"
-hash = "602933a871515f57ee84a11c5625d13bc76c0a30459058c9058696a42d0f1b35"

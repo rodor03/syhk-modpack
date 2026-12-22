@@ -1,0 +1,8 @@
+name = "Enhanced Hordes Tweaks"
+filename = "enhanced_hordes_tweaks-neoforge-1.4.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10129/883/enhanced_hordes_tweaks-neoforge-1.4.4-1.21.1.jar"
+hash-format = "sha1"
+hash = "d855a6b5b8922ce6e66a49317898ce9ff4a85e87"

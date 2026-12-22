@@ -1,0 +1,8 @@
+name = "Deeper and Darker to Cataclysm Progression"
+filename = "deeper_and_darker_to_cataclysm-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10292/577/deeper_and_darker_to_cataclysm-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "1f341511e328803a022d4069b091495a499eb138"

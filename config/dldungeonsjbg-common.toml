@@ -1,0 +1,149 @@
+# DIFFICULTY: How hard do you want your dungeons? This is about spawner placement, not related to game difficulty: 
+# NONE = No spawners.
+# BABY = Baby mode.  I'm too young to die!
+# NOOB = Not too hard, not to rough.
+# NORM = Normal difficulty. Hurt me plenty! 
+# HARD = Super violent! Some might even say ultraviolence
+# NUTS = NIGHTMARE!!! Insane horror!
+# The default (NORM for normal) is probably good for most players.
+# Nightmare (NUTS) if for those who want wither boss and warden spanwers!
+#Allowed Values: NONE, BABY, NOOB, NORM, HARD, NUTS
+Difficulty = "NORM"
+# If true dungeons will remove some spanwers from smaller dungeons.
+#This will try to give all dungeons a spawner density no greater than that typical 
+#of a size Large dungeon.  This mostly effects Small and Tiny dungeons.)
+"Cull Spawners" = true
+#MIXED lets each dungeon's theme pick a size. Smaller dungeons can have more empty spawners.
+#Allowed Values: MIXED, TINY, SMALL, MEDIUM, LARGE, HUGE
+"Dungeon Size" = "HUGE"
+#Multiplies how wide rooms are. Bigger rooms means fewer of them.
+# Default: 1.0
+# Range: 0.5 ~ 3.0
+"Room Size" = 1.0
+#Multiplies how tall rooms are. Very tall rooms can poke out of the ground.
+# Default: 1.0
+# Range: 0.5 ~ 3.0
+"Room Height" = 1.0
+#If true, Room Height and Dungeon Depth can push ocean dungeons above the water.
+"Ocean Dungeons Above Water" = false
+#Moves dungeons down by this many blocks. Negative numbers move them up.
+# Default: 0
+# Range: -50 ~ 50
+"Dungeon Depth" = 0
+#Multiplies how many spawners dungeons have. Boss rooms keep their boss unless this is 0.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+"Spawner Amount" = 1.0
+#Multiplies how many chests dungeons have. Boss rooms keep their treasure unless this is 0.
+# Default: 1.0
+# Range: 0.0 ~ 5.0
+"Chest Amount" = 1.0
+#If false, spawners are never placed on ceilings.
+"Ceiling Spawners" = true
+#Multiplies the distance between dungeons.
+# Default: 1.0
+# Range: 0.5 ~ 10.0
+"Dungeon Spacing" = 1.0
+#Dungeons won't generate within this many chunks of 0, 0.
+# Default: 0
+# Range: 0 ~ 1000
+"Spawn Distance" = 0
+# If true entrance and "boss" rooms will have extra high ceilings, good with tall mobs.
+"Big Hubs" = false
+# If true all dungeons will have at least one entrance from the surface 
+# and entrances will have a small building or ruin on top.
+"Easy Find" = true
+# If true all have exactly one entrance.
+"Only Single Entrance" = false
+#The way into dungeons. RANDOM only picks BUILDING or RUIN if Easy Find is on.
+#Allowed Values: RANDOM, LADDER, STAIRS, BUILDING, RUIN, NONE
+"Entrance Style" = "RANDOM"
+#If false, entrance stairs don't have a pillar down the middle.
+"Stair Pillar" = true
+# If true some rooms in some dungeons will merge with caves and other open areas; 
+# technically this is done by having walls, ceiling, and less often floors not replace air blocks.
+"Allow Degeneration" = true
+#Themes to turn off: common, dank, desert, frozen, jungle, mesa, nether, oceanic, urban, villagelike, volcanic
+"Disabled Themes" = []
+#Mobs that won't get spawners, like "minecraft:creeper".
+"Disabled Mobs" = []
+#If true this will limit the amount of level 8 loot found with anything less than a true boss
+#(This includes epic, sometimes somewhat cheaty items,)
+"Nerf Epic Loot" = false
+#Modifies the value of loot, incase you think its too stingy.
+# Default: 0
+# Range: -9 ~ 9
+"Loot Bonus" = 0
+#Mixed: Chests have mixed loot tables.
+#Original: Uses original 1/3 random-mixed third loot.
+#Allowed Values: MIXED, ORIGINAL
+"Chest Loot Style" = "ORIGINAL"
+#Part of the formula for determine how many items go in basic chests.
+#Formula for number of loot items: number of items = random.NextIt(A1 + (Room Difficulty / B1)) + C1
+# Default: 3
+# Range: 0 ~ 9
+"Common Chest A1" = 3
+#Part of the formula for determine how many items go in basic chests.
+#Formula for number of loot items: number of items = random.NextIt(A1 + (Room Difficulty / B1)) + C1
+# Default: 1
+# Range: 0 ~ 9
+"Common Chest B1" = 1
+#Part of the formula for determine how many items go in basic chests.
+#Formula for number of loot items: number of items = random.NextIt(A1 + (Room Difficulty / B1)) + C1
+# Default: 3
+# Range: 0 ~ 9
+"Common Chest C1" = 3
+#Part of the formula for determine how many items of each category go in "boss room" treasure chests.
+#Formula for number of loot items: number of items = random.NextIt(A2 + (Room Difficulty / B2)) + C2
+#The categories for these items are healing, gear, and loot.
+# Default: 1
+# Range: 0 ~ 9
+"Common Chest A2" = 1
+#Part of the formula for determine how many items of each category go in "boss room" treasure chests.
+#Formula for number of loot items: number of items = random.NextIt(A2 + (Room Difficulty / B2)) + C2
+#The categories for these items are healing, gear, and loot.
+# Default: 1
+# Range: 0 ~ 9
+"Common Chest B2" = 1
+#Part of the formula for determine how many items of each category go in "boss room" treasure chests.
+#Formula for number of loot items: number of items = random.NextIt(A2 + (Room Difficulty / B2)) + C2
+#The categories for these items are healing, gear, and loot.
+# Default: 1
+# Range: 0 ~ 9
+"Common Chest C2" = 1
+
+#How much of each feature dungeons have. THEME leaves it up to the dungeon's theme.
+[Style]
+	#Cave-like rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Caves = "THEME"
+	#Pools of water, lava or other blocks.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Pools = "THEME"
+	#Pillars inside rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Pillars = "THEME"
+	#Small rooms inside bigger rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Mini Rooms" = "THEME"
+	#Extra doors that can lead to side rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Side Doors" = "THEME"
+	#Rooms without walls or a ceiling.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Open Rooms" = "THEME"
+	#Fences around open rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Fences = "THEME"
+	#Raised and sunken floors. Also makes rooms taller.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Height Changes" = "THEME"
+	#Rooms that mirror themselves.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Symmetry = "THEME"
+	#How much is built inside rooms.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	Complexity = "THEME"
+	#Rooms that use different blocks from the rest of the dungeon.
+	#Allowed Values: THEME, NONE, FEW, SOME, PLENTY, HEAPS, ALWAYS
+	"Block Variety" = "THEME"

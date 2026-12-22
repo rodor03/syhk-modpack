@@ -1,0 +1,8 @@
+name = "Doomlike Dungeons"
+filename = "dldungeonsjbg-2.4.0-MC1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10141/671/dldungeonsjbg-2.4.0-MC1.21.1.jar"
+hash-format = "sha1"
+hash = "4b8fc80ff094f43a9ada63edb265e3eab5c9c77c"

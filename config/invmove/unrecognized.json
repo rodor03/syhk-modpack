@@ -13,7 +13,10 @@
     "net.minecraft.client.gui.screens.options.OptionsScreen": true,
     "com.maxim.resolutionscaler.client.GgtuSettingsScreen": true,
     "gg.essential.gui.friends.SocialMenu": true,
-    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true,
+    "punchymoves.client.ui.ConflictingAnimationsScreen": true,
+    "com.naizo.elementals.client.SkillTreeScreen": true,
+    "tn.nightbeam.ras.client.gui.PlayerStatsGUIScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,

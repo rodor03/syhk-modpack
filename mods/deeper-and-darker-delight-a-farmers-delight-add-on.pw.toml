@@ -1,0 +1,8 @@
+name = "Deeper and Darker Delight (A Farmer's Delight Add-on)"
+filename = "deeperdelight-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10463/590/deeperdelight-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "7713310b556dcda0667dd9c82bc2e06ca13da73f"

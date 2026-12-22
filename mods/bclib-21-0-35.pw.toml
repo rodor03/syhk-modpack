@@ -1,8 +1,0 @@
-name = "bclib-21.0.35"
-filename = "bclib-21.0.35.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/66142b7e3394-bclib-21.0.35.jar"
-hash-format = "sha256"
-hash = "66142b7e33949e777b1f3ab31576bbcb9207f1d1c32f340e92681872f49ea25d"

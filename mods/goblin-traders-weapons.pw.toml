@@ -1,0 +1,8 @@
+name = "Goblin Traders: Weapons+"
+filename = "GoblinTraders-WeaponsPlus-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10371/862/GoblinTraders-WeaponsPlus-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "eed24041b28a7bb3521549eebbb5a54f837d0a9c"

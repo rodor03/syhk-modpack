@@ -135,6 +135,12 @@
       "VIGNETTE": "\u0000absent",
       "MOTION_BLUR_EFFECT": "\u0000absent",
       "MOTION_BLUR": "\u0000absent"
+    },
+    "ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8": {
+      "VIGNETTE_R": "false",
+      "VIGNETTE": "\u0000absent",
+      "MOTION_BLUR_EFFECT": "\u0000absent",
+      "MOTION_BLUR": "\u0000absent"
     }
   },
   "customRenderScale": 1.0,

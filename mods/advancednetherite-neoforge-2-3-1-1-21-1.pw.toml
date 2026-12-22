@@ -1,8 +1,0 @@
-name = "advancednetherite-neoforge-2.3.1-1.21.1"
-filename = "advancednetherite-neoforge-2.3.1-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/ae0ec0a574d4-advancednetherite-neoforge-2.3.1-1.21.1.jar"
-hash-format = "sha256"
-hash = "ae0ec0a574d4ebd0644b37913c65a6f92ea20a0fe7e3d3799fd872cfe01a278a"

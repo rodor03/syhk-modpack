@@ -1,0 +1,8 @@
+name = "Resonant Synthesis [Deeper and Darker]"
+filename = "resonant_synthesis-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9453/909/resonant_synthesis-0.4.0.jar"
+hash-format = "sha1"
+hash = "570f8262747593ed8e87f0cbdf17885c6d2350d7"

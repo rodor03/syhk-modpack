@@ -1,8 +1,0 @@
-name = "ends_delight-2.6.1+neoforge.1.21.1"
-filename = "ends_delight-2.6.1+neoforge.1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/030593aa0957-ends_delight-2.6.1_neoforge.1.21.1.jar"
-hash-format = "sha256"
-hash = "030593aa0957520b114c7ab36532cbf3c63c02d7d1bff86331b8bd9fc4145c4e"

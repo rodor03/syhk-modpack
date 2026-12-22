@@ -1,12 +1,12 @@
 name = "Subterrous"
-filename = "subterrous-neoforge-1.21.1-1.0.1.jar"
+filename = "subterrous-neoforge-1.21.1-1.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ljHsmMQM/versions/DvDjpfF4/subterrous-neoforge-1.21.1-1.0.1.jar"
+url = "https://cdn.modrinth.com/data/ljHsmMQM/versions/R7bDZeMz/subterrous-neoforge-1.21.1-1.0.2.jar"
 hash-format = "sha512"
-hash = "af6977360d55ba084d336a69684e639c7e6bf3601458c38fe5b721d56be472edea6aa5a3fbab6143da80a37aaaae9ffb5c45f7a84da63964bbc4c162aa51e51c"
+hash = "8b1158f03fc08b2df532ac991d75067cd3504f2f706854233b66dcb660246ea89a19ee2b92b3fb83b3a3996b78126fe0a62c8d6fa0fa2bf8fd3e5d0af32ab972"
 
 [update.modrinth]
 mod-id = "ljHsmMQM"
-version = "DvDjpfF4"
+version = "R7bDZeMz"

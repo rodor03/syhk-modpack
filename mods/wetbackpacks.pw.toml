@@ -1,8 +1,0 @@
-name = "wetbackpacks"
-filename = "wetbackpacks.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/65260bc88627-wetbackpacks.jar"
-hash-format = "sha256"
-hash = "65260bc886270b3d024b6f656e58583e3ca54956a4b0d06ccd27eb873aee284d"

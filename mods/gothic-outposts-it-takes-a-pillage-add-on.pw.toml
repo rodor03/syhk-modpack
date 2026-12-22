@@ -1,0 +1,12 @@
+name = "Gothic Outposts - It Takes A Pillage Add-on"
+filename = "gothic_outposts-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Di63ad6e/versions/vtEnlW8U/gothic_outposts-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "2d88a873a07881d953d7fe8bd56097013f9de9c25b3db87565c66589c4837c883bc92ab6c3a771b67081b46efbae43a3fdcb9357695289511c60cc689fb6a21b"
+
+[update.modrinth]
+mod-id = "Di63ad6e"
+version = "vtEnlW8U"

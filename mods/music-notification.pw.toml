@@ -1,0 +1,8 @@
+name = "Music Notification"
+filename = "musicnotification-neoforge-3.4.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9333/301/musicnotification-neoforge-3.4.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "38b0b257ac124f35fad0797c08193419692c9be8"

@@ -1,8 +1,0 @@
-name = "Cocktails-Delight-1.21.1-NeoForge-1.1.12"
-filename = "Cocktails-Delight-1.21.1-NeoForge-1.1.12.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/8694aa56fc1c-Cocktails-Delight-1.21.1-NeoForge-1.1.12.jar"
-hash-format = "sha256"
-hash = "8694aa56fc1cd41e768e3653d5aca26bccbe7078ad8bd369b595942f989e2061"

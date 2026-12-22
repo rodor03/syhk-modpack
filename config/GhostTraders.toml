@@ -1,0 +1,26 @@
+# Ghost Traders configuration
+# Changes apply the next time the game or server starts.
+
+# Chance (0.0 - 1.0) that a Ghost Villager comes to a village each time night falls. 0 turns it off.
+# Every village rolls on its own.
+SpawnChance = 0.30
+
+# Chance (0.0 - 1.0) that a bastion gets a Ghost Piglin. Each bastion rolls once, the first time a player finds it.
+# 0 turns it off.
+PiglinChance = 0.60
+
+# How likely the Ghost Wandering Trader is next to the vanilla wandering trader (0.0 - 1.0).
+# It rolls like the vanilla one (25%, 50%, 75%...) once a night; 0.90 makes it 10% less likely. 0 turns it off.
+WandererChance = 0.90
+
+# Chance (0.0 - 1.0) that a villager who dies comes back as a Ghost Villager. Off by default.
+LivingDead = 0.00
+
+# How long chains hold a ghost, in ticks. 24000 = one full day. Chained ghosts ignore the sun.
+# Ghost Villagers and Ghost Wandering Traders stay until sunlight touches them, so a roof keeps them around.
+# Ghost Piglins leave at dawn, and sunlight also makes them leave.
+Chains = 24000
+
+# Ghosts always glow while in sight. Within this many blocks the glow also shows through blocks.
+# 0 turns the see-through part off. Only affects the game it is set in (each player can pick their own).
+ViewBlocks = 10

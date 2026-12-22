@@ -1,8 +1,0 @@
-name = "BrewinAndChewin-neoforge-4.5.0+1.21.1"
-filename = "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/9f6581823c24-BrewinAndChewin-neoforge-4.5.0_1.21.1.jar"
-hash-format = "sha256"
-hash = "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971"

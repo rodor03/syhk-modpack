@@ -1,8 +1,0 @@
-name = "farmers-cutting-betternether-1.21.1-1.0-neoforge"
-filename = "farmers-cutting-betternether-1.21.1-1.0-neoforge.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/ffe92d24649e-farmers-cutting-betternether-1.21.1-1.0-neoforge.jar"
-hash-format = "sha256"
-hash = "ffe92d24649efd961547a478ca6efcf6d6af8f225ec38b458fba1806011dffb5"

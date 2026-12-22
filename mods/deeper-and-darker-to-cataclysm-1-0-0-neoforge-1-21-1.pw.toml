@@ -1,8 +1,0 @@
-name = "deeper_and_darker_to_cataclysm-1.0.0-neoforge-1.21.1"
-filename = "deeper_and_darker_to_cataclysm-1.0.0-neoforge-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/022a3335ba4e-deeper_and_darker_to_cataclysm-1.0.0-neoforge-1.21.1.jar"
-hash-format = "sha256"
-hash = "022a3335ba4ee7abdbb39bee4ca90cef0733f422dbf10e05735d1ab924a3f119"

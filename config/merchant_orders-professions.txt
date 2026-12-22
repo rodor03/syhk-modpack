@@ -5,6 +5,7 @@
 # merchant_orders:custom is the virtual group for custom terminal trades.
 chefsdelight:chef	ALLOWED
 chefsdelight:cook	ALLOWED
+friendsandfoes:beekeeper	ALLOWED
 merchant_orders:custom	ALLOWED
 minecraft:armorer	ALLOWED
 minecraft:butcher	ALLOWED

@@ -1,0 +1,8 @@
+name = "Goblin Traders: Expeditions+"
+filename = "GoblinTraders-ExpeditionsPlus-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10265/283/GoblinTraders-ExpeditionsPlus-1.21.1-1.0.1.jar"
+hash-format = "sha1"
+hash = "d60981857a25d3bc1b623728502896bb153d5e85"

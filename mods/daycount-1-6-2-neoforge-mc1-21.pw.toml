@@ -1,8 +1,0 @@
-name = "DayCount-1.6.2-NeoForge-mc1.21"
-filename = "DayCount-1.6.2-NeoForge-mc1.21.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/43e70639fe03-DayCount-1.6.2-NeoForge-mc1.21.jar"
-hash-format = "sha256"
-hash = "43e70639fe036c3f9c1f00169477e57c99eeff6cddf2fcafc182b0dd301c0e64"

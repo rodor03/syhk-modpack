@@ -1,0 +1,8 @@
+name = "DeeperDarker Warden Helmet Fix"
+filename = "Deeper-and-Darker-Warden-Helmet-Fix-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9737/496/Deeper-and-Darker-Warden-Helmet-Fix-1.0.0.jar"
+hash-format = "sha1"
+hash = "75cbfc007d2ba897d0a2b3e9e2452bef8938fb22"

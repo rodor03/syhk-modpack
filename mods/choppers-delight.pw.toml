@@ -1,0 +1,12 @@
+name = "Chopper's Delight"
+filename = "choppersdelight-neoforge-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5Ngo9jUy/versions/oulg9zE4/choppersdelight-neoforge-1.21.1-1.2.2.jar"
+hash-format = "sha512"
+hash = "2d63a3e84aae17f9907af2950828b79c0fbebb19c8a905ceb386611aeea9fca3b81be289ee1f6838d1a2dfb508ec4e2f76e030c2cd8d5d45d20d558cd648873d"
+
+[update.modrinth]
+mod-id = "5Ngo9jUy"
+version = "oulg9zE4"

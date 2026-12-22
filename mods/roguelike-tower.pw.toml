@@ -1,0 +1,12 @@
+name = "Roguelike tower"
+filename = "roguelike_tower-1.21.1-1.21.3-1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z7fPVCGY/versions/zXkfWWf8/roguelike_tower-1.21.1-1.21.3-1.2.jar"
+hash-format = "sha512"
+hash = "57f9c9b0e9a54379fe12417ab1f3ef57080ec2eee4ae92918fd1e02611b524752fdb08f47964d0525abf2d284e6c3c0b7e852a0292752ccb9173e7f50a034204"
+
+[update.modrinth]
+mod-id = "z7fPVCGY"
+version = "zXkfWWf8"

@@ -1,0 +1,8 @@
+name = "Augmented Backpacks"
+filename = "AugmentedBackpacks-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9765/780/AugmentedBackpacks-1.2.0.jar"
+hash-format = "sha1"
+hash = "0ffcd3704b821de68ec6583e1ad2259857ea5591"

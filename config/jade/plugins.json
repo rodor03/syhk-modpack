@@ -84,6 +84,9 @@
   "balm": {
     "jade": true
   },
+  "modulargolems": {
+    "player_skin": true
+  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -101,6 +104,10 @@
   },
   "waystones": {
     "waystone": true
+  },
+  "item_descriptions": {
+    "block_descriptions": true,
+    "entity_descriptions": true
   },
   "legacyconnector": {
     "legacy_waila_blocks": true,

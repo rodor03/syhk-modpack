@@ -1,8 +1,0 @@
-name = "cratedelight-26.07.01-1.21-neoforge"
-filename = "cratedelight-26.07.01-1.21-neoforge.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/a530f387b2fc-cratedelight-26.07.01-1.21-neoforge.jar"
-hash-format = "sha256"
-hash = "a530f387b2fc973dc730e07b516fd6d01cd9917979525ee507c62bea06d433b2"

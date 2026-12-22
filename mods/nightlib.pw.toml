@@ -1,0 +1,8 @@
+name = "NightLib"
+filename = "NightLib-Neoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9977/795/NightLib-Neoforge-1.21.1-1.4.0.jar"
+hash-format = "sha1"
+hash = "321ae691ca248b68f0f747da4af5a47f9b962281"

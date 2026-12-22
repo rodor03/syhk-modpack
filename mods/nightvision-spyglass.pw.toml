@@ -1,0 +1,12 @@
+name = "Night Vision Spyglass"
+filename = "nightvision-spyglass-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mOl6kTX8/versions/t53nUV2X/nightvision-spyglass-1.1.2.jar"
+hash-format = "sha512"
+hash = "bb508c2a6e426027e509fb2c785efd1b211e9db182e0c8068e66c29b802b137dfe05c76b6c3c3c14dabcd5c191c717df2836f160cd515b189f297b60ec3454c1"
+
+[update.modrinth]
+mod-id = "mOl6kTX8"
+version = "t53nUV2X"

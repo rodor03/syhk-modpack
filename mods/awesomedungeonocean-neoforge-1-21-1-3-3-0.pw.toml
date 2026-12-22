@@ -1,8 +1,0 @@
-name = "awesomedungeonocean-neoforge-1.21.1-3.3.0"
-filename = "awesomedungeonocean-neoforge-1.21.1-3.3.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/902bc8958787-awesomedungeonocean-neoforge-1.21.1-3.3.0.jar"
-hash-format = "sha256"
-hash = "902bc8958787db6c1221ec68e457239d62f8df60d215ad4d3b203e95e366680a"

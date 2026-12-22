@@ -1,8 +1,0 @@
-name = "MyNethersDelight-1.21.1-1.10.4.1"
-filename = "MyNethersDelight-1.21.1-1.10.4.1.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/4ad1462d5826-MyNethersDelight-1.21.1-1.10.4.1.jar"
-hash-format = "sha256"
-hash = "4ad1462d5826e66569574cd0353dc8f7d10e54ac2a86fcb6350895861d0964e8"

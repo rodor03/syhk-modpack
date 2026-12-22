@@ -1,0 +1,8 @@
+name = "Goblin Traders: Enchanter Goblin"
+filename = "enchantergoblin-neoforge-1.21.1-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10370/496/enchantergoblin-neoforge-1.21.1-1.4.3.jar"
+hash-format = "sha1"
+hash = "4e9c02385a32ce98ab1de01df2536ef6d4cad391"

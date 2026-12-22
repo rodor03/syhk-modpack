@@ -1,8 +1,0 @@
-name = "backpacked-world-of-color-3.0.3"
-filename = "backpacked-world-of-color-3.0.3.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/3e3f14d9193e-backpacked-world-of-color-3.0.3.jar"
-hash-format = "sha256"
-hash = "3e3f14d9193e7745c9825c39a0f878ae487f00aea9cb378c0a3ec6b11d63503c"
