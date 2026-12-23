@@ -38,6 +38,7 @@
     "item:minecraft:fishing_rod"
   ],
   "craft_history": [
+    "minecraft:torch",
     "minecraft:oak_button_code",
     "minecraft:crafting_table",
     "minecraft:spruce_planks",
@@ -57,7 +58,6 @@
     "minecraft:blast_furnace",
     "minecraft:bread",
     "minecraft:smoker",
-    "minecraft:torch",
     "minecraft:stick",
     "aa4-atlas:antique_atlas",
     "bclib:tag_compass",

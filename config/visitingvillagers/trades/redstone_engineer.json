@@ -1,0 +1,167 @@
+{
+  "variant": "redstone_engineer",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:redstone", "count": 10 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:cobblestone", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:slime_ball", "count": 2 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 6,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:piston", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 6,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:observer", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 3 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:redstone_lamp", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:repeater", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 6,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:lever", "count": 4 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:redstone", "count": 8 },
+        "max_uses": 8,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:redstone_torch", "count": 2 },
+        "max_uses": 8,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:repeater", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:comparator", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:piston", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:sticky_piston", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 4 },
+        "result": { "id": "minecraft:observer", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:dropper", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 4 },
+        "result": { "id": "minecraft:dispenser", "count": 1 },
+        "max_uses": 4,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:redstone_block", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:redstone_lamp", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 4 },
+        "result": { "id": "minecraft:slime_block", "count": 1 },
+        "max_uses": 4,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:lever", "count": 2 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:stone_button", "count": 4 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

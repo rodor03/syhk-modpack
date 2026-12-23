@@ -1,0 +1,95 @@
+{
+  "variant": "pyrotechnic",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:gunpowder", "count": 8 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:glowstone_dust", "count": 4 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:creeper_head", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 25 },
+        "max_uses": 2,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "dye", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "dye", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:paper", "count": 8 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:flint_and_steel", "count": 1 },
+        "max_uses": 4,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:tnt", "count": 1 },
+        "max_uses": 6,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:firework_rocket", "count": 3, "components": { "minecraft:fireworks": { "flight_duration": 1, "explosions": [] } } },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:firework_rocket", "count": 4, "components": { "minecraft:fireworks": { "flight_duration": 2, "explosions": [] } } },
+        "max_uses": 10,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "random_firework_star",
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 12,
+        "xp": 5
+      },
+      {
+        "type": "random_rocket",
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "max_uses": 10,
+        "xp": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "variant": "mycologist",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:bowl", "count": 4 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:bone_meal", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:red_mushroom", "count": 8 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:brown_mushroom", "count": 8 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:dandelion", "count": 10 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:poppy", "count": 10 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:red_mushroom", "count": 5 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:brown_mushroom", "count": 5 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:mycelium", "count": 2 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:red_mushroom_block", "count": 1 },
+        "max_uses": 4,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:brown_mushroom_block", "count": 1 },
+        "max_uses": 4,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:mushroom_stem", "count": 2 },
+        "max_uses": 4,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:mushroom_stew", "count": 1 },
+        "max_uses": 8,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "random_suspicious_stew",
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "max_uses": 2,
+        "xp": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "variant": "wandering_mountain",
+  "buys": {
+    "select": 0,
+    "trades": []
+  },
+  "sells": {
+    "select": 7,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 10 },
+        "result": { "id": "minecraft:diamond", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:bread", "count": 5 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:potion", "count": 1, "components": { "minecraft:potion_contents": { "potion": "minecraft:slow_falling" } } },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:leather_boots", "count": 1 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:spyglass", "count": 1 },
+        "max_uses": 1,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:arrow", "count": 10 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:ender_pearl", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 15
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:pumpkin", "count": 10 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:coal", "count": 10 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:copper_ingot", "count": 5 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:gold_ingot", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

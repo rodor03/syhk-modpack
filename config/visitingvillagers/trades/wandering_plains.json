@@ -1,0 +1,99 @@
+{
+  "variant": "wandering_plains",
+  "buys": {
+    "select": 0,
+    "trades": []
+  },
+  "sells": {
+    "select": 7,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 16 },
+        "result": { "id": "minecraft:diamond", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:potion", "count": 1, "components": { "minecraft:potion_contents": { "potion": "minecraft:swiftness" } } },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 6 },
+        "result": { "one_of": ["minecraft:spyglass", "minecraft:ender_pearl"], "count": 1 },
+        "max_uses": 1,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:lapis_lazuli", "count": 3 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "family": "candle", "count": 3 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 15
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": {
+          "one_of": [
+            "minecraft:dandelion",
+            "minecraft:poppy",
+            "minecraft:blue_orchid",
+            "minecraft:lily_of_the_valley",
+            "minecraft:cornflower"
+          ], "count": 12 },
+        "max_uses": 10,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": {
+          "one_of": [
+            "minecraft:sunflower",
+            "minecraft:lilac",
+            "minecraft:rose_bush",
+            "minecraft:peony"
+          ], "count": 5 },
+        "max_uses": 10,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:copper_ingot", "count": 6 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:gold_ingot", "count": 1 },
+        "max_uses": 6,
+        "xp": 5,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

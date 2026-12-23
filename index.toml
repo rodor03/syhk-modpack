@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "0d0e21c124f18a96a691bbaeefb2026b25962e84e862dc6617dd220368e11aea"
+hash = "076eaaaeae6c6f4da6c1e8b9c92871ea5731c6456775395a064cf2d183d7d4d0"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "9b2a1b2651b505bfafb6cb3207aa8fbb6afc86a8155ac833510a301f19d5691d"
+hash = "224ac5e748632343aac38e1387be0a93fffa431c5647b7386631775d46c2841a"
 
 [[files]]
 file = "config/.puzzle_cache/mojangstudios.png"
@@ -378,7 +378,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "3619668cedddbc7b49f3adcb3e66c804c849f889e2c8ffa75bb6fdae98472684"
+hash = "0f459804bf0398de0cba3b940d9a98eb2a545fc95c513547e07f9116bf31c3c9"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -818,15 +818,15 @@ hash = "f4141221feb1e43056da711fcda29f9091344a48876c62e6f1d1a61fac8af44a"
 
 [[files]]
 file = "config/awesomedungeon_1.properties"
-hash = "c69c1ec918e4e78339bce6d4f47d463bca7930c7241597c4bb2d243748467eb9"
+hash = "5fa879f5e0bbf526c7ba87d559187a9cb44fdf0c3b1a3aa43169382466ae4154"
 
 [[files]]
 file = "config/awesomedungeonend_1.properties"
-hash = "3d37a6290809c584f7aa16b5cbeb2146f5d8dbe5ed7e6870f0665c3ba8c88ed3"
+hash = "f418638cff9efd1937020b653e73cbaccf4ffe8eca5e5b05d32a652216e5e1d6"
 
 [[files]]
 file = "config/awesomedungeonocean_1.properties"
-hash = "3e9e784c7bc015d3b413e64558e501059894be7260ce9904a6d91342477ef0ee"
+hash = "91401a0e7e7d0420ba6bfe5c55b30728eba8d233c7e3406c9d3832cd4d492d5d"
 
 [[files]]
 file = "config/backpacked.augments.toml"
@@ -1365,8 +1365,20 @@ file = "config/citresewn.json"
 hash = "1ea03400477ac2075d61ae58cfc573bc78ce954507d090ab69547de279918656"
 
 [[files]]
+file = "config/clangor/assets/clangor/sounds.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/clangor/pack.mcmeta"
+hash = "a1ddcc235a9c9599d5c2d9b632e187dc1e735561f0db23f43233ffba9af0e8e5"
+
+[[files]]
+file = "config/clangor/pack.png"
+hash = "de4f5ee760b721070ff88094b8062d5ca122ecf3c26d5610a7540823df7cf012"
+
+[[files]]
 file = "config/clangor_config.json"
-hash = "2b8036e1372f7ae8ee0b6b39bf3ebb31aed4cfab04b40ea0a3072e08aa989e9c"
+hash = "f614aeeb10f2273b7fcdaaee2091ec9019ff7e797e5f57d73c9f1aa46cb1b463"
 
 [[files]]
 file = "config/clickadv.json"
@@ -1670,7 +1682,7 @@ hash = "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "10d85e40730b45769cf7188a0aaca23c76ea8b850621b7f3efe5048fae54a12a"
+hash = "1dad67440403a9acc2d41c06103dc0265483c99ea27fbd5773fb0f406992dd8b"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1878,7 +1890,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "85d09d45ad99a54c8fb9fc4b307ada391ab8e934ecebe4e07dbe8e109dfd8d6b"
+hash = "1660ac4febce401d2639c6e78877688cb4f386913c26117bc9a6062d996cd958"
 preserve = true
 
 [[files]]
@@ -2095,7 +2107,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "4750022456595c3c4f43885e36fa6348dea4691c3252562a816525ed2ac9b549"
+hash = "d6569c66f2ae3cd6d9e9e9189e92110d06dbbea1eb0a77c7a6f116ed596718e0"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2227,7 +2239,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "82398bb556f5c8801a6b547639d5683e5841fa2280cbd95f9ccb6228285301ee"
+hash = "eaf1105ea8e84311e239add598dd79a69ef2703feeddb351d673898122ba23c4"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -2694,6 +2706,14 @@ file = "config/netherman-common.toml"
 hash = "230242c301b72f48072d8b4ec9737b25dda84a1a53ec1cec64c5ef55958389e4"
 
 [[files]]
+file = "config/newyearsdelight-client.toml"
+hash = "367ee8d9c942a04917bceb2f845b83c9ac231d76f266e4a06fa99e602496a1d4"
+
+[[files]]
+file = "config/newyearsdelight-common.toml"
+hash = "8bfe1f2f06f0f611ff566124606d5b3e07bd26a7de4aecb32cc790e30c3b334d"
+
+[[files]]
 file = "config/notenoughanimations.json"
 hash = "3ebcf586f07f363e3ee481a68874df59e55496e2c1fd82a14bd6bc20d5c2a74e"
 
@@ -2751,7 +2771,7 @@ hash = "9e6815ec5759083002e63f6d40021904e067a74e55178fc8d4c2b34a19f8cbf9"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "c20eafed50d29d4eb3d64483a67a14c50ee938bb59f3b279f3bbf15d9ab6673a"
+hash = "ae4b5809450ad197c30d1e4ccd1495b13014fb0cfdbbcfcfd02352df241f330a"
 
 [[files]]
 file = "config/papi-common.toml"
@@ -3044,7 +3064,7 @@ hash = "d6f1217fd98303b886f1a502cba0ac46f96e94794ad7998bdda223e994906db2"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "b3bd2b64dc98a9a8723a4513977e640a42d0fb8dc49f121d4f2613a9b1073f60"
+hash = "daf68f060dc6e286c4d8f2d0be1b4de03819cd0d0fe1bc52dc70f458a8782b2b"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -3184,6 +3204,10 @@ hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 preserve = true
 
 [[files]]
+file = "config/softimprints/softimprints-client.toml"
+hash = "4ffd9d6d8beb93af14f60f49fc1601014c4b997c4404c820eedb0cd3885c6212"
+
+[[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
 hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
 
@@ -3193,7 +3217,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "d14e30e256ff46b08ce399d6f48bd570c6ecf34dfc24bc0950b822fccefed6f8"
+hash = "1e42d707c883e723f8972fd275d4d53ccaa24120ef1968faca12e8a32c6bc634"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -3484,6 +3508,102 @@ file = "config/varitem_config/cuisinedelight-food.json"
 hash = "a7697bfc49c5e4a6677476ad1adb327df790f1d421280aefd8f3b04ac1149e64"
 
 [[files]]
+file = "config/visitingvillagers.json"
+hash = "316cc0aa35d36d0d5498fe7129d60567e66c84dfdf926158f18a68fa56c4b57c"
+
+[[files]]
+file = "config/visitingvillagers/trades/beachcomber.json"
+hash = "b523bf154f81edd6d46bd10e1b181524944623d00f6bd22505c88e4e69d6ebc2"
+
+[[files]]
+file = "config/visitingvillagers/trades/beekeeper.json"
+hash = "acc997a41dff9cffefcdc9d78d40ab27a3a5fb5e16a3efd2b7814e7ca71954d0"
+
+[[files]]
+file = "config/visitingvillagers/trades/default.json"
+hash = "aac36e2cbfe73396a8b724d847c473781134abb275629e4477422d1722389a49"
+
+[[files]]
+file = "config/visitingvillagers/trades/enchant_smith.json"
+hash = "c6f92e81e1205c2fff0de7ad21c104ce2607c82e04ea1fd6d38fe60b1c06a715"
+
+[[files]]
+file = "config/visitingvillagers/trades/glassworker.json"
+hash = "9b69cde140cabb081588946e278fae6a2822727eb89236df5c4df3fea4f1ef2a"
+
+[[files]]
+file = "config/visitingvillagers/trades/good_pillager.json"
+hash = "8d9e1ae2e5cf92b515cb8c6bca26d4076cf1448372576719b14833a0c4680adf"
+
+[[files]]
+file = "config/visitingvillagers/trades/hunter.json"
+hash = "dd7d934b3831c718b0045b34a1052b3aada7cff396d2255c7ec24ec2d47037e3"
+
+[[files]]
+file = "config/visitingvillagers/trades/lumberjack.json"
+hash = "2e86b833a63b53ba27acb033d62d6b600088a0c68e98bd0188e6429c7ae1ed8d"
+
+[[files]]
+file = "config/visitingvillagers/trades/miner.json"
+hash = "a330cce456df07a5e08a58698b907cec946a9306acfe4c8536c7c83cdc5d6465"
+
+[[files]]
+file = "config/visitingvillagers/trades/mycologist.json"
+hash = "796264f569e366ba37a890e6a3a3619a3bc326f10795249207ff47695b6834d6"
+
+[[files]]
+file = "config/visitingvillagers/trades/piglin_trader.json"
+hash = "dab955590ede51d4cd09e6715a8dee10e23823808911e5bb18e9aa2e5e4d8413"
+
+[[files]]
+file = "config/visitingvillagers/trades/pyrotechnic.json"
+hash = "90dc0cc9ef56a663d6015c1f99a34e802ed93e236474c1b37a95c9dc40d8decd"
+
+[[files]]
+file = "config/visitingvillagers/trades/railwright.json"
+hash = "ffe6e34a1da9b82adce4c4c5a3e09767db4c37ed96bc5c61bc14ab125a0668d0"
+
+[[files]]
+file = "config/visitingvillagers/trades/redstone_engineer.json"
+hash = "cfbe91ff403a5809e97a571a4854574fcaff0297b47dbc0efe2b4301d1e52183"
+
+[[files]]
+file = "config/visitingvillagers/trades/relic_scavenger.json"
+hash = "700b072c7029593e2bf6f9a42ce2c0e139cc86294027046cbb31c6334f4d5fac"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_cave.json"
+hash = "b4a24065a0a8b64fca16a839175ebdedadd84239dc566c1929f9eb2709336004"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_desert.json"
+hash = "59acc63d47cfbb85cdf9e4281b27bf59550f184783414d2ee908f0d40ae2d3fc"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_forest.json"
+hash = "d8d8930501a47cb03e7c26f58f58922219c38f769050cf5355e61f2d5a3d4ed9"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_master.json"
+hash = "a60a38b50db3dceba0be1575ce5a2a3e0680192ac20d440b71adc29272d27c46"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_mountain.json"
+hash = "f2cc4dd1154651ed880dec2c4bc68c01ee8f09659fa77db796df8dd991464716"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_plains.json"
+hash = "bc5b99c31d22c0fe3904e4ec6c16ea1b604f0de1437dc8b07ea07445a76acecf"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_snow.json"
+hash = "f9afc9172123f9679870bb612da467fcce31972e75d07b6b0b39f18d8516e6a4"
+
+[[files]]
+file = "config/visitingvillagers/trades/wandering_swamp.json"
+hash = "0d0c6f72f61dd9b2e5b78dbf634d693d9f8284cda1ec8b38a37db641a2a5bf15"
+
+[[files]]
 file = "config/visuality.json"
 hash = "1f74f3290cdadbddc0aef4e961a1fa8b97bdd2167a8b8c00b3d2e1e938d091bb"
 
@@ -3587,7 +3707,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "010d8577e03b9c942f5e00f0c8c841ec18b0b986e37e9acc98533a1857f70a8e"
+hash = "9016b923fc4d9284515f25713f92856c6a595641980cc53bd47b752203b2c079"
 
 [[files]]
 file = "config/zombies-break-build.toml"
@@ -3604,7 +3724,7 @@ hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "emi.json"
-hash = "ba962148cb7b9b197341311138f52504aa910a9970af44c96bbefb7ff58d945d"
+hash = "92f2f6d1295be52124fb6b3e56249b7f7070039e29b835092d94e38b7fca06d1"
 preserve = true
 
 [[files]]
@@ -5627,11 +5747,6 @@ hash = "24d14b608714362c0ad073248d35cc5781e5b0786d8e40812f1aeb9dbba2a488"
 metafile = true
 
 [[files]]
-file = "mods/snow-imprints.pw.toml"
-hash = "f7b6776fc81a861e885cb594586972d8fad520cde349c9ae643b15cb93c80808"
-metafile = true
-
-[[files]]
 file = "mods/snow-real-magic-dense-flowers-compat.pw.toml"
 hash = "f3ce8a581742a5333a35ecc0ac03378cc0b6f759a642fecded5e7864e7bca059"
 metafile = true
@@ -6018,7 +6133,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "c18d05bf3e205ac17a5399e7c22cd2f41751d83157571b9ded434a356729e2ee"
+hash = "7ef25d32b10ee49fbf3c56f44f246a9ce64f1b184d714029f11aeb31be3df06c"
 
 [[files]]
 file = "patchouli_data.json"
@@ -6028,6 +6143,10 @@ preserve = true
 [[files]]
 file = "resourcepacks/A Good Place Sample Pack.zip"
 hash = "caf22e97a3952c3368dc5df976ad77866bdaca3261fb36e2bd086105dc11ae48"
+
+[[files]]
+file = "resourcepacks/Fresh Food.zip.rpo"
+hash = "f4b4696cc31ae5838c755920ae81ebff3e12d1eba16f111bdbe10cfa434a0f74"
 
 [[files]]
 file = "resourcepacks/ModlistGroups/assets/minecraft/lang/en_us.json"
@@ -6231,7 +6350,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
-hash = "1664ede701357001ef93db3c6f5f93cde60cb560afe1dbfa351eac3b56bcc7c7"
+hash = "b887f4a3b78ad2ab08641ae336f850c05fbaa306f650c43a9449b1e1658f194e"
 preserve = true
 
 [[files]]

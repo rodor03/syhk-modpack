@@ -1,0 +1,107 @@
+{
+  "variant": "wandering_swamp",
+  "buys": {
+    "select": 0,
+    "trades": []
+  },
+  "sells": {
+    "select": 7,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 10 },
+        "result": { "id": "minecraft:diamond", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:bread", "count": 5 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:packed_mud", "count": 2 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:arrow", "count": 10 },
+        "max_uses": 2,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:slime_ball", "count": 4 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:ender_pearl", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 15
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:blue_orchid", "count": 10 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:lily_pad", "count": 10 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:moss_carpet", "count": 10 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:mangrove_propagule", "count": 10 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:tadpole_bucket", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

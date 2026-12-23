@@ -1,0 +1,45 @@
+{
+  "variant": "enchant_smith",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "type": "random_enchanted_book",
+        "xp": 1
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 5
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 10
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 10
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "type": "random_enchanted_book",
+        "xp": 1
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 5
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 10
+      },
+      {
+        "type": "random_enchanted_book",
+        "xp": 10
+      }
+    ]
+  }
+}

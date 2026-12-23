@@ -1,0 +1,111 @@
+{
+  "variant": "hunter",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:feather", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:rabbit_hide", "count": 10 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:leather", "count": 6 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:string", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:sweet_berries", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:flint", "count": 10 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:bone", "count": 12 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 16,
+        "xp": 2,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:cooked_rabbit", "count": 5 },
+        "max_uses": 12,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:cooked_mutton", "count": 4 },
+        "max_uses": 12,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:arrow", "count": 12 },
+        "max_uses": 12,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:campfire", "count": 1 },
+        "max_uses": 12,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:bow", "count": 1 },
+        "max_uses": 12,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:spectral_arrow", "count": 3 },
+        "max_uses": 12,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:rabbit_foot", "count": 1 },
+        "max_uses": 12,
+        "xp": 15,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

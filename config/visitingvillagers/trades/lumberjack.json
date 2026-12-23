@@ -1,0 +1,83 @@
+{
+  "variant": "lumberjack",
+  "buys": {
+    "select": 4,
+    "trades": [
+      {
+        "cost": { "family": "log", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "log", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "log", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 10,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "sapling", "count": 9 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "family": "sapling", "count": 9 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 8,
+        "xp": 2,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 2,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "family": "sapling", "count": 3 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "family": "log", "count": 12 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "family": "planks", "count": 10 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:stone_axe", "count": 1 },
+        "max_uses": 10,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:iron_axe", "count": 1 },
+        "max_uses": 8,
+        "xp": 10,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

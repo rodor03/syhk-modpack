@@ -1,0 +1,174 @@
+{
+  "variant": "miner",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:coal", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:raw_copper", "count": 16 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:copper_ingot", "count": 12 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:raw_iron", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:iron_ingot", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:raw_gold", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:gold_ingot", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:diamond", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 12 },
+        "max_uses": 5,
+        "xp": 20,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:redstone", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:lapis_lazuli", "count": 6 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 20,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:coal", "count": 12 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:raw_copper", "count": 12 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:copper_ingot", "count": 9 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:raw_iron", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:raw_gold", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:gold_ingot", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 16 },
+        "result": { "id": "minecraft:diamond", "count": 1 },
+        "max_uses": 5,
+        "xp": 15,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:stone_pickaxe", "count": 1 },
+        "max_uses": 10,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:iron_pickaxe", "count": 1 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:torch", "count": 9 },
+        "max_uses": 10,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:redstone", "count": 9 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:lapis_lazuli", "count": 3 },
+        "max_uses": 5,
+        "xp": 15,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

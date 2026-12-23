@@ -1,0 +1,132 @@
+{
+  "variant": "good_pillager",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:carrot", "count": 12 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:potato", "count": 12 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:arrow", "count": 12 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:string", "count": 15 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:iron_ingot", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 5,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:crossbow", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 3 },
+        "max_uses": 1,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:tripwire_hook", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 3,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:goat_horn", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 1,
+        "xp": 20,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:arrow", "count": 9 },
+        "max_uses": 3,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:string", "count": 9 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 6 },
+        "result": { "id": "minecraft:crossbow", "count": 1 },
+        "max_uses": 3,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:tripwire_hook", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:experience_bottle", "count": 1 },
+        "max_uses": 2,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:iron_ingot", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:goat_horn", "count": 1 },
+        "max_uses": 1,
+        "xp": 15,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:allay_spawn_egg", "count": 1 },
+        "max_uses": 1,
+        "xp": 15,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 12 },
+        "result": { "id": "minecraft:sentry_armor_trim_smithing_template", "count": 1 },
+        "max_uses": 1,
+        "xp": 15,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}

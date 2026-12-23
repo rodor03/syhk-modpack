@@ -1,0 +1,111 @@
+{
+  "variant": "beekeeper",
+  "buys": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:glass_bottle", "count": 4 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:honeycomb", "count": 3 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:honey_bottle", "count": 2 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 5,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:honeycomb_block", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 1 },
+        "max_uses": 3,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:honey_block", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 2 },
+        "max_uses": 3,
+        "xp": 2,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:beehive", "count": 1 },
+        "result": { "id": "minecraft:emerald", "count": 4 },
+        "max_uses": 3,
+        "xp": 10,
+        "price_multiplier": 0.05
+      }
+    ]
+  },
+  "sells": {
+    "select": 3,
+    "trades": [
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:glass_bottle", "count": 3 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:honeycomb", "count": 2 },
+        "max_uses": 5,
+        "xp": 1,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 1 },
+        "result": { "id": "minecraft:honey_bottle", "count": 1 },
+        "max_uses": 5,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 2 },
+        "result": { "id": "minecraft:honeycomb_block", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 3 },
+        "result": { "id": "minecraft:honey_block", "count": 1 },
+        "max_uses": 3,
+        "xp": 5,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:beehive", "count": 1 },
+        "max_uses": 3,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 8 },
+        "result": { "id": "minecraft:bee_nest", "count": 1 },
+        "max_uses": 3,
+        "xp": 10,
+        "price_multiplier": 0.05
+      },
+      {
+        "cost": { "id": "minecraft:emerald", "count": 5 },
+        "result": { "id": "minecraft:bee_spawn_egg", "count": 1 },
+        "max_uses": 2,
+        "xp": 15,
+        "price_multiplier": 0.05
+      }
+    ]
+  }
+}
