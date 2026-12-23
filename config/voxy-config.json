@@ -41,7 +41,7 @@
   "lod_lite_shading": false,
   "biome_blend_radius": 7,
   "biome_blend_scope": "water_grass",
-  "service_threads": 10,
+  "service_threads": 6,
   "sub_division_size": 28.0,
   "sky_fog_distance": 96,
   "fog_intensity": 1.0,

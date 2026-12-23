@@ -38,13 +38,14 @@
     "item:minecraft:fishing_rod"
   ],
   "craft_history": [
+    "minecraft:diamond_pickaxe",
+    "minecraft:stick",
     "minecraft:cobblestone_stairs",
     "minecraft:torch",
     "quark:building/crafting/chests/oak_chest",
     "minecraft:oak_planks",
     "quark:building/crafting/chests/spruce_chest",
     "minecraft:iron_axe",
-    "minecraft:stick",
     "minecraft:spruce_planks",
     "minecraft:furnace",
     "minecraft:crafting_table",
@@ -67,7 +68,6 @@
     "minecraft:compass",
     "minecraft:diamond_shovel",
     "minecraft:diamond_sword",
-    "minecraft:diamond_pickaxe",
     "minecraft:fishing_rod",
     "minecraft:iron_shovel"
   ],
