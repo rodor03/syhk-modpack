@@ -378,7 +378,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "0f459804bf0398de0cba3b940d9a98eb2a545fc95c513547e07f9116bf31c3c9"
+hash = "91a939a6692e4edf374c9bdfd1e46aa1bbbdb2d6c07ec6b9ee608fb72b338e0c"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -818,15 +818,15 @@ hash = "f4141221feb1e43056da711fcda29f9091344a48876c62e6f1d1a61fac8af44a"
 
 [[files]]
 file = "config/awesomedungeon_1.properties"
-hash = "5fa879f5e0bbf526c7ba87d559187a9cb44fdf0c3b1a3aa43169382466ae4154"
+hash = "a3e8cec92c7009fed59734a7c3b9e86ba11eb7b763ec69855c519a434c915be9"
 
 [[files]]
 file = "config/awesomedungeonend_1.properties"
-hash = "f418638cff9efd1937020b653e73cbaccf4ffe8eca5e5b05d32a652216e5e1d6"
+hash = "f82d4f979cd97d96f0d223d4cc17e15acbfc9785858541942dee3360933091ba"
 
 [[files]]
 file = "config/awesomedungeonocean_1.properties"
-hash = "91401a0e7e7d0420ba6bfe5c55b30728eba8d233c7e3406c9d3832cd4d492d5d"
+hash = "797efe35d0f61131b1980b47f93884ddb69453257d6aaaddc0bb8b9d21e6a6c7"
 
 [[files]]
 file = "config/backpacked.augments.toml"
@@ -1682,7 +1682,7 @@ hash = "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1dad67440403a9acc2d41c06103dc0265483c99ea27fbd5773fb0f406992dd8b"
+hash = "4c2309c655b8253679c5a9619b5e0e2a3937581f1d0328a93f859829e59b9571"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1878,7 +1878,7 @@ hash = "65242c90d0248278a7d2293b4ac8e531ba9d9981255a4c81f938b077b58c79f2"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "2682487d5261e82d6cf39461758b79d0bfdd8a21df1bde7e55a9c07818f67233"
+hash = "808b9208eabc3a61bafe2a75eee78b94b9c0c520e6fa0b01252fdc4b1fdc4d86"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -1890,7 +1890,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "1660ac4febce401d2639c6e78877688cb4f386913c26117bc9a6062d996cd958"
+hash = "8ac04d33ff4e2865e664801f6abe618301b7b6026ee786d5140ed05d94fd4031"
 preserve = true
 
 [[files]]
@@ -2107,7 +2107,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "d6569c66f2ae3cd6d9e9e9189e92110d06dbbea1eb0a77c7a6f116ed596718e0"
+hash = "b0651c6fb1b45f4a56555d9b5d2ffc9dde3f3a1d52051b293670d6e159660199"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2195,7 +2195,7 @@ hash = "4e55f5a24b682bd64c468c9e37d30b3370404f75b89231c5c5effbda2ada0cf2"
 
 [[files]]
 file = "config/mod_menu-client.toml"
-hash = "faa8a430fc8c976d70a761995281f7c03c66a111addf6c786d97b8bb1741f5d2"
+hash = "7f04055de11347f2ba7b1b6b25b0c78c697e8877e85091f591242869d28fa6af"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2239,7 +2239,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "eaf1105ea8e84311e239add598dd79a69ef2703feeddb351d673898122ba23c4"
+hash = "ae8ad169c02fa877461655b87e6235d24ebf970b9487b5e44cae52d07b372bd5"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -2767,11 +2767,11 @@ hash = "5f2f84e2db28e1c3d7d36c2bb8fea85fefbd609344b1a9e24f878ebb8e7e8a67"
 
 [[files]]
 file = "config/packed_packs/preferences.properties"
-hash = "9e6815ec5759083002e63f6d40021904e067a74e55178fc8d4c2b34a19f8cbf9"
+hash = "1da0a5903f9d88ed393be78966ff4e21af8540b600c4cd10dfbc8da7fbd36b48"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "ae4b5809450ad197c30d1e4ccd1495b13014fb0cfdbbcfcfd02352df241f330a"
+hash = "9dfd67020c8f00476c658b045a14968b0d2eafb53b222b8cdd6480f721be9157"
 
 [[files]]
 file = "config/papi-common.toml"
@@ -3064,7 +3064,7 @@ hash = "d6f1217fd98303b886f1a502cba0ac46f96e94794ad7998bdda223e994906db2"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "daf68f060dc6e286c4d8f2d0be1b4de03819cd0d0fe1bc52dc70f458a8782b2b"
+hash = "9a8b73c408d10c1edb39c088441055d613084169b47c00660108f42bd582f15d"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -3707,7 +3707,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "9016b923fc4d9284515f25713f92856c6a595641980cc53bd47b752203b2c079"
+hash = "c45ddd696eec293820f6cddde0eaa21c67a14bd65385a45da59383a818112bb3"
 
 [[files]]
 file = "config/zombies-break-build.toml"
@@ -3724,7 +3724,7 @@ hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "emi.json"
-hash = "92f2f6d1295be52124fb6b3e56249b7f7070039e29b835092d94e38b7fca06d1"
+hash = "968cc4b72fd02ead641c86b0f5a0d8e1ef9e836b6eccd31f4e415f691c2076fb"
 preserve = true
 
 [[files]]
@@ -3809,6 +3809,11 @@ metafile = true
 [[files]]
 file = "mods/abyssal-warden.pw.toml"
 hash = "45cc2452ebebfac0dc11ebf1c7a29720ddfd527985bfa7e248743f5895a43d0e"
+metafile = true
+
+[[files]]
+file = "mods/accelerated-rendering.pw.toml"
+hash = "d952a77e15653f2c2cd51e5b2a5b8a64c9d3cdb367ecfbdf2bf7ae560f659745"
 metafile = true
 
 [[files]]
@@ -6017,11 +6022,6 @@ hash = "02188cae89825eded809786a70823e9f3c53d5bc51f76b366693eb7d9c1564b7"
 metafile = true
 
 [[files]]
-file = "mods/what-are-they-up-to.pw.toml"
-hash = "0e79a67a388e8fb9880f0f0c9421968e0836aab1fef9d6f63fb0a4c37e67677f"
-metafile = true
-
-[[files]]
 file = "mods/wither-reincarnated.pw.toml"
 hash = "d67bf5b82a1db73f27321314f2ba50cf120cb0c92ba70184e31df33789375233"
 metafile = true
@@ -6133,7 +6133,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7ef25d32b10ee49fbf3c56f44f246a9ce64f1b184d714029f11aeb31be3df06c"
+hash = "c4273cf7887f6ab623dd27d251b7735a372ae8e0d5303138a14084738672aeb3"
 
 [[files]]
 file = "patchouli_data.json"
@@ -6350,7 +6350,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
-hash = "b887f4a3b78ad2ab08641ae336f850c05fbaa306f650c43a9449b1e1658f194e"
+hash = "284a4a4d7e6b6c67b91ca367b56dc685c85d96b04407b00ae3d0896a4b639371"
 preserve = true
 
 [[files]]

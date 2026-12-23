@@ -1,0 +1,8 @@
+name = "Accelerated Rendering"
+filename = "acceleratedrendering-1.0.18-1.21.1-alpha.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10462/349/acceleratedrendering-1.0.18-1.21.1-alpha.jar"
+hash-format = "sha1"
+hash = "f04675bca213abbdc94ebea62544101f8aef77d8"

@@ -48,8 +48,8 @@ mouseSensitivity:0.22535211267605634
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid & Foolish 1.0.1.zip","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/HyperPunchy-v2.8.zip","file/Refined Buckets 3.0.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow & Arrow.zip","file/Fancy Crops v1.3.zip","file/Fresh Food.zip","file/Fishing_Rod_3D.zip","file/trabens-3d-arrows-1.1.zip","file/Clangor Dungeons Soundpack v2.0.0.zip"]
-incompatibleResourcePacks:["file/Fresh Food.zip"]
+resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid \u0026 Foolish 1.0.1.zip","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/HyperPunchy-v2.8.zip","file/Refined Buckets 3.0.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow \u0026 Arrow.zip","file/Fancy Crops v1.3.zip","file/Fresh Food.zip","file/Fishing_Rod_3D.zip","file/Clangor Dungeons Soundpack v2.0.0.zip"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
 chatVisibility:0
@@ -225,7 +225,6 @@ key_key.elementals.cast_3:key.keyboard.b
 key_key.elementals.cast_4:key.keyboard.h
 key_key.crawlondemand.toggle_crawl:key.keyboard.left.alt
 key_key.crawlondemand.crawl:key.keyboard.unknown
-key_key.jacaranda.open:key.keyboard.j
 key_key.pingwheel.ping_location:key.mouse.5
 key_key.pingwheel.open_settings:key.keyboard.unknown
 key_key.jade.config:key.keyboard.keypad.0
@@ -282,6 +281,7 @@ key_key.l2mods.wheel:key.keyboard.x
 key_key.l2mods.shift:key.keyboard.left.shift
 key_key.l2mods.alt:key.keyboard.left.alt
 key_key.screenshot_viewer.open_screenshots_screen:key.keyboard.unknown
+key_key.newyearsdelight.shishimai_clack:key.keyboard.unknown
 key_key.revive_me.callForHelpKey:key.keyboard.left.bracket
 key_key.revive_me.toggleGUIKey:key.keyboard.f
 key_key.revive_me.leftOption:key.mouse.left
@@ -289,9 +289,6 @@ key_key.revive_me.rightOption:key.mouse.right
 key_key.revive_me.tooltip:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_keybind.invmove.toggleMove:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
-key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
 key_key.punchy_moves.camera_toggle_v:key.keyboard.v
 key_key.punchy_moves.camera_editor:key.keyboard.f7
 key_key.punchy_moves.free_camera:key.keyboard.unknown
@@ -300,6 +297,9 @@ key_key.punchy_moves.emote.hello:key.keyboard.unknown
 key_key.punchy_moves.emote.hello_b:key.keyboard.j
 key_key.punchy_moves.emote.cool_emote:key.keyboard.k
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.l
+key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
+key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
+key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
 soundCategory_master:0.47019867549668876
 soundCategory_music:0.0
 soundCategory_record:1.0

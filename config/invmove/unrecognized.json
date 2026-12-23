@@ -20,7 +20,8 @@
     "dev.xkmc.pandora.content.menu.edit.PandoraEditScreen": true,
     "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
     "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true,
-    "codes.atomys.advr.screens.AdvancementReloadedScreen": true
+    "codes.atomys.advr.screens.AdvancementReloadedScreen": true,
+    "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
