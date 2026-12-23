@@ -45,15 +45,15 @@
 	#Droplets in the air at once. The oldest land early once this is reached.
 	# Default: 2048
 	# Range: 64 ~ 16384
-	max_droplets = 1024
+	max_droplets = 512
 	#Stains kept in the world at once. The oldest go first once this is reached.
 	# Default: 12000
 	# Range: 256 ~ 100000
-	max_stains = 1000
+	max_stains = 500
 	#Stains and droplets further than this many blocks away aren't drawn.
 	# Default: 64
 	# Range: 16 ~ 256
-	render_distance = 48
+	render_distance = 32
 
 [blood]
 	#MILD, REALISTIC or EXTREME: scales spray, bleeding, pools, wounds and footprints together.
@@ -66,26 +66,26 @@
 	#Seconds a stain stays before fading. Water and rain wash it off sooner.
 	# Default: 600
 	# Range: 10 ~ 86400
-	stain_lifetime = 600
+	stain_lifetime = 180
 	#Seconds fresh blood takes to dry dark brown.
 	# Default: 180
 	# Range: 5 ~ 3600
-	dry_time = 180
+	dry_time = 60
 	#Stains are saved when you leave a world or server and come back when you return.
 	keep_stains = true
 	#Heavy stains on walls run downwards.
 	runs = true
 	#Drops gather and drip from wet ceilings and from the bottom edges of runs.
-	drips = true
+	drips = false
 	#Blood that keeps dripping onto one spot collects into a spreading pool.
 	pools = true
 	#A pool spreads under creatures that die of a bleeding wound.
 	death_pools = false
 	#Rain falling on wet pools ripples them and flicks up small flecks.
-	rain_ripples = true
+	rain_ripples = false
 	#Rain thins the blood it falls on, paler and fainter, keeps it wet while it rains, and runs it off
 	#to the nearest edge close by and over it, into any water below.
-	rain_thins = true
+	rain_thins = false
 	#Blood landing on magma or a lit campfire, or beside fire or lava, hisses and dries into a dark
 	#crust at once.
 	heat = true
@@ -102,7 +102,7 @@
 	#Surfaces take blood differently: wool, wood, dirt and sand soak it up, glass and ice make it bead and run, snow turns pink.
 	surfaces = true
 	#Blood on wool, planks, logs, hay and other absorbent blocks soaks through to the far side of the block over time, and drips from it if that's a ceiling. Needs surfaces.
-	soak_through = true
+	soak_through = false
 	#Seconds before soaked-in blood starts showing on the far side of the block. It takes about as long again to come all the way through.
 	# Default: 20
 	# Range: 1 ~ 600
