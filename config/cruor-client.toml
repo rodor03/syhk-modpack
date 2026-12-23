@@ -49,7 +49,7 @@
 	#Stains kept in the world at once. The oldest go first once this is reached.
 	# Default: 12000
 	# Range: 256 ~ 100000
-	max_stains = 3000
+	max_stains = 1000
 	#Stains and droplets further than this many blocks away aren't drawn.
 	# Default: 64
 	# Range: 16 ~ 256

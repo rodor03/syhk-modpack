@@ -1,8 +1,0 @@
-name = "BountyBags"
-filename = "BountyBags-7.2.0.jar"
-side = "both"
-
-[download]
-url = "https://mediafilez.forgecdn.net/files/10031/579/BountyBags-7.2.0.jar"
-hash-format = "sha1"
-hash = "bde995569f1d90060f47e1f68c066bf5ed014d76"
