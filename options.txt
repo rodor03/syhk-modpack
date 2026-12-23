@@ -22,7 +22,7 @@ narrator:0
 particles:0
 reducedDebugInfo:false
 renderClouds:"false"
-renderDistance:8
+renderDistance:7
 simulationDistance:8
 screenEffectScale:1.0
 soundDevice:""
@@ -48,7 +48,7 @@ mouseSensitivity:0.22535211267605634
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/Refined Buckets 3.0.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow & Arrow.zip","file/Fancy Crops v1.3.zip","file/Fresh Food.zip","file/Fishing_Rod_3D.zip","file/Clangor Dungeons Soundpack v2.0.0.zip"]
+resourcePacks:["serilum_mod_translations","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/Refined Buckets 3.0.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow \u0026 Arrow.zip","file/Fancy Crops v1.3.zip","file/Fresh Food.zip","file/Fishing_Rod_3D.zip","file/Clangor Dungeons Soundpack v2.0.0.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:ru_ru
@@ -157,8 +157,6 @@ key_key.fieldguide.open:key.keyboard.unknown
 key_key.fieldguide.scan:key.keyboard.unknown
 key_key.clangor.open_config:key.keyboard.home
 key_key.clangor.mapping_edit:key.keyboard.insert
-key_key.punchy.open_main_menu:key.keyboard.f8
-key_key.punchy.inspect:key.keyboard.unknown
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
 key_key.immersiveoverlays.settings:key.keyboard.unknown
 key_fdlib.key.end_cutscene:key.keyboard.j
@@ -289,16 +287,6 @@ key_key.revive_me.rightOption:key.mouse.right
 key_key.revive_me.tooltip:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_keybind.invmove.toggleMove:key.keyboard.unknown
-key_key.punchy_moves.camera_toggle_v:key.keyboard.v
-key_key.punchy_moves.camera_editor:key.keyboard.f7
-key_key.punchy_moves.free_camera:key.keyboard.unknown
-key_key.punchy_moves.emote_menu:key.keyboard.c
-key_key.punchy_moves.emote.hello:key.keyboard.unknown
-key_key.punchy_moves.emote.hello_b:key.keyboard.j
-key_key.punchy_moves.emote.cool_emote:key.keyboard.k
-key_key.punchy_moves.emote.shuuba_dance:key.keyboard.l
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 soundCategory_master:0.47019867549668876
 soundCategory_music:0.0
 soundCategory_record:1.0
