@@ -1,0 +1,12 @@
+name = "Visiting Villagers"
+filename = "visitingvillagers-1.0.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HsBaNslF/versions/NO1z89XG/visitingvillagers-1.0.4-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "e39788651cacd0500393b14b0879cbaf3785ae39ef333ae301bf4e17344739bf93f1ed7e08ae891e046e0fa08662a0680a46014e3521f81f2470668d22fc9be6"
+
+[update.modrinth]
+mod-id = "HsBaNslF"
+version = "NO1z89XG"

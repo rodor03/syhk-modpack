@@ -1365,6 +1365,10 @@ file = "config/citresewn.json"
 hash = "1ea03400477ac2075d61ae58cfc573bc78ce954507d090ab69547de279918656"
 
 [[files]]
+file = "config/clangor_config.json"
+hash = "2b8036e1372f7ae8ee0b6b39bf3ebb31aed4cfab04b40ea0a3072e08aa989e9c"
+
+[[files]]
 file = "config/clickadv.json"
 hash = "6f435d6aea144b26d935ab08ff5562532526c3cc31cafcfbba8ee9603ac8019e"
 
@@ -2179,7 +2183,7 @@ hash = "4e55f5a24b682bd64c468c9e37d30b3370404f75b89231c5c5effbda2ada0cf2"
 
 [[files]]
 file = "config/mod_menu-client.toml"
-hash = "e31d7b07a2bbc707b5fd776898bd4b75f0fe9bc632952ce06ddca097cb3e087b"
+hash = "faa8a430fc8c976d70a761995281f7c03c66a111addf6c786d97b8bb1741f5d2"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2223,7 +2227,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "eb3765d7d15f1ad097b8aeabf9c450276c22e4ecf41ee7b7b1836e24bed14c30"
+hash = "82398bb556f5c8801a6b547639d5683e5841fa2280cbd95f9ccb6228285301ee"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -4098,6 +4102,11 @@ hash = "78165bf452b30973bcded16cfa228174104fe9a06398ab1eaca5cc712fef2085"
 metafile = true
 
 [[files]]
+file = "mods/clangor.pw.toml"
+hash = "383502b420884168ba13c77e6fe8c3241759dbde6953c71ced644ab863485599"
+metafile = true
+
+[[files]]
 file = "mods/clickable-advancements.pw.toml"
 hash = "6e08e06e814c3a98e9751c2a5b98e23bd46f8d84d11e40348e3c062d0abd6811"
 metafile = true
@@ -4623,6 +4632,11 @@ hash = "bfdddd2b500e30442e5a6520515741211d97a317040c559f0abc517ee4c04558"
 metafile = true
 
 [[files]]
+file = "mods/fwa.pw.toml"
+hash = "dda8f0ce50e2eb7bcc45673fd9bbb60a3e0b7847b641c9674105d738b9b0db51"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "bf3c1c9e2145c10c765c99b11e7336d8f0d3cec57f38f6887a7b775c9bc696f1"
 metafile = true
@@ -4873,11 +4887,6 @@ hash = "5de662874f202aff46284f9c4035666cc650af4b9ec34c18aaacc54ce671b741"
 metafile = true
 
 [[files]]
-file = "mods/just-a-lot-more-enchantments.pw.toml"
-hash = "e58d994bf2ea66aad750260979d704998403dff9bb436408d29f7289bd92624f"
-metafile = true
-
-[[files]]
 file = "mods/justenoughbreeding.pw.toml"
 hash = "7d6a94aac3f6e776fa85acb4ac23419d501454ceaf52d0fd906f24a68c6c47dd"
 metafile = true
@@ -4983,8 +4992,8 @@ hash = "ea8441257a09b68f744d236781eb6af5c75051472337b3c2a9af4d578cd0dced"
 metafile = true
 
 [[files]]
-file = "mods/legacyconnector-0-6-2.pw.toml"
-hash = "2eef0f54c0ffce085fa3f48c25dc19d366792b7ae09384fd5b87298d51fbc0bc"
+file = "mods/legacyconnector-0-6-2-nightly-687-f026acb.pw.toml"
+hash = "5023185186dc326eb0b72757539020b993e54d4073212125699a346cad9e4cb6"
 metafile = true
 
 [[files]]
@@ -5200,6 +5209,11 @@ metafile = true
 [[files]]
 file = "mods/new-classic-battle-towers.pw.toml"
 hash = "aa9960c1ad3a24630fa2006a4731dac062abfece0eb73a659e184dba6505b953"
+metafile = true
+
+[[files]]
+file = "mods/new-years-delight-a-farmers-delight-add-on.pw.toml"
+hash = "31a4c5303dd5fad1568cf1c11d5b4d3c91370440d907102076f53714aa47d82f"
 metafile = true
 
 [[files]]
@@ -5613,6 +5627,11 @@ hash = "24d14b608714362c0ad073248d35cc5781e5b0786d8e40812f1aeb9dbba2a488"
 metafile = true
 
 [[files]]
+file = "mods/snow-imprints.pw.toml"
+hash = "f7b6776fc81a861e885cb594586972d8fad520cde349c9ae643b15cb93c80808"
+metafile = true
+
+[[files]]
 file = "mods/snow-real-magic-dense-flowers-compat.pw.toml"
 hash = "f3ce8a581742a5333a35ecc0ac03378cc0b6f759a642fecded5e7864e7bca059"
 metafile = true
@@ -5833,6 +5852,11 @@ hash = "35d8c983e769da533b7f4defc7d01d584c56b6ebe091e8d477c3ce78c89ac526"
 metafile = true
 
 [[files]]
+file = "mods/visiting-villagers.pw.toml"
+hash = "f07a4fa4f2b347c26b437d7c956aecc870d3accf9f54681474b720c1cf7374b4"
+metafile = true
+
+[[files]]
 file = "mods/visuality.pw.toml"
 hash = "1af0913870a7cf8c56c6805232b31fb12752574e5520a8110e816380acef950c"
 metafile = true
@@ -5994,7 +6018,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1c80e38ee04cb1ab51281a993e2d76a90592734984a65c612365e02144b2777d"
+hash = "c18d05bf3e205ac17a5399e7c22cd2f41751d83157571b9ded434a356729e2ee"
 
 [[files]]
 file = "patchouli_data.json"
@@ -6121,6 +6145,21 @@ hash = "27eec0d7a023cafed31260534dcb978d0418bb67785eafe235df9ee950600611"
 metafile = true
 
 [[files]]
+file = "resourcepacks/clangor-dungeons-soundpack.pw.toml"
+hash = "d245b4dac4885dcb1c6264c3347de065c12560439d56b716bf2bb87f23f115a6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops.pw.toml"
+hash = "5f26b4ca0275d879268196d86afec8fde69b11649d37bcc221516f16ad794437"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fishin-rod-3d.pw.toml"
+hash = "604fe75a1ccbe640008e74c38918bb8e27d12b7460e6765af8ff56e0a3bcc55e"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fluid-foolish.pw.toml"
 hash = "2fa298b92a9f143972653f622a1ea46c3fa7cdc3282064783a6f00c5257d2fc5"
 metafile = true
@@ -6151,6 +6190,11 @@ hash = "036b8ad3327b120886dade35297cdb4b2388c103a7c1c42a63719f34357187ad"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-food.pw.toml"
+hash = "e4054f2544e5af6e34a57e6075da0b14577951f38ca01f12c0981a5d1a674f0e"
+metafile = true
+
+[[files]]
 file = "resourcepacks/hyper-punchy.pw.toml"
 hash = "61a5dc0bccb05679e7025851d98ae423fbcd72ce1e29e69969941e94bac6c8d0"
 metafile = true
@@ -6173,6 +6217,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/seos-3d-smooth-bow.pw.toml"
 hash = "6a309487ed3969a038d1d2a5b25f13aa82e98539c680436364db56d1b979dd5d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/trabens-3d-arrow-models.pw.toml"
+hash = "401da93fa2311c0e4a17e9602af2edf98485b47bf4247ea5b7a49eabd8ce084a"
 metafile = true
 
 [[files]]

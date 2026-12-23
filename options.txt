@@ -48,8 +48,8 @@ mouseSensitivity:0.22535211267605634
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid & Foolish 1.0.1.zip","vanillabackport:freshly_animated","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/HyperPunchy-v2.8.zip","file/Refined Buckets 3.0.zip","file/Refined Torches 2.2.1.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow & Arrow.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/FreshCompats_v1.6.zip","file/FreshAnimations_VB_Compat.zip","file/FreshAnimations-Details_VB_Compat.zip"]
-incompatibleResourcePacks:[]
+resourcePacks:["serilum_mod_translations","mod/punchy:resourcepacks/punchy","legacyconnector_mod_packs","legacyconnector_api_library_textures","vanilla","fabric","generated/fragmentum_layer","mod_resources","legacyconnector_legacy_assets","legacyconnector_runtime_packs_1122","moonlight:merged_pack","mod/borninchaosoptimizer:resourcepacks/bic_music","subterrous:st_vanilla_asset_override","mod/musicnotification:resourcepacks/vanillabackport","mod/cataclysm_of_chaos:packs/upgrade_tooltips","file/A Good Place Sample Pack.zip","file/AA4 Structure Markers 1.8.3.zip","file/Antique_Atlas_4_Compat_v1.4.zip","vanillabackport:backported_ost","file/Fluid & Foolish 1.0.1.zip","lambdabettergrass:default","file/ModlistGroups","file/SodiumTranslations.zip","file/SYHK_RU","ubesdelight:udpresencefootsteps","mod/minecraft_cursor:resourcepacks/cursors_extended","quark_programmer_art","bountifulfares:vanilla_item_override","file/HyperPunchy-v2.8.zip","file/Refined Buckets 3.0.zip","file/Refined Torches 2.2.1.zip","file/Artifacts 3D.zip","file/Just 3D Potions 1.21 Backport.zip","file/3D Bow & Arrow.zip","file/Fancy Crops v1.3.zip","file/Fresh Food.zip","file/Fishing_Rod_3D.zip","file/trabens-3d-arrows-1.1.zip","file/Clangor Dungeons Soundpack v2.0.0.zip"]
+incompatibleResourcePacks:["file/Fresh Food.zip"]
 lastServer:
 lang:ru_ru
 chatVisibility:0
@@ -155,7 +155,8 @@ key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.fieldguide.open:key.keyboard.unknown
 key_key.fieldguide.scan:key.keyboard.unknown
-key_key.better_fishing.open_options:key.keyboard.f6
+key_key.clangor.open_config:key.keyboard.home
+key_key.clangor.mapping_edit:key.keyboard.insert
 key_key.punchy.open_main_menu:key.keyboard.f8
 key_key.punchy.inspect:key.keyboard.unknown
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
@@ -165,6 +166,7 @@ key_key.trashslot.toggle:key.keyboard.t
 key_key.trashslot.toggle_lock:key.keyboard.unknown
 key_key.trashslot.delete:key.keyboard.delete
 key_key.trashslot.delete_all:key.keyboard.delete:SHIFT
+key_key.better_fishing.open_options:key.keyboard.f6
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
@@ -189,7 +191,9 @@ key_key.do_a_barrel_roll.roll_left:key.keyboard.unknown
 key_key.do_a_barrel_roll.roll_right:key.keyboard.unknown
 key_key.do_a_barrel_roll.thrust_forward:key.keyboard.w
 key_key.do_a_barrel_roll.thrust_backward:key.keyboard.unknown
+key_key.rpg_attribute_system.open_stats_menu_keybind:key.keyboard.apostrophe
 key_key.l2mods.dig:key.keyboard.grave.accent
+key_key.traderefresh.refresh:key.keyboard.equal
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.charm_of_shrinking.toggle:key.keyboard.unknown
 key_artifacts.key.charm_of_sinking.toggle:key.keyboard.unknown
@@ -197,6 +201,11 @@ key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
 key_artifacts.key.scarf_of_invisibility.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
 key_key.daycount.day_count:key.keyboard.unknown
+key_key.modulargolems.omni_wand_key.command:key.keyboard.unknown
+key_key.modulargolems.omni_wand_key.retrieval:key.keyboard.unknown
+key_key.modulargolems.omni_wand_key.summon:key.keyboard.unknown
+key_key.modulargolems.omni_wand_key.rider:key.keyboard.unknown
+key_key.modulargolems.omni_wand_key.squad:key.keyboard.unknown
 key_betterstats.key_binding.toggle_hud_screen:key.keyboard.unknown
 key_key.deeperenderelytra.ignitium_soul_elytra_chestplate.boost:key.keyboard.unknown
 key_key.musicnotification.open_screen:key.keyboard.unknown
@@ -209,12 +218,16 @@ key_key.voxy.reload:key.keyboard.unknown
 key_key.voxy.toggle_rendering:key.keyboard.unknown
 key_key.deeperdarker.boost:key.keyboard.unknown
 key_key.deeperdarker.transmit:key.keyboard.v
+key_key.elementals.open_tree:key.keyboard.i
+key_key.elementals.cast_1:key.keyboard.r
+key_key.elementals.cast_2:key.keyboard.z
+key_key.elementals.cast_3:key.keyboard.b
+key_key.elementals.cast_4:key.keyboard.h
 key_key.crawlondemand.toggle_crawl:key.keyboard.left.alt
 key_key.crawlondemand.crawl:key.keyboard.unknown
 key_key.jacaranda.open:key.keyboard.j
 key_key.pingwheel.ping_location:key.mouse.5
 key_key.pingwheel.open_settings:key.keyboard.unknown
-key_key.soundattract.toggle_awareness_hud:key.keyboard.unknown
 key_key.jade.config:key.keyboard.keypad.0
 key_key.jade.show_overlay:key.keyboard.keypad.1
 key_key.jade.toggle_liquid:key.keyboard.keypad.2
@@ -259,6 +272,7 @@ key_quark.keybind.lock_rotation:key.keyboard.k
 key_quark.keybind.narrator_readout:key.keyboard.unknown
 key_quark.keybind.narrator_full_readout:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.unknown
+key_key.soundattract.toggle_awareness_hud:key.keyboard.unknown
 key_key.l2mods.up:key.keyboard.up
 key_key.l2mods.down:key.keyboard.down
 key_key.l2mods.left:key.keyboard.left
@@ -275,6 +289,9 @@ key_key.revive_me.rightOption:key.mouse.right
 key_key.revive_me.tooltip:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_keybind.invmove.toggleMove:key.keyboard.unknown
+key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
+key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
+key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
 key_key.punchy_moves.camera_toggle_v:key.keyboard.v
 key_key.punchy_moves.camera_editor:key.keyboard.f7
 key_key.punchy_moves.free_camera:key.keyboard.unknown
@@ -283,15 +300,6 @@ key_key.punchy_moves.emote.hello:key.keyboard.unknown
 key_key.punchy_moves.emote.hello_b:key.keyboard.j
 key_key.punchy_moves.emote.cool_emote:key.keyboard.k
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.l
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
-key_key.elementals.open_tree:key.keyboard.i
-key_key.elementals.cast_1:key.keyboard.r
-key_key.elementals.cast_2:key.keyboard.z
-key_key.elementals.cast_3:key.keyboard.b
-key_key.elementals.cast_4:key.keyboard.h
-key_key.rpg_attribute_system.open_stats_menu_keybind:key.keyboard.apostrophe
-key_key.traderefresh.refresh:key.keyboard.equal
 soundCategory_master:0.47019867549668876
 soundCategory_music:0.0
 soundCategory_record:1.0

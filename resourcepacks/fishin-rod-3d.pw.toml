@@ -1,0 +1,12 @@
+name = "Fishing Rod 3D"
+filename = "Fishing_Rod_3D.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gWfNR2PL/versions/NeJP9ot5/Fishing_Rod_3D.zip"
+hash-format = "sha512"
+hash = "904e1677f48aba00958125bdf3f41e7ab283147a8c9cf4f21958766957ea302051ea16d69800b608b0d803b5004edd444566f88a5673916b53554969a15b4f98"
+
+[update.modrinth]
+mod-id = "gWfNR2PL"
+version = "NeJP9ot5"

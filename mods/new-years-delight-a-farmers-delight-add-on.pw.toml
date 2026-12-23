@@ -1,0 +1,12 @@
+name = "New Year's Delight (A Farmer's Delight Add-on)"
+filename = "nydelight-1.21.1-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7IxJ2L3l/versions/hWPLV8j3/nydelight-1.21.1-2.0.2.jar"
+hash-format = "sha512"
+hash = "742a7cb6c9e775a98c8056c991a9ce95aadbf63182bb4820242992cdc86ae039c4740c36d55c27884767a61ddcfb42c9f1d8eaccfa5080b9722ff22b0dd99038"
+
+[update.modrinth]
+mod-id = "7IxJ2L3l"
+version = "hWPLV8j3"

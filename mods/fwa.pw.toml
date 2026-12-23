@@ -1,0 +1,12 @@
+name = "Fancy World Animations [FWA]"
+filename = "fwa+1.21.1-neoforge-1.3.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IAzUFvS6/versions/1jt5pLc5/fwa%2B1.21.1-neoforge-1.3.18.jar"
+hash-format = "sha512"
+hash = "45c997f4327137b7c7fb5948a81d695bb59bdee8792a79a607dab0019e149604665abc9064087b031b7830f95f47c86bf84b87834eb65329f09df2952c92d839"
+
+[update.modrinth]
+mod-id = "IAzUFvS6"
+version = "1jt5pLc5"

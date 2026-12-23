@@ -1,0 +1,12 @@
+name = "Fresh Food"
+filename = "Fresh Food.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UoLAbzII/versions/pAHPKNRe/Fresh%20Food.zip"
+hash-format = "sha512"
+hash = "bd39bc6e0be53c829099d57e60baf0130549f71fbfba6723a0ae354667eda954a4b73d2abb590f342de5e3ba2cf7ab291d8194dd48a49cbfa7c697cc9f23085b"
+
+[update.modrinth]
+mod-id = "UoLAbzII"
+version = "pAHPKNRe"

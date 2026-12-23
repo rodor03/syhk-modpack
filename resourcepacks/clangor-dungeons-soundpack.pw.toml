@@ -1,0 +1,12 @@
+name = "Clangor: Dungeons Soundpack"
+filename = "Clangor Dungeons Soundpack v2.0.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CH04qPWT/versions/5Fm1jrOg/Clangor%20Dungeons%20Soundpack%20v2.0.0.zip"
+hash-format = "sha512"
+hash = "6d0e911568ecd68353761bf7b74676430653ca8da8eb0cc3b764a02c30c3ed20d45ca03e74fd003c8ac9fdb795ecd243da0c68f63303955085b1770d660c7f45"
+
+[update.modrinth]
+mod-id = "CH04qPWT"
+version = "5Fm1jrOg"
