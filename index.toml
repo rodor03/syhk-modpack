@@ -382,7 +382,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "18c5f4ddab1c083e76b714ec2f162033677a39cf4c7f58379eb9ec7e4d71158c"
+hash = "418ff7a01ad0fc8163f7036040db729771181dcd24e798b0d1a69b62343240ce"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -822,15 +822,15 @@ hash = "f4141221feb1e43056da711fcda29f9091344a48876c62e6f1d1a61fac8af44a"
 
 [[files]]
 file = "config/awesomedungeon_1.properties"
-hash = "c07f3ce8fd3ed414406eeb0579659d44159730c001e7af98c659d500a2555d77"
+hash = "b90599acb74c68a6971e46ef91fc14755518935ee0901d0aa1945b16cf675511"
 
 [[files]]
 file = "config/awesomedungeonend_1.properties"
-hash = "8cbcac83e78fa9bc2b6b6ea6d39f356490eaf28645a5505c74395cb5cea29265"
+hash = "7acf2a72df1aece06a0126dec8fc53fb67815da7f07f24b31b7f5915d5c48f8e"
 
 [[files]]
 file = "config/awesomedungeonocean_1.properties"
-hash = "02a83aace7f2435e30c56483410cd0ac4903c78cc45d6d615551744004dbad6a"
+hash = "e42b5e32106096d236c771e2f6c6443fb5342a81b1d505a441ca59fa45da34d9"
 
 [[files]]
 file = "config/backpacked.augments.toml"
@@ -1566,7 +1566,7 @@ hash = "840e66ab53723e91c5d48bb2f8d495860a55e24364bace65b06d25a731097643"
 
 [[files]]
 file = "config/emi.css"
-hash = "b2fefce8b997851759990d1ec0c71d4be631e435857eb7b19516e4806986ac34"
+hash = "ec78b3ba05a0cfe8b5d416d1bb62682170298b3f2718d03602b3492eb53a8c39"
 
 [[files]]
 file = "config/emi_loot_config.toml"
@@ -1686,7 +1686,7 @@ hash = "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f0d69fb4889c59c29093a9e8eff84cc34bcbc43eb53122a166546c8192e2643d"
+hash = "2bf1f95a8b104ed45dc33b507ab8fa0d74b31211d27a1a54933b894dc6c7b7f5"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1886,7 +1886,7 @@ hash = "65242c90d0248278a7d2293b4ac8e531ba9d9981255a4c81f938b077b58c79f2"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "808b9208eabc3a61bafe2a75eee78b94b9c0c520e6fa0b01252fdc4b1fdc4d86"
+hash = "d0cbeafbf16df081d7a8e0e6221f3b221c1d934aa6e1f797f91f4df55582a849"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -1898,7 +1898,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "f8cae611fd98c9471b0629783cf06a4754d93641683ea7fb8dd832cc3aadb5ec"
+hash = "725678efe514140e3259af4179ac79e9b98d8ed3d4461f59c45a1efe2e619cb5"
 preserve = true
 
 [[files]]
@@ -2115,7 +2115,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "7fa6152e64fb3dbd67f684357973952a7bc1f2af65e49f1bbf9a758cf31e18ec"
+hash = "1fd165997e48c5a99555da9aedcdb1c19374631243f9b659ed584ed6a8e41e1d"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2203,7 +2203,7 @@ hash = "4e55f5a24b682bd64c468c9e37d30b3370404f75b89231c5c5effbda2ada0cf2"
 
 [[files]]
 file = "config/mod_menu-client.toml"
-hash = "8bd226902ee798887b9f2ecd276a5b2cc233d5052fd6ff03d7d79bc9ba71997f"
+hash = "83b374f6cf440c7e868046b47a47fdfadc90f0c3a2e66ce144800c1492fd7962"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2247,7 +2247,7 @@ hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
 file = "config/multimine.cfg"
-hash = "26a3b7d3f40f51e82bb0f7ad9fcd32f54e6335a6d6e5ca3b065eec79bf88afc3"
+hash = "20901e7a5c055d1f80cc00c61c4f4a6535771e194bd39179e0ee615822f79aa1"
 
 [[files]]
 file = "config/musicnotification.json"
@@ -2779,7 +2779,7 @@ hash = "7df9839c6a3f977f468c174df57ee489bf400612161195439ffb42c4f070bda5"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "2ffccc13d377614b7e50d9b2e6e651d84d3c6606d5145b9f487c521dfeb84342"
+hash = "5cf77cce0396330fa0467504300428f75aa8c7257daccf49856f5fc9d1bbb0a6"
 
 [[files]]
 file = "config/papi-common.toml"
@@ -3072,7 +3072,7 @@ hash = "d6f1217fd98303b886f1a502cba0ac46f96e94794ad7998bdda223e994906db2"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "eb31dac256105f6997cf9c9eafc0f1ed7306672bb53173141330700cbfc73871"
+hash = "5b0b444762ca932a99a124da9f60b25e73e6d42b29f14d679cbad553b7e144de"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -3465,7 +3465,7 @@ hash = "8b81e428e48334335233d4eee06fbfcd4b55c4680fcb2e860dd0090f9f52d15a"
 
 [[files]]
 file = "config/treephysics-common.toml"
-hash = "94d03077b58743b0e7a1aa861092c404c4d21ef69457f01023c4f93cfc59ca98"
+hash = "a3d52ab96c5858d31463b6813abc5b63fc2788aad0328690cb8667e2ec5b3bd7"
 
 [[files]]
 file = "config/trender.json"
@@ -3713,7 +3713,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "4d96af9148d4b90bb03d54b33a915b87db12f0e4060ffc9eb33630ede64d3097"
+hash = "02156ba80a6669e6fad872b80915135408a630a8f220cc3db023f1cf6c1ed18e"
 
 [[files]]
 file = "config/zombies-break-build.toml"
@@ -3730,7 +3730,7 @@ hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "emi.json"
-hash = "e6b1a20345a7722601ae770cb4e3202d056b5341ed319d18e43efcabd6add73d"
+hash = "1bc105ccc1e222c5707369bf1e3819007ed4ea142c077aebf7871a3eb067ffea"
 preserve = true
 
 [[files]]
@@ -4310,11 +4310,6 @@ metafile = true
 [[files]]
 file = "mods/critical-strike.pw.toml"
 hash = "4cc87a017cda126ddbc90150232154392af2a1e870e1760304c6d7172660e67d"
-metafile = true
-
-[[files]]
-file = "mods/cruor.pw.toml"
-hash = "558ccc8cd0cd0078954542aa8635c099abd158b36c25288ca59d723e23278490"
 metafile = true
 
 [[files]]
@@ -5758,6 +5753,11 @@ hash = "23f542587f805efaca4afb54b36af6bc0fd83d6a58d59d20d36ab78fc03fb53f"
 metafile = true
 
 [[files]]
+file = "mods/sodium-x-accessories-render-fix.pw.toml"
+hash = "4258aa36f324ef3a05be0fc525286ae7662c3f47273ae70f9d8a51b6c9df3f1a"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "eb1f758a7c851a62a5cde2f651c3c4f022b804b49d94566cf3ecca27209174ae"
 metafile = true
@@ -6109,7 +6109,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b418174276c5f043fe740249080c5d009bcf5472524da03acdb4512b54d95cbc"
+hash = "f82af5e332c62c7826bd68cd0676836ad29f8ae4611ee86a52b49167ee67377a"
 
 [[files]]
 file = "patchouli_data.json"
@@ -6321,7 +6321,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
-hash = "6307c030b276817b84603733787e2baa572684eb1a74492b1a005cd91ef1dfd0"
+hash = "e986cc19b67b005be3438efbe5f28ea594dc3d1b4abbf2b02647f79300c24a09"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"

@@ -1,0 +1,8 @@
+name = "Sodium x Accessories render fix"
+filename = "accessories-sodium-fix-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10341/412/accessories-sodium-fix-1.0.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "54a6fb369bea7f8b735af970d1561c8f37ff7800"
