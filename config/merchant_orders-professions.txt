@@ -3,6 +3,7 @@
 # Copy the ID before the tab into trades.excludedProfessions.
 # Status applies only to the order catalog. Vanilla none/nitwit entries may have no trades.
 # merchant_orders:custom is the virtual group for custom terminal trades.
+betterarcheology:archeologist	ALLOWED
 chefsdelight:chef	ALLOWED
 chefsdelight:cook	ALLOWED
 friendsandfoes:beekeeper	ALLOWED

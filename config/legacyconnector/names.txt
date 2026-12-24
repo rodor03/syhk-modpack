@@ -6,14 +6,10 @@
 [dimension] 0
 mod  legacy  id  source
 
-[biome] 6
-mod           legacy  id                                   source
-srparasites   44      srparasites:biomeparasite_shrouded   derived
-srparasites   45      srparasites:biomeparasite_harlequin  derived
-wyrmsofnyrus  40      wyrmsofnyrus:creeped_lands           derived
-wyrmsofnyrus  41      wyrmsofnyrus:hexed_garden            derived
-wyrmsofnyrus  42      wyrmsofnyrus:cooled_creeplands       derived
-wyrmsofnyrus  43      wyrmsofnyrus:the_meltdown            derived
+[biome] 2
+mod          legacy  id                                   source
+srparasites  40      srparasites:biomeparasite_shrouded   derived
+srparasites  41      srparasites:biomeparasite_harlequin  derived
 
 [block-item] 89 renamed
 mod          legacy                    id                                              source

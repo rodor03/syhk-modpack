@@ -1,1 +1,9 @@
-{"clearSpawnArea": false}
+{
+  "enabled": true,
+  "spawnCutscene": "adaptive",
+  "everyJoin": true,
+  "rejoinCutscene": "adaptive",
+  "allowSkip": true,
+  "holdPlayer": true,
+  "clearSpawnArea": false
+}

@@ -12,7 +12,8 @@
   "exitTo": "title",
   "tips": true,
   "tipsSeen": [
-    "tip.music"
+    "tip.music",
+    "tip.cutscene"
   ],
   "firstLaunchDone": true,
   "faceAnimations": true,

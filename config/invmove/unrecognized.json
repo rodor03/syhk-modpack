@@ -24,7 +24,10 @@
     "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen": true,
     "net.minecraft.client.gui.screens.options.SoundOptionsScreen": true,
     "dev.xkmc.modulargolems.content.client.tracker.DeadGolemPage": true,
-    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true
+    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true,
+    "com.pockyl.diegesis.impl.client.focus.FocusScreen": true,
+    "com.lion.graveyard.chronicle.client.ChronicleScreen": true,
+    "dev.emi.emi.screen.RecipeScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
@@ -36,6 +39,8 @@
     "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
     "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true,
     "dev.xkmc.modulargolems.content.client.tracker.DeadGolemPage": true,
-    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true
+    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true,
+    "com.lion.graveyard.chronicle.client.ChronicleScreen": true,
+    "dev.emi.emi.screen.RecipeScreen": true
   }
 }
