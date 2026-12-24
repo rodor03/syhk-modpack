@@ -3268,7 +3268,7 @@ hash = "4d2478182e9b53521fcffbd1ee8eecf70084d4ea431581f844214d95e50361ff"
 
 [[files]]
 file = "config/sable_beyond/entity-mass.json"
-hash = "f134722bc67c99b226b19ff3893103de67cb5626104446a45447325e521b4d7b"
+hash = "464c589e5a9b4a82d17e38f58663306a36294402a279540f3cac9dd0f5561276"
 
 [[files]]
 file = "config/sable_beyond/neoforge-compatibility.json"
@@ -5785,6 +5785,11 @@ hash = "a9ef8b8da1758c278ac216aae53c862b61e489fdc8a1db71319c2ece1a00fa0b"
 metafile = true
 
 [[files]]
+file = "mods/ragdoll-reactions.pw.toml"
+hash = "3096ce136b2389058d6acc3032a0acf1dcb26e39b26cf15a088d482d8a57af99"
+metafile = true
+
+[[files]]
 file = "mods/ramadan-delight.pw.toml"
 hash = "017b21adf8f81942f80ebfbaf2f049c28938aa828f762f3fba182774e1713c11"
 metafile = true
@@ -5917,6 +5922,11 @@ metafile = true
 [[files]]
 file = "mods/sable-pathfinder.pw.toml"
 hash = "7937af6b8bcca3cd8cb07dbe6f352775965308be6d6a25dc7630ffec08ea678c"
+metafile = true
+
+[[files]]
+file = "mods/sable-ragdolls.pw.toml"
+hash = "82a572d4c035a5abe9de3969005b6d301c16e68a0c96d24c86bd3a3e99615484"
 metafile = true
 
 [[files]]
@@ -6376,7 +6386,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7eac0ca5ad69c40315f593ab4401ba05c091f593014aee2dda82d91b5076ff68"
+hash = "9b6c37115d85a0d4182c543d966373a236f4d1f0833b05dae5f7f19f7ec7b4c7"
 
 [[files]]
 file = "patchouli_data.json"
