@@ -1,0 +1,5 @@
+[features]
+	#Enable lanterns
+	lanterns = false
+	#Enable plaques
+	plaques = true

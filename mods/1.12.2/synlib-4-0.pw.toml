@@ -1,8 +1,0 @@
-name = "synlib-4.0"
-filename = "synlib-4.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/585b310fd7fb-synlib-4.0.jar"
-hash-format = "sha256"
-hash = "585b310fd7fb035e7cf7bc3e4f0d2f2b107fc3616b84c5db7722222038a163d6"

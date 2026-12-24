@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "monitorScreens": true,
+  "nametag": true,
+  "mouseParallax": true,
+  "kitButtons": true,
+  "kitButtonsEverywhere": true,
+  "spaceMenus": true,
+  "scene": "auto",
+  "arrivalCutscene": true,
+  "exitCutscene": true,
+  "exitTo": "title",
+  "tips": true,
+  "tipsSeen": [
+    "tip.music"
+  ],
+  "firstLaunchDone": true,
+  "faceAnimations": true,
+  "arms": "auto",
+  "animationStyle": "classic",
+  "resourcePacks": true,
+  "wallpaper": "dusk",
+  "music": true,
+  "musicVolume": 0.7,
+  "ambience": true,
+  "tracks": {}
+}

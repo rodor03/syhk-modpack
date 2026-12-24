@@ -1,8 +1,0 @@
-name = "wyrmsofnyrus-0.9.3"
-filename = "wyrmsofnyrus-0.9.3.jar"
-side = "both"
-
-[download]
-url = "https://github.com/rodor03/syhk-modpack/releases/download/files/ea1f85a5e49e-wyrmsofnyrus-0.9.3.jar"
-hash-format = "sha256"
-hash = "ea1f85a5e49ed28f725ff457233e6182518d41a8d6f0a9991551fb72e76af5f6"

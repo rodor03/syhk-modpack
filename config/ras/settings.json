@@ -141,5 +141,7 @@
   "global_stats_ui_color": "§4",
   "strict_config_mode": true,
   "validation_mode": "warn",
-  "debug_performance": false
+  "debug_performance": false,
+  "level_requirements_enabled": true,
+  "config_version": 1.0
 }

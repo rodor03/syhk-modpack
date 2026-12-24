@@ -1,23 +1,23 @@
 # Don't change this! Version used to track needed updates.
-version = 2
+version = 1
 items = [
-    [ "#minecraft:cushions", 64 ],
-    [ "#sensible_stackables:banner_patterns", 64 ],
-    [ "#c:armors/horse", 64 ],
-    [ "#c:music_discs", 64 ],
-    [ "#c:potions", 3 ],
-    [ "#minecraft:boats", 16 ],
-    [ "#c:eggs", 64 ],
-    [ "minecraft:cake", 16 ],
-    [ "#minecraft:harnesses", 16 ],
-    [ "minecraft:snowball", 64 ],
-    [ "minecraft:ender_pearl", 64 ],
-    [ "minecraft:saddle", 16 ],
-    [ "#c:foods/soup", 16 ],
-    [ "#minecraft:beds", 16 ],
-    [ "minecraft:enchanted_book", 64 ],
-    [ "minecraft:ice_ball", 64 ],
-    [ "#sensible_stackables:minecarts", 16 ]
+    [ "#minecraft:cushions", 30000 ],
+    [ "#sensible_stackables:banner_patterns", 30000 ],
+    [ "#c:armors/horse", 30000 ],
+    [ "#c:music_discs", 30000 ],
+    [ "#c:potions", 30000 ],
+    [ "#minecraft:boats", 30000 ],
+    [ "#c:eggs", 30000 ],
+    [ "minecraft:cake", 30000 ],
+    [ "#minecraft:harnesses", 30000 ],
+    [ "minecraft:snowball", 30000 ],
+    [ "minecraft:ender_pearl", 30000 ],
+    [ "minecraft:saddle", 30000 ],
+    [ "#c:foods/soup", 30000 ],
+    [ "#minecraft:beds", 30000 ],
+    [ "minecraft:enchanted_book", 30000 ],
+    [ "minecraft:ice_ball", 30000 ],
+    [ "#sensible_stackables:minecarts", 30000 ]
 ]
 splashPotionCooldown = 1
 uncapStackSize = true

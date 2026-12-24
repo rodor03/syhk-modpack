@@ -287,6 +287,7 @@ key_key.revive_me.rightOption:key.mouse.right
 key_key.revive_me.tooltip:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
 key_keybind.invmove.toggleMove:key.keyboard.unknown
+key_supplementaries.keybind.quiver:key.keyboard.v:ALT
 soundCategory_master:0.3791390728476821
 soundCategory_music:0.0
 soundCategory_record:1.0
@@ -306,3 +307,4 @@ modelPart_right_pants_leg:true
 modelPart_hat:true
 musicToast:"pause_and_toast"
 musicFrequency:"DEFAULT"
+key_key.sable_player_ragdoll.ragdoll:key.keyboard.h:ALT

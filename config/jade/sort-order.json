@@ -85,7 +85,14 @@
   "minecraft:zombie_villager": null,
   "modulargolems:player_skin": null,
   "quark:oretoise_eating_cooldown": null,
+  "sable_player_ragdoll:mob_ragdoll_part": null,
+  "sable_player_ragdoll:mob_ragdoll_part_data": null,
+  "sable_player_ragdoll:ragdoll_part": null,
+  "sable_player_ragdoll:ragdoll_part_data": null,
   "sablejade:physics_tooltip": null,
+  "supplementaries:hat_stand": null,
+  "supplementaries:present": null,
+  "supplementaries:safe": null,
   "tiny_takeover_backport:paused_growth": null,
   "waystones:waystone": null
 }

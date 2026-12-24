@@ -1,0 +1,12 @@
+name = "Hands-On Delight"
+filename = "handson_delight-neoforge-1.21.1-1.10.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/DxFnJrLv/handson_delight-neoforge-1.21.1-1.10.2.jar"
+hash-format = "sha512"
+hash = "31f4aca6793413a55c22e7333dbb05c6cfa7e25181a4cd55513c9a60a1ee11fc6a2c827fc3ddb93398565547b4360c7275cece01747cbd96dd346d5e24aeeaf6"
+
+[update.modrinth]
+mod-id = "akw8BJFr"
+version = "DxFnJrLv"

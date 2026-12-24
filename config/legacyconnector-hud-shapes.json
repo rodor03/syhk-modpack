@@ -1,4 +1,4 @@
 {
 "com.dhanantry.scapeandrunparasites.client.ClientQlipShake.onOverlayPost#ALL": [1600,900,[0,0,1600,900]],
-"com.dhanantry.scapeandrunparasites.client.renderer.ScreenOverlayRenderer.renderOverlay#ALL": [1600,900,[0,0,1600,900]]
+"com.dhanantry.scapeandrunparasites.client.renderer.ScreenOverlayRenderer.renderOverlay#ALL": [1600,900,[0,-6300,1600,13500]]
 }

@@ -22,7 +22,9 @@
     "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true,
     "codes.atomys.advr.screens.AdvancementReloadedScreen": true,
     "io.github.fishstiz.packed_packs.gui.screens.PackedPacksScreen": true,
-    "net.minecraft.client.gui.screens.options.SoundOptionsScreen": true
+    "net.minecraft.client.gui.screens.options.SoundOptionsScreen": true,
+    "dev.xkmc.modulargolems.content.client.tracker.DeadGolemPage": true,
+    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
@@ -32,6 +34,8 @@
     "net.minecraft.client.gui.screens.social.SocialInteractionsScreen": true,
     "dev.xkmc.pandora.content.menu.edit.PandoraEditScreen": true,
     "dev.xkmc.modulargolems.content.client.tracker.AliveGolemPage": true,
-    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true
+    "dev.xkmc.l2artifacts.content.client.tab.SetEffectScreen": true,
+    "dev.xkmc.modulargolems.content.client.tracker.DeadGolemPage": true,
+    "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true
   }
 }

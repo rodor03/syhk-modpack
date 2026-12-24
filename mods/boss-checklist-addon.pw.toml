@@ -1,0 +1,8 @@
+name = "Boss Checklist Addon"
+filename = "boss_checklist_addon_neoforge-2.4.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9041/113/boss_checklist_addon_neoforge-2.4.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "5e41fa044d727acdf3ba4864e2d07a938002e3f0"

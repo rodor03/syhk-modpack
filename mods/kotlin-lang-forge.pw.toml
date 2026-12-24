@@ -1,12 +1,12 @@
 name = "KotlinLangForge"
-filename = "KotlinLangForge-2.21.0-k2.5.0-3.0+neoforge.jar"
+filename = "KotlinLangForge-2.22.0-k2.5.0-3.0+neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1vrSzlao/versions/UblCLRXk/KotlinLangForge-2.21.0-k2.5.0-3.0%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/1vrSzlao/versions/zoDq6MAF/KotlinLangForge-2.22.0-k2.5.0-3.0%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "d76c1cf63b79d24d3490a3ad04d84423ad377a522cc8f2e3ab24177fdbba6ff8ffb0d0aace5c5b69d23d0c0c47b630f143258d797eb4cd5fe056f4700d6d58d4"
+hash = "e7244e71432a02d29b4566cd0b3e6086fe02f2a1ccc2c752d9e542de03cdcd7a9a98c110bc6513b29e20ca898c739fcbd83439f4aba9ba593194b4270cdb608d"
 
 [update.modrinth]
 mod-id = "1vrSzlao"
-version = "UblCLRXk"
+version = "zoDq6MAF"

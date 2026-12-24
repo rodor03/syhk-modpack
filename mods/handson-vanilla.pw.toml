@@ -1,0 +1,12 @@
+name = "Hands-On Vanilla"
+filename = "handson_vanilla-neoforge-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXV0SE04/versions/u7WCnx0d/handson_vanilla-neoforge-1.21.1-1.5.1.jar"
+hash-format = "sha512"
+hash = "d4e1540adbd4a3fbdf8ead030b12a4e9973e50059fc017af24b695e798ad69d9e08485516132c772a90c58ea9858909df3fbf93340249726d56bc6c6f197fd55"
+
+[update.modrinth]
+mod-id = "vXV0SE04"
+version = "u7WCnx0d"

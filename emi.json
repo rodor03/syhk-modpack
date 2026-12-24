@@ -38,6 +38,7 @@
     "item:minecraft:fishing_rod"
   ],
   "craft_history": [
+    "minecraft:furnace",
     "minecraft:torch",
     "minecraft:stick",
     "minecraft:spruce_planks",
@@ -48,7 +49,6 @@
     "minecraft:oak_planks",
     "quark:building/crafting/chests/spruce_chest",
     "minecraft:iron_axe",
-    "minecraft:furnace",
     "minecraft:crafting_table",
     "minecraft:oak_button_code",
     "ironchest:upgrades/gold_to_diamond_chest_upgrade",

@@ -1,12 +1,12 @@
 name = "Sensible Stackables"
-filename = "sensible_stackables-neoforge-3.1.3+1.21.1.jar"
+filename = "sensible_stackables-neoforge-3.0.3+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5lQcMjaC/versions/ns2Q54aS/sensible_stackables-neoforge-3.1.3%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/5lQcMjaC/versions/xJqaWf78/sensible_stackables-neoforge-3.0.3%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "cbb26db893827434325be894733490ad1853263bbbb2800e028744753e6d3ca16b98a7efea735bdf76e193b40714a496df7826d2ddc0809d793d829f85b93968"
+hash = "655bb94b8480a4f80238ccb107b5ef6ec62c47dc07fed4a3a989b92fa8f75b86d4fc4201e87c62c643202624b8772fc6e3cc897a9ccccb318f3e218737dc8813"
 
 [update.modrinth]
 mod-id = "5lQcMjaC"
-version = "ns2Q54aS"
+version = "xJqaWf78"
