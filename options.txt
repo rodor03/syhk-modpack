@@ -307,4 +307,3 @@ modelPart_right_pants_leg:true
 modelPart_hat:true
 musicToast:"pause_and_toast"
 musicFrequency:"DEFAULT"
-key_key.sable_player_ragdoll.ragdoll:key.keyboard.h:ALT

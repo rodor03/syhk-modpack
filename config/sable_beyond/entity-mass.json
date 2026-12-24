@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "experimental_player_mass": true,
   "experimental_player_sublevel_interaction": true,
   "living_entity": {

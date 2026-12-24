@@ -27,7 +27,8 @@
     "dev.xkmc.modulargolems.content.client.tracker.RetrivedGolemPage": true,
     "com.pockyl.diegesis.impl.client.focus.FocusScreen": true,
     "com.lion.graveyard.chronicle.client.ChronicleScreen": true,
-    "dev.emi.emi.screen.RecipeScreen": true
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "dreamsmenu.cutscene.exit.ExitHoldScreen": true
   },
   "hideBackground": {
     "io.wispforest.accessories.client.gui.AccessoriesScreen": true,
