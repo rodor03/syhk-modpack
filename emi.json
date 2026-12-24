@@ -1,6 +1,7 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:aa4-atlas:antique_atlas",
     {
       "type": "item",
       "id": "minecraft:iron_block",
@@ -36,7 +37,6 @@
       "id": "born_in_chaos_v1:corpse_maggot",
       "amount": 30
     },
-    "item:aa4-atlas:antique_atlas",
     "item:minecraft:compass",
     "item:minecraft:paper",
     "item:minecraft:book",

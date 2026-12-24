@@ -450,7 +450,7 @@ hash = "dee286337f4d870b63bb0a4c8d9add6385b363f1edd04209e6a74ff9fd7d9d6e"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "fe8d604736c8749c48d12090c419790afb437f9efa6a05a52e7002287ae8cbbf"
+hash = "8f6f997479e4224c22db54e38f72c5100a98db3b460a61265d8daf88ffd61631"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -890,15 +890,15 @@ hash = "f4141221feb1e43056da711fcda29f9091344a48876c62e6f1d1a61fac8af44a"
 
 [[files]]
 file = "config/awesomedungeon_1.properties"
-hash = "b74e983789fccfacf35f80be9a18b5de8e70dd74bf1bed8af0dec9a136950525"
+hash = "a8371fab05226dea195d192f2a9bd6dc1a8bab51e617bb7d28f8df92b6624a4f"
 
 [[files]]
 file = "config/awesomedungeonend_1.properties"
-hash = "f58514a342745d4351bfb2c942859eede73892cd8ef5e4f2df389d0ea2021c50"
+hash = "288ade365259e604224ea10d53376675355fe8d9006bfeaf8f383e31dbad8fc4"
 
 [[files]]
 file = "config/awesomedungeonocean_1.properties"
-hash = "9a3895204f9022f7a380bfc88fe91236404a62fa018b3980efa7c3ea3b6d725e"
+hash = "240ffe08bd3bb695730db2ea1224cd3154fa85559ed6e2042eb8df1727ae787c"
 
 [[files]]
 file = "config/backpacked.augments.toml"
@@ -1786,7 +1786,7 @@ hash = "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b0a5d6ac3baafabad7e7e13ed6de6a25118d2c8cbb326ced49c85391c61f2f29"
+hash = "2c1f327c1617a7f7f04e30acad2a972836f7af65d8f4b06a10e1e9d4167739e3"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1926,7 +1926,7 @@ hash = "02941cb74d4016b874dc5a907fd26a8c3053387ad070c2eadeaa33e45926a1bb"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "49bc61e1873c87bc4612c580297c6e8ec542ea7e837403999da93da7e69323d3"
+hash = "b60510fd4c8029486fbec99faf29aab38dea28bbd3485a8392aa9af0c2d2c079"
 
 [[files]]
 file = "config/handson_vanilla-animations.properties"
@@ -2018,7 +2018,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "c3149b57c95074062db63732f6e32adea6a4782132bf574055234d88f9d78fff"
+hash = "858593ad3e952de5a4e1541aef221d7a8c9b60f66cb4ccfb77fd7355886bd1ed"
 preserve = true
 
 [[files]]
@@ -2235,7 +2235,7 @@ hash = "a3570ac89dcdefb90e242ba728e71a90e43fa0201b1de3b81f02619ebf27eda0"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "b55f7ba177fc7137989f81464aacb85e20bc7f6e10a984fae5d74e1b79fd8308"
+hash = "76ca218f880b70c37e1aa46c17f2d065341fee0814e2bd07461fc5c564f9a488"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2899,7 +2899,7 @@ hash = "7df9839c6a3f977f468c174df57ee489bf400612161195439ffb42c4f070bda5"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "c6cbc1bd77aa883ad21c0d738bb1da2e992b1520bb1f4e0fc1552fc99b6ef21e"
+hash = "7f49d93845f38a414eaf64075d0d9da21877edcb906be4b966acb09fd61faa37"
 
 [[files]]
 file = "config/papi-common.toml"
@@ -3240,7 +3240,7 @@ hash = "d6f1217fd98303b886f1a502cba0ac46f96e94794ad7998bdda223e994906db2"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "834604386b086d6730a11ba2bbb706f0185e0b1c8d5b550ef88700a284a0c10d"
+hash = "912401203fc7d1966b4194c1f90df021e43c9e0dbd9c2df74f89b89e07fbe520"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -3905,7 +3905,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "47b8c1b81e75dd650cdbc3c37bae7934706b50435a8b387227aa421cd56e66be"
+hash = "96410f0ae253c958d76bbeec45fb0513ba4b89ce076b58b34b4ab9cd96ca8459"
 
 [[files]]
 file = "config/zombies-break-build.toml"
@@ -3922,7 +3922,7 @@ hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
 file = "emi.json"
-hash = "8afce0e77e309c048dbf18e2af32ce24ea0ef97f32d666e58979929615a30128"
+hash = "512aa6b719ee4dad8b86d59cc45bb1ea86b06e9fa2fa50af3a59488808aeccea"
 preserve = true
 
 [[files]]
@@ -5350,8 +5350,8 @@ hash = "ea8441257a09b68f744d236781eb6af5c75051472337b3c2a9af4d578cd0dced"
 metafile = true
 
 [[files]]
-file = "mods/legacyconnector-0-6-2-nightly-726-82fc3ef.pw.toml"
-hash = "91dc324526ebc07ebf47ac5b977a7e1d5f2d1ffa6140a67e6b91fb7e0624c792"
+file = "mods/legacyconnector-0-6-2-nightly-687-f026acb.pw.toml"
+hash = "5023185186dc326eb0b72757539020b993e54d4073212125699a346cad9e4cb6"
 metafile = true
 
 [[files]]
@@ -6588,7 +6588,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
-hash = "61d37ea03da8c400b0bf7a5a3c3c191a14de284858aae915c62520d125534974"
+hash = "fa7b923b14490f74155390b311f5e3579a910ed26463374537ee6fb4bd26076e"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip"
